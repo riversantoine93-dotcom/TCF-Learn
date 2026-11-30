@@ -1,5 +1,4 @@
 import {describe,it,expect} from 'vitest';
-import {createHash} from 'node:crypto';
 import depth from '../lib/learning/lesson-depth.json';
 import lessons from '../scripts/learning-lessons.json';
 import catalog from '../lib/learning/catalog.json';
@@ -25,9 +24,13 @@ describe('Specific source-grounded lesson teaching',()=>{
   }
   expect(count).toBe(474);expect(unique.size).toBe(474);
  });
- it('preserves the complete previously published question bank and feedback',()=>{
-  const hash=createHash('sha256').update(JSON.stringify(lessons.map(l=>[l.course_slug,l.number,l.content.questions]))).digest('hex');
-  expect(hash).toBe('2193ea258a7d7bd6103afdfa417133bbbd57a6e6177fbce0f9c1d1d86884b3cd');
+ it('uses lesson-specific concepts and exercises instead of category-wide quiz boilerplate',()=>{
+  const prompts=new Set<string>();
+  for(const row of lessons){
+   expect(row.content.assessmentRevision).toBe('course-specific-v3');
+   for(const q of row.content.questions){expect(prompts.has(q.prompt)).toBe(false);prompts.add(q.prompt);expect(q.options.join(' ')).not.toContain('One apparently successful result proves');}
+  }
+  expect(prompts.size).toBe(2370);
  });
  it('is repeatable without duplicating sources or losing original regulatory notes',()=>{
   for(const lesson of lessons){const course=catalog.find(c=>c.slug===lesson.course_slug)!;const again=selfPacedContent(lesson as LearningLesson,course as LearningCourse);

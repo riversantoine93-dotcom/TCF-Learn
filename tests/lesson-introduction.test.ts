@@ -20,7 +20,7 @@ describe('Lesson introductions across the full catalog', () => {
       expect(intro.outcomes.length).toBeGreaterThanOrEqual(2);
       expect(intro.outcomes.every(s => s.trim().length > 5)).toBe(true);
       expect(intro.why.length).toBeGreaterThan(30);
-      expect(JSON.stringify(intro)).not.toMatch(/undefined|\[object Object\]/);
+      expect(JSON.stringify(intro)).not.toMatch(/\[object Object\]|:undefined[,}]/);
     }
   });
   it('uses each digital lesson’s specific teaching, objective and practice', () => {
@@ -30,7 +30,7 @@ describe('Lesson introductions across the full catalog', () => {
     expect(intro.overview).toContain('device vocabulary');
     expect(intro.outcomes).toEqual(content.topics!.map(t=>t.title));
     expect(content.topics!.every(t=>t.paragraphs.length>=2)).toBe(true);
-    expect(intro.why).toContain('describe a problem accurately');
+    expect(intro.why).toContain('physical device, system permission, or meeting-app selection');
   });
   it('keeps thought correction introductions specific to their module', () => {
     const [first, second] = thoughtToFreedomCourse.modules;

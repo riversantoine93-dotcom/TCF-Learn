@@ -1,3 +1,4 @@
+import {CURRENT_ASSESSMENT_VERSION} from '@/lib/learning/assessment';
 import {NextRequest,NextResponse} from 'next/server';
 import {selfPacedContent} from '../../../../scripts/build-self-paced-lessons.mjs';
 import {requireAuthenticatedUser} from '@/lib/server-auth';
@@ -27,12 +28,13 @@ export async function GET(request:NextRequest){try{
  const legacyNotes:{label:string;text:string}[]=[];
  if(ctx.slug==='turning-forward'&&Array.isArray(original.fields))for(const field of original.fields){const key=m===1?field.id:`m${m}l${l}${field.id}`,value=oldProgress[key];if(typeof value==='string'&&value.trim())legacyNotes.push({label:field.label,text:value})}
  if(ctx.slug==='thought-to-freedom'){const prefix=`thought-to-freedom:module-${m}:lesson-${l}:`;for(const [key,value] of Object.entries(oldProgress))if(key.startsWith(prefix)&&typeof value==='string'&&value.trim())legacyNotes.push({label:'Earlier lesson response',text:value})}
- return NextResponse.json({lesson:{...ctx.lesson,content:{...content,questions:safeQuestions}},progress:saved.data,previouslyCompleted:previous,legacyNotes},{headers:{'Cache-Control':'private, no-store'}});
+ return NextResponse.json({lesson:{...ctx.lesson,content:{...content,questions:safeQuestions}},progress:saved.data?{...saved.data,answers:saved.data.assessment_version===CURRENT_ASSESSMENT_VERSION?saved.data.answers:[]}:null,previouslyCompleted:previous,legacyNotes},{headers:{'Cache-Control':'private, no-store'}});
 }catch{return NextResponse.json({error:'Unable to load this lesson. Try again.'},{status:503})}}
 export async function POST(request:NextRequest){try{
  const ctx=await context(request);if(ctx.response)return ctx.response;const body=await request.json();const content=ctx.lesson!.content as LearningContent;
+ if(body.assessmentRevision!==CURRENT_ASSESSMENT_VERSION)return NextResponse.json({error:'This lesson has a revised knowledge check. Reload the lesson before submitting answers.'},{status:409});
  const grade=gradeKnowledgeCheck(body.answers,content.questions||[]);const message=validateLessonCompletion(body,content.questions||[]);
  if(message)return NextResponse.json({error:message,...grade},{status:422});
- const {error}=await ctx.db!.from('learning_lesson_progress').upsert({user_id:ctx.user!.id,course_slug:ctx.slug,lesson_number:ctx.number,reflection:body.reflection.trim(),action:body.action.trim(),answer:body.answers[0],answers:body.answers,score:grade.score,assessment_version:'self-paced-v2',completed_at:new Date().toISOString(),updated_at:new Date().toISOString()},{onConflict:'user_id,course_slug,lesson_number'});if(error)throw error;
+ const {error}=await ctx.db!.from('learning_lesson_progress').upsert({user_id:ctx.user!.id,course_slug:ctx.slug,lesson_number:ctx.number,reflection:body.reflection.trim(),action:body.action.trim(),answer:body.answers[0],answers:body.answers,score:grade.score,assessment_version:CURRENT_ASSESSMENT_VERSION,completed_at:new Date().toISOString(),updated_at:new Date().toISOString()},{onConflict:'user_id,course_slug,lesson_number'});if(error)throw error;
  return NextResponse.json({completed:true,...grade},{headers:{'Cache-Control':'private, no-store'}});
 }catch{return NextResponse.json({error:'Unable to save your lesson. Your answers remain on screen; try again.'},{status:503})}}

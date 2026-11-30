@@ -1,0 +1,810 @@
+{
+  "construction-readiness": {
+    "focus": "Site orientation, hazard escalation, work sequencing, and readiness for supervised construction work.",
+    "route": "Registered construction apprenticeship and OSHA Outreach training",
+    "credentialType": "Paid apprenticeship / separate safety course",
+    "steps": [
+      "Search registered construction opportunities and ask the sponsor about entry age, education, selection, worksite travel, and required equipment.",
+      "If an employer requests an OSHA 10 or 30 card, use an OSHA-authorized trainer or listed online provider and select the correct industry course.",
+      "Keep a readiness checklist and records of sponsor-approved training; complete the apprenticeship\u2019s actual work and classroom requirements."
+    ],
+    "education": "Compare construction technology certificates, diplomas, or associate programs for supervised lab experience and employer connections.",
+    "boundary": "An OSHA Outreach card is a course completion card, not an OSHA certification or trade license. TCF does not issue OSHA cards.",
+    "firstAction": "Find one construction sponsor and ask which safety training it actually requires.",
+    "sources": [
+      {
+        "label": "U.S. Department of Labor: find an apprenticeship",
+        "url": "https://www.apprenticeship.gov/career-seekers"
+      },
+      {
+        "label": "OSHA: Outreach training and course completion cards",
+        "url": "https://www.osha.gov/training/outreach/faq"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "carpentry-fundamentals": {
+    "focus": "Wood behavior, dimensional lumber, layout, joinery, fit, and a carpentry work sample.",
+    "route": "Carpentry apprenticeship or NCCER-aligned craft training",
+    "credentialType": "Craft training / apprenticeship",
+    "steps": [
+      "Use the NCCER carpentry outline to identify training gaps in measurement, layout, framing, and finishing.",
+      "Contact a carpentry apprenticeship or training provider and ask about supervised shop hours, performance assessments, and how its credentials are recorded.",
+      "Build a permitted portfolio under supervision and document experience; check contractor rules before offering contracting services."
+    ],
+    "education": "A carpentry diploma or construction technology associate program can add shop practice and estimating; confirm whether credits transfer.",
+    "boundary": "NCCER training, an apprenticeship credential, and a contractor license serve different purposes. This introductory course substitutes for none of them.",
+    "firstAction": "Ask a carpentry program for its entry requirements and an example of a hands-on assessment.",
+    "sources": [
+      {
+        "label": "NCCER: carpentry training",
+        "url": "https://www.nccer.org/craft-catalog/carpentry/"
+      },
+      {
+        "label": "U.S. Department of Labor: find an apprenticeship",
+        "url": "https://www.apprenticeship.gov/career-seekers"
+      },
+      {
+        "label": "Georgia: residential and general contractor FAQs",
+        "url": "https://sos.ga.gov/page/residential-and-commercial-general-contractors-frequently-asked-questions"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "electrical-foundations": {
+    "focus": "De-energized theory: circuits, loads, protection, diagrams, and electrical work boundaries.",
+    "route": "Electrical apprenticeship, then the applicable electrical license",
+    "credentialType": "Supervised training / regulated license",
+    "steps": [
+      "Apply to an electrical apprenticeship or electrical construction training program with qualified supervision.",
+      "Keep verified work-experience and reference records and study the code edition required by the licensing authority.",
+      "For Georgia contractor work, use the state board\u2019s restricted or non-restricted application checklist and obtain required board approval before scheduling the examination."
+    ],
+    "education": "Compare electrical construction certificates, diplomas, and associate programs. Electrical engineering is a separate degree path with different professional requirements.",
+    "boundary": "A TCF certificate does not qualify someone for electrical work. Electrical licensing varies by jurisdiction and license class; ask the board about individual eligibility and required disclosures.",
+    "firstAction": "Read the licensing guide for the place you intend to work and contact one electrical apprenticeship sponsor.",
+    "sources": [
+      {
+        "label": "Georgia: electrical contractor application guide",
+        "url": "https://sos.ga.gov/how-to-guide/how-guide-electrical-contractors"
+      },
+      {
+        "label": "U.S. Department of Labor: find an apprenticeship",
+        "url": "https://www.apprenticeship.gov/career-seekers"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "plumbing-foundations": {
+    "focus": "Supply, drain-waste-vent systems, trap seals, fittings, material selection, and cross-connection awareness.",
+    "route": "Plumbing apprenticeship to journeyman or master licensing",
+    "credentialType": "Supervised trade training / regulated license",
+    "steps": [
+      "Find a plumbing apprenticeship or technical program with supervised installation and code instruction.",
+      "Document qualifying plumbing experience and references; distinguish journeyman work from master contracting authority.",
+      "Use Georgia\u2019s plumber license guide, or your jurisdiction\u2019s board, to confirm the required experience, application, approval, examination, and renewal obligations."
+    ],
+    "education": "A plumbing diploma or building-systems program can support classroom learning; ask which hours the licensing board will accept.",
+    "boundary": "Permit and licensing requirements are local. Reading about isolation, venting, or cross-connections does not authorize installation or repair.",
+    "firstAction": "Ask the plumbing board which license class matches your intended role and how to document experience.",
+    "sources": [
+      {
+        "label": "Georgia: journeyman and master plumber application guide",
+        "url": "https://sos.ga.gov/how-to-guide/how-guide-plumber-license"
+      },
+      {
+        "label": "U.S. Department of Labor: find an apprenticeship",
+        "url": "https://www.apprenticeship.gov/career-seekers"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "hvac-foundations": {
+    "focus": "Heat transfer, the refrigeration cycle, airflow, humidity, service labels, and refrigerant responsibility.",
+    "route": "HVAC training with EPA Section 608 and applicable contractor licensing",
+    "credentialType": "Technical training / federal certification / state license",
+    "steps": [
+      "Choose a supervised HVAC/R program covering equipment safety, airflow, electrical fundamentals, and refrigerant handling.",
+      "Use EPA\u2019s guidance to select the Section 608 certification type appropriate to the equipment and take the test through an EPA-approved certifying organization.",
+      "If pursuing contracting in Georgia, separately verify the conditioned air license class, experience, application, exam, and renewal requirements."
+    ],
+    "education": "Compare HVAC/R certificates, diplomas, or associate degrees with supervised labs and industry placement.",
+    "boundary": "Section 608 certification and a conditioned air contractor license are separate. TCF is neither an EPA-approved certification exam nor a state licensing program.",
+    "firstAction": "Identify an HVAC/R school and ask which EPA-approved testing organization it uses.",
+    "sources": [
+      {
+        "label": "EPA: Section 608 technician certification",
+        "url": "https://www.epa.gov/section608/section-608-technician-certification"
+      },
+      {
+        "label": "Georgia: conditioned air contractor application guide",
+        "url": "https://sos.ga.gov/how-to-guide/how-guide-conditioned-air-contractor"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "painting-drywall": {
+    "focus": "Surface assessment, protection, joint finishing, coatings, coverage, and finish defects.",
+    "route": "Painting and drywall craft training or apprenticeship",
+    "credentialType": "Craft credential / practical training",
+    "steps": [
+      "Compare a painting apprenticeship or NCCER-aligned painting provider and ask how supervised surface preparation and finishing are assessed.",
+      "Build a small permitted finish portfolio showing substrate condition, product choice, coverage estimate, and quality checks.",
+      "Before accepting paid jobs, check local business, contractor, and hazardous-material training requirements for the actual work scope."
+    ],
+    "education": "Compare building construction programs with drywall and finishing labs; ask whether the credential is noncredit, a technical certificate, or part of a degree.",
+    "boundary": "This course does not authorize lead-paint disturbance, asbestos work, or other regulated remediation. Georgia specialty-trade exemptions do not remove every local requirement.",
+    "firstAction": "Ask a finishing program to explain its practical assessment and the safety training required for older buildings.",
+    "sources": [
+      {
+        "label": "NCCER: painting training",
+        "url": "https://www.nccer.org/craft-catalog/painting/"
+      },
+      {
+        "label": "U.S. Department of Labor: find an apprenticeship",
+        "url": "https://www.apprenticeship.gov/career-seekers"
+      },
+      {
+        "label": "Georgia: residential and general contractor FAQs",
+        "url": "https://sos.ga.gov/page/residential-and-commercial-general-contractors-frequently-asked-questions"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "masonry-fundamentals": {
+    "focus": "Units, mortar, bond patterns, layout, curing, movement, and masonry quantities.",
+    "route": "Masonry apprenticeship or NCCER masonry pathway",
+    "credentialType": "Craft training / apprenticeship",
+    "steps": [
+      "Compare NCCER\u2019s masonry training topics with a local program\u2019s supervised brick, block, mortar, and layout instruction.",
+      "Apply to a masonry sponsor and ask how work experience and craft performance evaluations are documented.",
+      "Build a portfolio of supervised layout and quality records; verify contracting and permit rules before offering masonry services."
+    ],
+    "education": "Construction or masonry technical programs can provide lab practice; compare certificate, diploma, and associate options.",
+    "boundary": "A course completion certificate is not approval to design structural masonry, erect scaffolds, or perform unsupervised construction.",
+    "firstAction": "Contact one masonry training provider and request its lab schedule and credential requirements.",
+    "sources": [
+      {
+        "label": "NCCER: masonry training",
+        "url": "https://www.nccer.org/craft-catalog/masonry/"
+      },
+      {
+        "label": "U.S. Department of Labor: find an apprenticeship",
+        "url": "https://www.apprenticeship.gov/career-seekers"
+      },
+      {
+        "label": "Georgia: residential and general contractor FAQs",
+        "url": "https://sos.ga.gov/page/residential-and-commercial-general-contractors-frequently-asked-questions"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "welding-foundations": {
+    "focus": "Welding processes, base metals, joints, symbols, procedures, defects, and inspection records.",
+    "route": "AWS Certified Welder performance testing",
+    "credentialType": "Industry performance certification",
+    "steps": [
+      "Enroll in supervised welding instruction and choose the welding process, material, position, and procedure relevant to the intended job.",
+      "Contact an AWS Accredited Test Facility about the Certified Welder performance test, preparation, required documents, and applicable fees.",
+      "Pass the required practical test and complete AWS documentation; follow the maintenance requirements and limits for the qualification obtained."
+    ],
+    "education": "A welding technology certificate, diploma, or associate program provides hands-on preparation; compare lab access and qualification opportunities.",
+    "boundary": "AWS Certified Welder is performance-based. Passing a theory quiz does not establish welding qualification or certify a person as an inspector.",
+    "firstAction": "Ask an accredited test facility which qualification is relevant to your target employer.",
+    "sources": [
+      {
+        "label": "American Welding Society: Certified Welder program",
+        "url": "https://www.aws.org/certification-and-education/professional-certification/certified-welder-program/"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      },
+      {
+        "label": "U.S. Department of Labor: find an apprenticeship",
+        "url": "https://www.apprenticeship.gov/career-seekers"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "cdl-preparation": {
+    "focus": "CDL classes, permit study, inspections, air brakes, combinations, cargo, fatigue, and commercial driving records.",
+    "route": "Commercial learner permit, registered ELDT, and state CDL tests",
+    "credentialType": "Government driver license",
+    "steps": [
+      "Choose the CDL class and endorsements for the intended vehicle and work; confirm state age, identity, driving-record, medical, and self-certification requirements.",
+      "Use the official state manual for permit tests. When ELDT applies, choose a provider listed in FMCSA\u2019s Training Provider Registry for the required theory and behind-the-wheel components.",
+      "Complete the applicable permit holding period, supervised practice, and state skills testing; verify any endorsement-specific tests and employer requirements."
+    ],
+    "education": "Compare commercial truck driving certificates and registered training providers; a college certificate and a CDL are different credentials.",
+    "boundary": "TCF provides preparation only. It does not provide registered ELDT, medical qualification, behind-the-wheel instruction, or a CDL.",
+    "firstAction": "Check your state CDL checklist and compare two registered providers for total cost, equipment, schedule, and testing.",
+    "sources": [
+      {
+        "label": "Georgia DDS: commercial driver license application",
+        "url": "https://dds.georgia.gov/georgia-licenses-ids-and-permits/new-license-id-or-permit/how-do-i-cdl-license"
+      },
+      {
+        "label": "FMCSA: registered ELDT training provider search",
+        "url": "https://tpr.fmcsa.dot.gov/search"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "facilities-maintenance": {
+    "focus": "Work orders, inspections, preventive schedules, vendor coordination, and occupant communication.",
+    "route": "Maintenance technical training; later IFMA FMP study",
+    "credentialType": "Technical qualification / facilities management credential",
+    "steps": [
+      "Identify the maintenance role you want and compare employer expectations for tools, work orders, and equipment-specific training.",
+      "Consider IFMA\u2019s Facility Management Professional route for broader operations, finance, project, and leadership knowledge; review its current learning and assessment requirements.",
+      "Keep a maintenance work-order portfolio and obtain separate licenses or certifications before taking on regulated electrical, HVAC, or plumbing duties."
+    ],
+    "education": "Compare industrial maintenance, building systems, or facilities management technical certificates and associate degrees.",
+    "boundary": "The FMP is a facilities management credential, not a license for every building trade. Maintenance employment does not remove regulated-work boundaries.",
+    "firstAction": "Compare one maintenance program with a facilities job description and identify two skills needing supervised practice.",
+    "sources": [
+      {
+        "label": "IFMA: Facility Management Professional credential",
+        "url": "https://www.ifma.org/credentials/facility-management-professional-fmp/"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "digital-literacy": {
+    "focus": "Device use, files, browsers, backups, account recovery, accessibility, and online forms.",
+    "route": "Northstar proctored digital literacy certificates",
+    "credentialType": "Skills assessment certificate",
+    "steps": [
+      "Use Northstar\u2019s basic digital skills assessments to identify which skills need practice.",
+      "Find a Northstar location and ask about supported learning, proctoring, accessibility, and certificate eligibility.",
+      "Complete the selected proctored assessment under the location\u2019s rules; save the resulting skills evidence for work or further study."
+    ],
+    "education": "Use an adult education or technical-college computer fundamentals class as a bridge into office or IT programs.",
+    "boundary": "An unproctored Northstar practice result is not the same as a proctored certificate. TCF completion does not automatically award Northstar credentials.",
+    "firstAction": "Contact a Northstar location and ask which assessment matches your next digital task.",
+    "sources": [
+      {
+        "label": "Northstar: assessments and proctored certificates",
+        "url": "https://www.digitalliteracyassessment.org/about"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "email-communication": {
+    "focus": "Audience, subject lines, message purpose, attachments, replies, calendar invitations, and follow-up.",
+    "route": "Email skills assessment and workplace communication study",
+    "credentialType": "Skills certificate / portfolio",
+    "steps": [
+      "Build a fictional communication portfolio with a clear email, follow-up, calendar invitation, and issue report.",
+      "Explore Northstar\u2019s Using Email assessment and ask a testing location about a proctored certificate for that skill.",
+      "Ask an employer or instructor to review tone, attachment handling, and response commitments in a realistic communication exercise."
+    ],
+    "education": "Business technology, administrative support, or communications programs can extend these skills; compare courses with writing and office practice.",
+    "boundary": "Email proficiency is not a professional license. A software or assessment certificate does not establish authority to handle confidential employer information.",
+    "firstAction": "Choose one email work sample and request feedback on purpose, audience, and next action.",
+    "sources": [
+      {
+        "label": "Northstar: assessments and proctored certificates",
+        "url": "https://www.digitalliteracyassessment.org/about"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "office-documents": {
+    "focus": "Document structure, formatting, tables, spreadsheet basics, presentations, exports, and version control.",
+    "route": "Microsoft Office Specialist preparation",
+    "credentialType": "Vendor software certification",
+    "steps": [
+      "Choose the Office application and version relevant to the work you want: Word, Excel, or PowerPoint.",
+      "Review the current Microsoft Office Specialist objectives and practice complete document tasks in the actual software, not just quiz questions.",
+      "Use Microsoft\u2019s certification information and the appropriate Certiport testing route to confirm availability, fees, identification, and exam scheduling."
+    ],
+    "education": "Business technology or office administration certificates and associate programs can add keyboarding, records, and customer service practice.",
+    "boundary": "A TCF certificate is not a MOS credential. Do not assume one application exam awards every Office certification or college credit.",
+    "firstAction": "Choose an application and compare its certification objectives with one original work sample.",
+    "sources": [
+      {
+        "label": "Microsoft: Office Specialist Excel Associate",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-associate-m365-apps/"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "it-support": {
+    "focus": "Tickets, reproducible symptoms, controlled troubleshooting, accounts, consent, escalation, and service confirmation.",
+    "route": "Cisco Certified Support Technician IT Support",
+    "credentialType": "Entry-level industry certification",
+    "steps": [
+      "Read the CCST IT Support exam topics and identify gaps in device, software, troubleshooting, and user-support skills.",
+      "Complete relevant Cisco learning and authorized hands-on practice; build anonymized tickets and resolution notes.",
+      "Use the official exam page to confirm the current exam, scheduling, identification, fees, and available accommodations before registering."
+    ],
+    "education": "An IT support certificate or computer information systems associate degree can add lab time, internships, and broader systems knowledge.",
+    "boundary": "This foundation course does not cover every certification objective or authorize access to someone else\u2019s device or account.",
+    "firstAction": "Map one help-desk job description to the official CCST IT Support exam topics.",
+    "sources": [
+      {
+        "label": "Cisco: CCST IT Support exam and preparation",
+        "url": "https://www.cisco.com/site/us/en/learn/training-certifications/exams/ccst-it-support.html"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "networking-fundamentals": {
+    "focus": "Addressing, DHCP, DNS, switching, routing, ports, Wi-Fi, segmentation, and network documentation.",
+    "route": "Cisco CCST Networking, with further networking study",
+    "credentialType": "Networking industry certification",
+    "steps": [
+      "Review CCST Networking objectives and build a gap list covering addressing, devices, protocols, and basic troubleshooting.",
+      "Use a permitted simulator or supervised lab to configure and explain a small network and document its behavior.",
+      "Check Cisco\u2019s current preparation and exam details; pursue more advanced networking study only after the foundational skills are secure."
+    ],
+    "education": "Network specialist or computer networking associate programs can add routing, switching, security, and work-based experience.",
+    "boundary": "A networking certification is not permission to scan, change, or administer a live network without authorization.",
+    "firstAction": "Explain a small network in a lab diagram and compare it to the CCST Networking objectives.",
+    "sources": [
+      {
+        "label": "Cisco: entry-level support technician certifications",
+        "url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/support-technician/index.html"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "cybersecurity-basics": {
+    "focus": "Everyday account protection, phishing, sharing, backups, scam resistance, and incident reporting.",
+    "route": "Cisco CCST Cybersecurity learning pathway",
+    "credentialType": "Entry-level cybersecurity certification",
+    "steps": [
+      "Use the CCST Cybersecurity objectives to distinguish everyday protective habits from entry-level analyst work.",
+      "Complete additional structured security study and practice only in authorized labs; include detection, incident response, and reporting.",
+      "Confirm the current Cisco exam and registration requirements and use practice results to decide when to schedule."
+    ],
+    "education": "Compare cybersecurity technical certificates and associate or bachelor\u2019s programs for supervised labs, networking prerequisites, and employer links.",
+    "boundary": "Everyday security awareness is not full analyst qualification. TCF completion is not a security license or authorization to investigate other systems.",
+    "firstAction": "Identify which CCST Cybersecurity topics go beyond this course and plan supervised study for them.",
+    "sources": [
+      {
+        "label": "Cisco: entry-level support technician certifications",
+        "url": "https://www.cisco.com/site/us/en/learn/training-certifications/certifications/support-technician/index.html"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "web-design": {
+    "focus": "HTML structure, CSS, responsive layout, accessible navigation, forms, performance, and publishing.",
+    "route": "Accessible portfolio and further web development credentials",
+    "credentialType": "Portfolio / external training or certification",
+    "steps": [
+      "Publish an original responsive page using permitted assets and document keyboard, form, and mobile testing.",
+      "Take W3C WAI\u2019s Digital Accessibility Foundations course to deepen accessibility practice; check the platform\u2019s current certificate options and conditions.",
+      "If seeking a web-development certification, compare the JS Institute web track\u2019s current syllabus with your HTML, CSS, and JavaScript work before registering."
+    ],
+    "education": "Web design, web development, or computer information systems certificates and degrees can add programming, databases, and team projects.",
+    "boundary": "A course certificate is not an accessibility conformance audit, an accredited degree, or a guarantee that a site meets every legal obligation.",
+    "firstAction": "Test your portfolio page using only a keyboard and record one improvement before adding it to your portfolio.",
+    "sources": [
+      {
+        "label": "W3C WAI: Digital Accessibility Foundations",
+        "url": "https://www.w3.org/WAI/courses/foundations-course/"
+      },
+      {
+        "label": "OpenEDG JS Institute: JSE certification",
+        "url": "https://jsinstitute.org/jse-certification"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "javascript-foundations": {
+    "focus": "Values, operators, control flow, arrays, functions, objects, DOM events, validation, and debugging.",
+    "route": "JSE Certified Entry-Level JavaScript Programmer",
+    "credentialType": "Programming industry certification",
+    "steps": [
+      "Compare your skills with the current JSE syllabus, including language behavior, runtime errors, functions, and control flow.",
+      "Build several small original programs with normal, boundary, and invalid-input tests; use the institute\u2019s recommended learning resources for gaps.",
+      "Read the current exam policies and scheduling options, confirm fees and identity requirements, then register when practice shows readiness."
+    ],
+    "education": "Computer programming certificates, software development associate degrees, and computer science degrees offer different levels of algorithms and software engineering.",
+    "boundary": "TCF is introductory preparation, not a JSE exam provider or a substitute for the external certification examination.",
+    "firstAction": "Write and test one small program, then compare your results with the JSE topic list.",
+    "sources": [
+      {
+        "label": "OpenEDG JS Institute: JSE certification",
+        "url": "https://jsinstitute.org/jse-certification"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "data-spreadsheets": {
+    "focus": "Data definitions, cleaning, missingness, formulas, lookups, grouped summaries, percentages, and limitations.",
+    "route": "Excel MOS first; Power BI Data Analyst as a later option",
+    "credentialType": "Software certification / advanced analytics pathway",
+    "steps": [
+      "Use a fictional dataset to create a clean table, validation rules, documented formulas, and a result with limitations.",
+      "Compare your Excel work with the current MOS Excel Associate objectives and confirm the appropriate software version and exam provider.",
+      "For a later analytics role, study the separate Power BI Data Analyst objectives, including preparation, modeling, analysis, and security before considering that exam."
+    ],
+    "education": "Data analytics, accounting, business information systems, or statistics programs can deepen quantitative reasoning beyond software use.",
+    "boundary": "Knowing basic spreadsheets does not establish readiness for the full Power BI certification. A dashboard alone does not prove analytical accuracy.",
+    "firstAction": "Choose the Excel or Power BI route based on a target role and identify three current skill gaps.",
+    "sources": [
+      {
+        "label": "Microsoft: Office Specialist Excel Associate",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/mos-excel-associate-m365-apps/"
+      },
+      {
+        "label": "Microsoft: Power BI Data Analyst Associate",
+        "url": "https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "responsible-ai": {
+    "focus": "Task choice, safe prompts, source verification, bias review, rights, output testing, and human approval.",
+    "route": "IBM SkillsBuild AI fundamentals credential and further AI study",
+    "credentialType": "Digital credential / continuing education",
+    "steps": [
+      "Explore IBM SkillsBuild\u2019s AI credentials and select a fundamentals learning path appropriate to your experience.",
+      "Complete the provider\u2019s required learning and assessments, checking how it issues and verifies the digital credential.",
+      "Build a fictional AI-assisted workflow showing safe inputs, fact checks, bias review, tested outputs, and human approval."
+    ],
+    "education": "Computer science, data science, information systems, or technology ethics courses can deepen technical and governance skills.",
+    "boundary": "An AI fundamentals badge is not an AI engineering license, an accredited degree, or permission to automate high-stakes decisions.",
+    "firstAction": "Compare the provider\u2019s credential requirements with one documented, reviewed AI workflow.",
+    "sources": [
+      {
+        "label": "IBM SkillsBuild: digital credentials",
+        "url": "https://skillsbuild.org/digital-credentials"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "turning-forward": {
+    "focus": "Personal identity, fear responses, discipline, rebuilding priorities, and a 90-day forward plan.",
+    "route": "Adult education, a chosen vocational program, or a supervised peer-service pathway",
+    "credentialType": "Personal development / optional further education",
+    "steps": [
+      "Use your 90-day forward plan to select one concrete education or employment goal rather than collect unrelated certificates.",
+      "Ask the chosen school or training sponsor about admission, placement, costs, accessibility, and whether prior learning can be assessed.",
+      "If your goal is peer support, separately review Georgia peer-specialist eligibility, approved training, assessment, and role boundaries before applying."
+    ],
+    "education": "Explore adult education, a technical certificate, or a human services associate program according to your goal; ask the receiving institution about credit.",
+    "boundary": "This course is personal development, not a counseling license or automatic peer-specialist certification. TCF does not promise transfer credit or employment.",
+    "firstAction": "Choose one school or sponsor and put a real admissions conversation into your 90-day plan.",
+    "sources": [
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      },
+      {
+        "label": "Georgia Mental Health Consumer Network: peer specialist certification",
+        "url": "https://www.gmhcn.org/certified-peer-specialist"
+      },
+      {
+        "label": "BLS: social and human service assistant education",
+        "url": "https://www.bls.gov/ooh/community-and-social-service/social-and-human-service-assistants.htm"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "thought-to-freedom": {
+    "focus": "Recognizing, catching, and replacing the course\u2019s named thinking patterns in specific decisions.",
+    "route": "Further study in human services, psychology, or professional counseling",
+    "credentialType": "Personal learning / separate professional education",
+    "steps": [
+      "Use a thinking-pattern journal to distinguish observations, interpretations, personal responsibility, and alternative actions.",
+      "For work supporting others, compare a human services program with roles that require licensed practice; ask about supervision and ethical limits.",
+      "If pursuing professional counseling, examine NBCC\u2019s education and certification requirements and separately consult the state licensing board for the intended profession."
+    ],
+    "education": "A psychology or human services degree may be a starting point; professional counseling requires its own qualifying graduate education and applicable supervised practice.",
+    "boundary": "The named patterns are educational labels, not diagnoses. Completing this course does not qualify someone to treat mental illness, provide clinical counseling, or deliver a certified offender-treatment program.",
+    "firstAction": "Ask an admissions adviser which degree and supervised training fit the support role you want.",
+    "sources": [
+      {
+        "label": "BLS: social and human service assistant education",
+        "url": "https://www.bls.gov/ooh/community-and-social-service/social-and-human-service-assistants.htm"
+      },
+      {
+        "label": "NBCC: National Certified Counselor requirements",
+        "url": "https://www.nbcc.org/certification/ncc"
+      },
+      {
+        "label": "CSWE: accredited social work degree directory",
+        "url": "https://www.cswe.org/accreditation/program-directory"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "reentry-planning": {
+    "focus": "Identity documents, appointments, transportation, service navigation, supervision communication, and first-month logistics.",
+    "route": "Reentry service employment or human services education",
+    "credentialType": "Workforce experience / education pathway",
+    "steps": [
+      "Complete your own first-month logistics plan and verify resource availability instead of assuming referrals guarantee admission.",
+      "Compare reentry navigator, case aide, and human service assistant job descriptions for actual education, driving, background, and supervision requirements.",
+      "Ask a human services program or employer about supervised placements and the qualifications needed for more responsible casework roles."
+    ],
+    "education": "Compare human services certificates and associate programs; for professional social work, use CSWE\u2019s directory to investigate accredited degree routes and state licensing.",
+    "boundary": "There is no TCF-issued government reentry license. Resource navigation skills do not authorize legal advice, clinical work, or access to protected client records.",
+    "firstAction": "Contact one reentry-service employer or school and ask what an entry-level navigator role requires.",
+    "sources": [
+      {
+        "label": "BLS: social and human service assistant education",
+        "url": "https://www.bls.gov/ooh/community-and-social-service/social-and-human-service-assistants.htm"
+      },
+      {
+        "label": "CSWE: accredited social work degree directory",
+        "url": "https://www.cswe.org/accreditation/program-directory"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "employment-readiness": {
+    "focus": "A truthful, targeted application process, interviews, references, offers, and dependable workplace habits.",
+    "route": "Employer-required training matched to a target occupation",
+    "credentialType": "Job-specific qualification / career education",
+    "steps": [
+      "Choose a target role and separate mandatory qualifications from employer preferences in three current job descriptions.",
+      "Contact a technical college or apprenticeship sponsor about the exact skills credential, practical assessment, and employer connections for that role.",
+      "Build a truthful application portfolio and confirm individual eligibility or background questions with the employer or licensing authority before paying for training."
+    ],
+    "education": "For a longer-term recruiting or HR career, compare business or human resources degree programs and the duties described by BLS; those are separate from job-search readiness.",
+    "boundary": "Completing a job-search course is not a hiring credential for every occupation. It does not erase occupational licensing or employer requirements.",
+    "firstAction": "Pick one target occupation and ask an employer which external credential would actually matter.",
+    "sources": [
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      },
+      {
+        "label": "U.S. Department of Labor: find an apprenticeship",
+        "url": "https://www.apprenticeship.gov/career-seekers"
+      },
+      {
+        "label": "BLS: human resources specialist education",
+        "url": "https://www.bls.gov/ooh/business-and-financial/human-resources-specialists.htm"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "personal-finance": {
+    "focus": "Cash timing, spending priorities, bills, bank questions, credit, debt, and a 90-day money plan.",
+    "route": "Personal financial education; optional professional financial-planning route",
+    "credentialType": "Personal capability / separate professional certification",
+    "steps": [
+      "Complete a cash-flow and debt inventory and choose one financial behavior you can maintain.",
+      "If considering financial planning as a profession, review CFP Board\u2019s education, examination, experience, and ethics requirements.",
+      "Compare qualifying financial-planning education and ask the relevant regulator about any separate registrations or licenses for the services you want to offer."
+    ],
+    "education": "Accounting, finance, or financial-planning degree programs can support professional goals; confirm that a program meets the requirements of the credential you intend to pursue.",
+    "boundary": "This course does not certify financial advisers, grant CFP certification, or authorize investment, tax, or legal services. Personal education and professional qualifications are different.",
+    "firstAction": "Decide whether your next step is your own money plan or professional study, then contact the appropriate provider.",
+    "sources": [
+      {
+        "label": "CFP Board: certification process",
+        "url": "https://www.cfp.net/certification-process"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "relationships-boundaries": {
+    "focus": "Consent, listening, requests, boundary scripts, conflict pauses, trust repair, and safe communication.",
+    "route": "Communication study or a separately qualified helping profession",
+    "credentialType": "Personal skills / optional degree and professional pathway",
+    "steps": [
+      "Practice a concise boundary script and distinguish a request from an attempt to control someone else.",
+      "For a helping career, compare human services, social work, and counseling programs, asking what supervised role each prepares you for.",
+      "Before offering therapy or regulated counseling, check the exact state license and education requirements; a private communication course is not equivalent."
+    ],
+    "education": "Communications coursework can support everyday skills. Accredited social work or qualifying counseling degrees lead toward separate professional routes.",
+    "boundary": "Relationship skills are not a relationship-counselor license. No one must reconcile, grant access, or disclose trauma to earn course completion.",
+    "firstAction": "Choose a communication skill to practice, or ask a degree adviser about the professional role that interests you.",
+    "sources": [
+      {
+        "label": "CSWE: accredited social work degree directory",
+        "url": "https://www.cswe.org/accreditation/program-directory"
+      },
+      {
+        "label": "NBCC: National Certified Counselor requirements",
+        "url": "https://www.nbcc.org/certification/ncc"
+      },
+      {
+        "label": "BLS: social and human service assistant education",
+        "url": "https://www.bls.gov/ooh/community-and-social-service/social-and-human-service-assistants.htm"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "entrepreneurship": {
+    "focus": "Customer problems, capacity, costs, pricing, small tests, agreements, delivery, and a responsible launch.",
+    "route": "SBDC advising, business education, and activity-specific registration",
+    "credentialType": "Business development / required registrations as applicable",
+    "steps": [
+      "Bring your small-test results, startup budget, and service description to an SBA resource partner or Small Business Development Center.",
+      "Confirm business registration, local occupational tax or business-license requirements, tax obligations, insurance, and any regulated trade rules for the actual service.",
+      "Revise your launch plan using verified costs and a deliverable customer agreement; choose further training for a specific business gap."
+    ],
+    "education": "Business administration, entrepreneurship, bookkeeping, or marketing certificates and degrees can deepen selected operating skills.",
+    "boundary": "There is no universal entrepreneur certification that authorizes every business. An LLC filing or training certificate does not replace trade, professional, or local approvals.",
+    "firstAction": "Schedule an SBDC conversation with a one-page customer offer and startup cost estimate.",
+    "sources": [
+      {
+        "label": "SBA: local small business counseling and training",
+        "url": "https://www.sba.gov/counseling/local-assistance/"
+      },
+      {
+        "label": "Technical College System of Georgia: program finder",
+        "url": "https://www.tcsg.edu/find-a-college/programs/"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "housing-stability": {
+    "focus": "Housing search, affordability, applications, lease terms, move-in records, maintenance, and household agreements.",
+    "route": "Housing navigation skills; optional HUD housing counselor certification",
+    "credentialType": "Personal stability / separate counselor credential",
+    "steps": [
+      "Finish a housing plan with verified listings, document needs, budget, and emergency alternatives.",
+      "For a housing-counseling career, review HUD\u2019s certification pathway and training before taking its examination.",
+      "Confirm the employment and certification process: HUD certification requires passing the exam and working for an agency approved to participate in HUD\u2019s housing counseling program."
+    ],
+    "education": "Human services, social work, or community development study can support housing-service roles; ask employers which degree or training they require.",
+    "boundary": "Finding housing for yourself is different from being a HUD-certified counselor, licensed real estate professional, or attorney. TCF does not award those credentials.",
+    "firstAction": "Verify one housing option, or contact a HUD-approved agency about its counselor hiring requirements.",
+    "sources": [
+      {
+        "label": "HUD: housing counselor certification",
+        "url": "https://hudhousingcounselors.hud.gov/certification/"
+      },
+      {
+        "label": "BLS: social and human service assistant education",
+        "url": "https://www.bls.gov/ooh/community-and-social-service/social-and-human-service-assistants.htm"
+      },
+      {
+        "label": "CSWE: accredited social work degree directory",
+        "url": "https://www.cswe.org/accreditation/program-directory"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "stress-resilience": {
+    "focus": "Recognizing stress signals, grounding, overload, routines, support requests, and recovery from setbacks.",
+    "route": "Peer specialist training or a separate behavioral-health degree route",
+    "credentialType": "Personal wellbeing / optional peer credential",
+    "steps": [
+      "Use the resilience plan to identify workable routines, supportive people, and signs that professional support is needed.",
+      "If interested in peer support, review GMHCN\u2019s current Georgia eligibility, application, approved training, and examination process; lived recovery experience has program-specific criteria.",
+      "For clinical roles, choose the appropriate accredited or qualifying degree, supervised experience, and state licensure route instead of treating a peer credential as a clinical license."
+    ],
+    "education": "Human services or community health study can support nonclinical roles; counseling, social work, and other clinical professions have distinct advanced education requirements.",
+    "boundary": "This is not treatment, diagnosis, crisis-care qualification, or an approved peer-specialist training. A TCF certificate does not authorize clinical services.",
+    "firstAction": "Choose one sustainable wellbeing routine, or ask the peer-certification provider whether its route fits your intended role.",
+    "sources": [
+      {
+        "label": "Georgia Mental Health Consumer Network: peer specialist certification",
+        "url": "https://www.gmhcn.org/certified-peer-specialist"
+      },
+      {
+        "label": "BLS: community health worker training",
+        "url": "https://www.bls.gov/ooh/community-and-social-service/community-health-workers.htm"
+      },
+      {
+        "label": "NBCC: National Certified Counselor requirements",
+        "url": "https://www.nbcc.org/certification/ncc"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  },
+  "purpose-leadership": {
+    "focus": "Values, accountable service, listening, volunteering, facilitation, feedback, and evidence of contribution.",
+    "route": "Supervised community service and further leadership education",
+    "credentialType": "Experience portfolio / optional education",
+    "steps": [
+      "Choose a community need and agree on a limited service role, supervision, reliability expectations, and a measurable contribution.",
+      "Keep a contribution portfolio showing commitments, feedback, repair, and results; ask a nonprofit or community organization about its volunteer training.",
+      "For a professional facilitation or staff-development path, compare education or organizational-development programs and actual employer qualification requirements."
+    ],
+    "education": "Nonprofit management, public administration, education, organizational development, or social work programs serve different leadership goals; compare degree content before enrolling.",
+    "boundary": "There is no universal government community-leadership license. Service experience does not itself establish a counseling, social work, or teaching license.",
+    "firstAction": "Ask one community organization what a useful, supervised first contribution would look like.",
+    "sources": [
+      {
+        "label": "BLS: training and development specialist education",
+        "url": "https://www.bls.gov/ooh/business-and-financial/training-and-development-specialists.htm"
+      },
+      {
+        "label": "BLS: social and human service assistant education",
+        "url": "https://www.bls.gov/ooh/community-and-social-service/social-and-human-service-assistants.htm"
+      },
+      {
+        "label": "CSWE: accredited social work degree directory",
+        "url": "https://www.cswe.org/accreditation/program-directory"
+      }
+    ],
+    "reviewed": "2026-11-30"
+  }
+}
