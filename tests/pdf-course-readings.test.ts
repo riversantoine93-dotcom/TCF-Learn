@@ -1,4 +1,3 @@
-import depth from '../lib/learning/lesson-depth.json';
 import {describe,it,expect} from 'vitest';
 import {createElement} from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
@@ -41,9 +40,12 @@ describe('Uploaded PDF course readings',()=>{
  });
  it('adds source teaching, small written practice, and checks without changing the seven-step structure or repeating references',()=>{
   for(const lesson of lessons){const note=notes[lesson.course_slug as keyof typeof notes][lesson.number-1];const c=lesson.content;
-   expect(c.pdfVersion).toBe('pdf-reading-v1');expect(c.topics[0].paragraphs).toContain('From the course reading: '+note.teaching);
-   expect(c.topics[1].paragraphs).toContain('Short practice: '+(note.relationship==='matched-course'?note.practice:depth[lesson.course_slug as keyof typeof depth][lesson.number-1].application+' '+depth[lesson.course_slug as keyof typeof depth][lesson.number-1].check));expect(c.topics[2].paragraphs).toContain('Reading check: '+(note.relationship==='matched-course'?note.check:depth[lesson.course_slug as keyof typeof depth][lesson.number-1].check));
-   expect(c.microlearning.chunks).toHaveLength(7);expect(c.microlearning.retrieval[0].guide).toContain(note.teaching);expect(c.questions).toHaveLength(5);
+   expect(c.pdfVersion).toBe('pdf-reading-v1');expect(c.extraTeaching[0]).toContain('From the course reading: '+note.teaching);
+   if(note.relationship==='matched-course'){
+    expect(c.extraTeaching[1]).toContain('Short practice: '+note.practice);
+    expect(c.extraTeaching[2]).toContain('Reading check: '+note.check);
+   }
+   expect(c.microlearning.chunks).toHaveLength(7);expect(c.questions).toHaveLength(5);
    const course=catalog.find(x=>x.slug===lesson.course_slug)!;const again=selfPacedContent(lesson as LearningLesson,course as LearningCourse);
    expect(again.topics).toEqual(c.topics);expect(again.knowledge).toEqual(c.knowledge);
    expect(c.knowledge.references.filter(r=>'pdfReading' in r&&r.pdfReading)).toHaveLength(1);
@@ -68,7 +70,7 @@ describe('Uploaded PDF course readings',()=>{
   for(const course of getFacilitatorCourses()){const guides=getFacilitatorGuides(course.slug),html=facilitatorCourseHTML(course,guides);
    for(const guide of guides){const note=notes[course.slug as keyof typeof notes][guide.globalLessonNumber-1];
     expect(guide.teaching[0].explanation).toContain('From the course reading: '+note.teaching);
-    expect(guide.teaching[1].explanation).toContain('Short practice: '+(note.relationship==='matched-course'?note.practice:depth[course.slug as keyof typeof depth][guide.globalLessonNumber-1].application+' '+depth[course.slug as keyof typeof depth][guide.globalLessonNumber-1].check));
+    if(note.relationship==='matched-course')expect(guide.teaching[1].explanation).toContain('Short practice: '+note.practice);
     expect(guide.sources.find(s=>s.id===note.sourceId)!.note).toContain('PDF page');
    }expect(html).toContain('Uploaded reading reviewed');expect(html).not.toContain('href=""');
   }

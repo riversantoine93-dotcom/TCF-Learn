@@ -6,7 +6,7 @@ import {supabase} from '@/lib/supabase';
 import {LearningShell,LearningIcon} from './LearningHub';
 import MicroLesson from './MicroLesson';
 import CoursePathway from './CoursePathway';
-import {CURRENT_ASSESSMENT_VERSION} from '@/lib/learning/assessment';
+import {CURRENT_ASSESSMENT_VERSION,PREVIOUS_ASSESSMENT_VERSIONS} from '@/lib/learning/assessment';
 import LearningReviewQueue from './LearningReviewQueue';
 import type {LearningCourse,LearningLesson} from '@/lib/learning/types';
 import {moduleOpeners} from '@/lib/module-openers';
@@ -24,7 +24,9 @@ export default function LearningPlayer({slug,number}:{slug:string;number?:number
  async function authHeaders():Promise<Record<string,string>>{if(!supabase)return {};const {data,error}=await supabase.auth.getSession();if(error)throw error;return data.session?{Authorization:`Bearer ${data.session.access_token}`}:{}}
  useEffect(()=>{if(loading)return;let cancelled=false;setBusy(true);setError('');setLesson(null);setLegacyNotes([]);setReflection('');setAction('');setAnswers([]);setResults([]);setCompleted(false);
  (async()=>{const headers=await authHeaders();const r=await fetch('/api/learning/catalog',{headers,cache:'no-store'});const payload=await r.json();if(!r.ok)throw Error(payload.error);const current=payload.courses.find((c:LearningCourse)=>c.slug===slug);if(!cancelled)setCourse(current);
- if(number){const response=await fetch(`/api/learning/lesson?course=${encodeURIComponent(slug)}&number=${number}`,{headers,cache:'no-store'});const data=await response.json();if(!response.ok)throw Error(data.error);let draft,earlierDraft;try{draft=JSON.parse(localStorage.getItem(draftKey)||'null');earlierDraft=JSON.parse(localStorage.getItem(draftKey.replace(`:${CURRENT_ASSESSMENT_VERSION}`,''))||'null')}catch{}
+ if(number){const response=await fetch(`/api/learning/lesson?course=${encodeURIComponent(slug)}&number=${number}`,{headers,cache:'no-store'});const data=await response.json();if(!response.ok)throw Error(data.error);const priorKeys=[...PREVIOUS_ASSESSMENT_VERSIONS.map(version=>draftKey.replace(`:${CURRENT_ASSESSMENT_VERSION}`,`:${version}`)),draftKey.replace(`:${CURRENT_ASSESSMENT_VERSION}`,'')];
+ function readDraft(key:string){try{return JSON.parse(localStorage.getItem(key)||'null')}catch{return null}}
+ const draft=readDraft(draftKey),earlierDraft=priorKeys.map(readDraft).find(Boolean);
  if(!cancelled){setLesson(data.lesson);setLegacyNotes(data.legacyNotes||[]);setReflection(draft?.reflection??earlierDraft?.reflection??data.progress?.reflection??'');setAction(draft?.action??earlierDraft?.action??data.progress?.action??'');setAnswers(draft?.answers??data.progress?.answers??[]);setCompleted(Boolean(data.progress?.completed_at)||data.previouslyCompleted);}}
  })().catch(e=>{if(!cancelled)setError(e.message||'Unable to load this course.')}).finally(()=>{if(!cancelled)setBusy(false)});return()=>{cancelled=true};},[slug,number,user,loading,attempt,draftKey]);
  useEffect(()=>{if(!user||busy||!lesson||lesson.number!==number)return;try{localStorage.setItem(draftKey,JSON.stringify({reflection,action,answers,assessmentRevision:lesson?.content.assessmentRevision}))}catch{}},[reflection,action,answers,busy,lesson,number,draftKey,user]);

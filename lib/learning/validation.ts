@@ -1,4 +1,4 @@
-export type AssessmentQuestion={id:string;prompt:string;options:string[];correctIndex:number;feedback:string};
+export type AssessmentQuestion={id:string;prompt:string;options:string[];correctIndex:number;feedback:string;reviewStep?:number};
 export function gradeKnowledgeCheck(answers:unknown,questions:AssessmentQuestion[]){
  const selected=Array.isArray(answers)?answers:[];
  const results=questions.map((q,i)=>({id:q.id,correct:Number.isInteger(selected[i])&&selected[i]===q.correctIndex,feedback:q.feedback}));

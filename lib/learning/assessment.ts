@@ -1,2 +1,5 @@
-export const CURRENT_ASSESSMENT_VERSION='course-specific-v3';
-export const ACCEPTED_COMPLETION_VERSIONS=['self-paced-v2',CURRENT_ASSESSMENT_VERSION] as const;
+import {CURRENT_ASSESSMENT_VERSION} from './assessment-version.mjs';
+
+export {CURRENT_ASSESSMENT_VERSION};
+export const PREVIOUS_ASSESSMENT_VERSIONS = ['course-specific-v3', 'self-paced-v2'] as const;
+export const ACCEPTED_COMPLETION_VERSIONS = [...PREVIOUS_ASSESSMENT_VERSIONS, CURRENT_ASSESSMENT_VERSION] as const;

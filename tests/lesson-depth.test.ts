@@ -1,4 +1,6 @@
 import {describe,it,expect} from 'vitest';
+import {CURRENT_ASSESSMENT_VERSION} from '../lib/learning/assessment';
+import plain from '../lib/learning/plain-lessons.json';
 import depth from '../lib/learning/lesson-depth.json';
 import lessons from '../scripts/learning-lessons.json';
 import catalog from '../lib/learning/catalog.json';
@@ -15,9 +17,10 @@ describe('Specific source-grounded lesson teaching',()=>{
     expect([row.explanation,row.application,row.check].join(' ').split(/\s+/).length).toBeGreaterThanOrEqual(45);
     const lesson=lessons.find(l=>l.course_slug===course.slug&&l.number===row.number)!;
     expect(lesson.content.depthVersion).toBe('source-depth-v1');
-    expect(lesson.content.topics[0].paragraphs).toContain(row.explanation);
-    expect(lesson.content.topics[1].paragraphs).toContain('Worked application: '+row.application);
-    expect(lesson.content.topics[2].paragraphs).toContain('Practical check: '+row.check);
+    expect(lesson.content.topics[0].paragraphs).toContain(plain[course.slug as keyof typeof plain][row.number-1].rule);
+    expect(lesson.content.extraTeaching[0]).toContain(row.explanation);
+    expect(lesson.content.extraTeaching[1]).toContain('Worked application: '+row.application);
+    expect(lesson.content.extraTeaching[2]).toContain('Practical check: '+row.check);
     expect(lesson.content.knowledge.references.some(r=>r.sourceId===row.sourceId)).toBe(true);
     expect(knowledgeSources[row.sourceId]).toBeDefined();
    }
@@ -27,7 +30,7 @@ describe('Specific source-grounded lesson teaching',()=>{
  it('uses lesson-specific concepts and exercises instead of category-wide quiz boilerplate',()=>{
   const prompts=new Set<string>();
   for(const row of lessons){
-   expect(row.content.assessmentRevision).toBe('course-specific-v3');
+   expect(row.content.assessmentRevision).toBe(CURRENT_ASSESSMENT_VERSION);
    for(const q of row.content.questions){expect(prompts.has(q.prompt)).toBe(false);prompts.add(q.prompt);expect(q.options.join(' ')).not.toContain('One apparently successful result proves');}
   }
   expect(prompts.size).toBe(2370);

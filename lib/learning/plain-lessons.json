@@ -1,0 +1,2906 @@
+{
+  "turning-forward": [
+    {
+      "title": "You Are Not Starting Over",
+      "rule": "You bring skills and lessons from your past.",
+      "practice": "Name one skill you already use.",
+      "check": "Give one real example of using that skill."
+    },
+    {
+      "title": "Fear Is Information, Not Instruction",
+      "rule": "Fear can warn you. It can't tell you what will happen.",
+      "practice": "Write the worst case, the most likely case, and one step for this week.",
+      "check": "Make sure the step is small and in your control."
+    },
+    {
+      "title": "The First Discipline: Structure",
+      "rule": "A simple plan gives each key task a time and place.",
+      "practice": "Pick a time for one task you tend to put off.",
+      "check": "Try the plan and see if the task gets done."
+    },
+    {
+      "title": "Name the Real Threat",
+      "rule": "A real threat has facts you can point to.",
+      "practice": "Write what happened and what you think might happen.",
+      "check": "Mark which parts you can check today."
+    },
+    {
+      "title": "The Avoidance Tax",
+      "rule": "Putting a task off can make it cost more later.",
+      "practice": "Compare the cost of doing the task today with the cost of a delay.",
+      "check": "Name the first cost you can still avoid."
+    },
+    {
+      "title": "Build a Courage Ladder",
+      "rule": "A courage ladder starts with one small step.",
+      "practice": "Put three steps in order from easy to hard.",
+      "check": "Choose a first step you can do safely."
+    },
+    {
+      "title": "Motivation Is a Visitor",
+      "rule": "Your drive to act can rise and fall.",
+      "practice": "Set a time to start even on a hard day.",
+      "check": "Check whether the plan works when you feel tired."
+    },
+    {
+      "title": "Design Your Minimum Standard",
+      "rule": "A minimum is a small task you can keep doing.",
+      "practice": "Pick the smallest useful version of your task.",
+      "check": "Make sure it still moves you toward your goal."
+    },
+    {
+      "title": "Build Your Weekly Operating System",
+      "rule": "A weekly plan makes room for tasks and changes.",
+      "practice": "Set a time to plan, do the work, and check it.",
+      "check": "Leave space for a task that takes longer than you think."
+    },
+    {
+      "title": "Not Everyone Can Follow You Forward",
+      "rule": "People may take different paths as you grow.",
+      "practice": "Name one change you need to make in a friendship.",
+      "check": "Say what you can do without telling the other person what to do."
+    },
+    {
+      "title": "Stop Over-Explaining",
+      "rule": "A clear answer can be brief and kind.",
+      "practice": "Give one reason, then say what you can offer.",
+      "check": "Read it back and remove details the person does not need."
+    },
+    {
+      "title": "Trust Is Built in Layers",
+      "rule": "Trust grows through small acts you can see.",
+      "practice": "Make one promise you know you can keep.",
+      "check": "Check if you did the thing you said you would do."
+    },
+    {
+      "title": "Face the Numbers",
+      "rule": "A list of money in and bills due shows what you can spend.",
+      "practice": "Write down the cash you have and the bills due soon.",
+      "check": "Keep money you might get on a separate list."
+    },
+    {
+      "title": "Stability Before Appearance",
+      "rule": "Basic needs come first when money is tight.",
+      "practice": "Put rent, food, and rides on your list before wants.",
+      "check": "Make sure each need has money set aside."
+    },
+    {
+      "title": "Create a Rebuild Sequence",
+      "rule": "Some steps must happen before others can start.",
+      "practice": "Put the step that unlocks the next task first.",
+      "check": "Check the dates for both steps."
+    },
+    {
+      "title": "Pain Is Material, Not the Mission",
+      "rule": "A hard time can teach you things you can use.",
+      "practice": "Name a skill or lesson you took from a tough time.",
+      "check": "Keep the parts of your story you want to keep private."
+    },
+    {
+      "title": "Purpose Requires Usefulness",
+      "rule": "Purpose helps guide the work you choose.",
+      "practice": "Ask what kind of help the person or group needs.",
+      "check": "See if your idea meets a need they named."
+    },
+    {
+      "title": "Serve Without Self-Abandonment",
+      "rule": "You can help and still protect your own needs.",
+      "practice": "State the time or help you can give.",
+      "check": "Make sure the plan leaves room for rest and other duties."
+    },
+    {
+      "title": "Survival Is Not the Same as Leadership",
+      "rule": "Leaders share clear plans and make room for others to speak.",
+      "practice": "Ask for input before you make a group choice.",
+      "check": "Say who will do what and when."
+    },
+    {
+      "title": "Accountability Without Shame",
+      "rule": "You can own what you did and choose how to fix it.",
+      "practice": "Name the act, its effect, and one way to make things right.",
+      "check": "Check if the other person has agreed to the next step."
+    },
+    {
+      "title": "Create Your Leadership Code",
+      "rule": "A leadership code says how you plan to act under stress.",
+      "practice": "Write one rule you want to follow in a hard talk.",
+      "check": "Make sure it tells you what to do in that moment."
+    },
+    {
+      "title": "Measure Evidence, Not Emotion",
+      "rule": "A record of what you did helps you see change over time.",
+      "practice": "Pick one sign of growth you can track each week.",
+      "check": "Use the same way to count it each time."
+    },
+    {
+      "title": "Build a 90-Day Forward Plan",
+      "rule": "A 90-day plan works best with small steps and dates.",
+      "practice": "Give each goal a first step and a day to check it.",
+      "check": "Ask what help you may need before each due date."
+    },
+    {
+      "title": "Create a Return Plan",
+      "rule": "A return plan helps you restart after a break.",
+      "practice": "Write what you will do the next time you miss a step.",
+      "check": "Pick a restart you can make without waiting for a new week."
+    }
+  ],
+  "thought-to-freedom": [
+    {
+      "title": "The Closed Channel: Recognize It",
+      "rule": "A closed channel starts when you shut out a fact before you hear it.",
+      "practice": "Pick out the fact that was ignored.",
+      "check": "Check whether the person heard it before they said no."
+    },
+    {
+      "title": "The Closed Channel: Catch It in Real Life",
+      "rule": "Keep what you saw apart from what you think it means.",
+      "practice": "Write what was said, what you thought, and how you acted.",
+      "check": "Mark any guess that still needs a fact to back it up."
+    },
+    {
+      "title": "The Closed Channel: Correct the Thought",
+      "rule": "You can hear a concern and still ask for proof.",
+      "practice": "Ask for one clear example of the problem.",
+      "check": "Use the example to decide what part you can check."
+    },
+    {
+      "title": "Viewing Self as a Good Person: Recognize It",
+      "rule": "Good plans and good acts are two different things.",
+      "practice": "Name what the person did and who it hurt.",
+      "check": "Look at the effect even if the person meant well."
+    },
+    {
+      "title": "Viewing Self as a Good Person: Catch It in Real Life",
+      "rule": "Saying what went wrong can help you find a fix.",
+      "practice": "Tell what you did without putting a label on yourself.",
+      "check": "Use words that someone who was there could check."
+    },
+    {
+      "title": "Viewing Self as a Good Person: Correct the Thought",
+      "rule": "Taking care of harm starts with owning the act.",
+      "practice": "Say what you did and name a fair way to make it right.",
+      "check": "Ask what help is welcome before you act."
+    },
+    {
+      "title": "Victimstance: Recognize It",
+      "rule": "Harm can be real even when you have a choice about what to do next.",
+      "practice": "Name what was unfair and find one choice you still have.",
+      "check": "Keep the harm and your next choice as two parts of the story."
+    },
+    {
+      "title": "Victimstance: Catch It in Real Life",
+      "rule": "A clear list shows what got in your way and what help you need.",
+      "practice": "Write the barrier, its effect, and one step you can take.",
+      "check": "Check which part needs help from someone else."
+    },
+    {
+      "title": "Victimstance: Correct the Thought",
+      "rule": "You can ask for a fair change when a rule blocks you.",
+      "practice": "Save the facts and ask the right person for help.",
+      "check": "State the change you need in one clear line."
+    },
+    {
+      "title": "Lack of Effort: Recognize It",
+      "rule": "A hard task can point to a skill or tool you need.",
+      "practice": "Name the exact part of the job you find hard.",
+      "check": "Ask if time, tools, skill, or help would make it easier."
+    },
+    {
+      "title": "Lack of Effort: Catch It in Real Life",
+      "rule": "A delay can feel good now and still leave a task undone.",
+      "practice": "Note what led you to put the task off.",
+      "check": "Check what is still due and when."
+    },
+    {
+      "title": "Lack of Effort: Correct the Thought",
+      "rule": "A small start can help you move on a hard task.",
+      "practice": "Choose one part of the job you can start now.",
+      "check": "Make sure that part moves the job forward."
+    },
+    {
+      "title": "Lack of Interest in Responsible Performance: Recognize It",
+      "rule": "A job you agreed to still has a standard when it feels dull.",
+      "practice": "Ask what good work should look like on that job.",
+      "check": "Speak up if the task is unsafe or the steps are unclear."
+    },
+    {
+      "title": "Lack of Interest in Responsible Performance: Catch It in Real Life",
+      "rule": "A work pattern shows up in what gets done or missed.",
+      "practice": "List missed tasks or checks and when they happened.",
+      "check": "Look for a step that was missed more than once."
+    },
+    {
+      "title": "Lack of Interest in Responsible Performance: Correct the Thought",
+      "rule": "A plan to do better needs a clear change in how you work.",
+      "practice": "Add a reminder or ask for a short lesson on the hard part.",
+      "check": "Ask for feedback after you try the new step."
+    },
+    {
+      "title": "Ownership Attitude: Recognize It",
+      "rule": "Other people get to choose how they spend their time and share their things.",
+      "practice": "Ask before you use a thing that belongs to someone else.",
+      "check": "Look for a clear yes before you go ahead."
+    },
+    {
+      "title": "Ownership Attitude: Catch It in Real Life",
+      "rule": "A request gives the other person room to say no.",
+      "practice": "Take a demand and turn it into a question.",
+      "check": "Make sure you can accept either answer."
+    },
+    {
+      "title": "Ownership Attitude: Correct the Thought",
+      "rule": "A no is a good time to look for another safe choice.",
+      "practice": "Accept the answer and pick an option you can do on your own.",
+      "check": "Keep pressure and threats out of your reply."
+    },
+    {
+      "title": "Fear of Fear: Recognize It",
+      "rule": "Fear is a feeling. Your guess about what fear will do is a thought.",
+      "practice": "Write down the feeling and the thought on their own lines.",
+      "check": "Check if there is a real risk that needs care."
+    },
+    {
+      "title": "Fear of Fear: Catch It in Real Life",
+      "rule": "A task you put off and a feeling you dread are two different things.",
+      "practice": "Write which task you skipped and which feeling you wanted to avoid.",
+      "check": "Check what action the task still calls for."
+    },
+    {
+      "title": "Fear of Fear: Correct the Thought",
+      "rule": "A safe small step is a way to act while you feel fear.",
+      "practice": "Pick one step and ask for help if you need it.",
+      "check": "Make the step smaller if it is too hard to start."
+    },
+    {
+      "title": "Lack of Time Perspective: Recognize It",
+      "rule": "A choice that helps now can cause a problem later.",
+      "practice": "Name one short gain and one later cost.",
+      "check": "Check what else you may need that day or week."
+    },
+    {
+      "title": "Lack of Time Perspective: Catch It in Real Life",
+      "rule": "A due date only tells you when the work must end.",
+      "practice": "Write down what you need to do before that day.",
+      "check": "Allow time for a ride, a wait, or help from someone else."
+    },
+    {
+      "title": "Lack of Time Perspective: Correct the Thought",
+      "rule": "A good plan has a start date and a time to check it.",
+      "practice": "Set a time to do the first task and time to deal with delays.",
+      "check": "Put both dates where you can see them."
+    },
+    {
+      "title": "Power Thrust: Recognize It",
+      "rule": "You can make a strong request without trying to control a person.",
+      "practice": "State what you need and give the other person room to reply.",
+      "check": "Check whether your words ask for help or seek to force a yes."
+    },
+    {
+      "title": "Power Thrust: Catch It in Real Life",
+      "rule": "A hard talk can get worse when people cut each other off.",
+      "practice": "Notice when your voice rises or you stop hearing the other person.",
+      "check": "Say what that change did to the talk."
+    },
+    {
+      "title": "Power Thrust: Correct the Thought",
+      "rule": "A firm reply can respect the other person and still raise a concern.",
+      "practice": "State the concern and ask who can help if the two of you get stuck.",
+      "check": "Check that the step aims to fix the problem."
+    },
+    {
+      "title": "Uniqueness: Recognize It",
+      "rule": "A rule may still apply when your case feels different.",
+      "practice": "Ask which rule covers your case and who can make a change.",
+      "check": "Look for an answer from the person with that role."
+    },
+    {
+      "title": "Uniqueness: Catch It in Real Life",
+      "rule": "Asking for a change and getting it are two different steps.",
+      "practice": "Write down the rule, your request, and the reply you have so far.",
+      "check": "Wait for clear proof that a change was approved."
+    },
+    {
+      "title": "Uniqueness: Correct the Thought",
+      "rule": "You can ask for a change when a rule does not fit your needs.",
+      "practice": "Explain the need and ask about one fair option.",
+      "check": "Check the reply and which options are still open."
+    }
+  ],
+  "construction-readiness": [
+    {
+      "title": "Site roles",
+      "rule": "The crew lead can explain who has the right to change a task.",
+      "practice": "Mark who gives directions to each crew on the site map.",
+      "check": "Ask the site lead who signs off before work changes."
+    },
+    {
+      "title": "Hazard recognition",
+      "rule": "A hazard is something that can hurt a person.",
+      "practice": "Point out a hazard in the work area and who may get hurt.",
+      "check": "Name one way the crew can keep people away from it."
+    },
+    {
+      "title": "Protective equipment",
+      "rule": "PPE means gear you wear to help protect your body.",
+      "practice": "Match the gear to a sample job and check that it fits.",
+      "check": "Look for damage and ask the lead what gear the task calls for."
+    },
+    {
+      "title": "Stop-work communication",
+      "rule": "A new risk or a vague order is a reason to pause.",
+      "practice": "Tell the lead what you saw and where you saw it.",
+      "check": "Get a clear answer before work starts again."
+    },
+    {
+      "title": "Hand-tool inspection",
+      "rule": "A broken tool can hurt the person who uses it.",
+      "practice": "Look for a loose grip, a crack, or a missing guard.",
+      "check": "Set the tool aside and tell the crew lead what you found."
+    },
+    {
+      "title": "Measuring accurately",
+      "rule": "The mark you start from changes the number you read.",
+      "practice": "Hold the tape straight and write the number with its unit.",
+      "check": "Measure again from the same mark to check your work."
+    },
+    {
+      "title": "Drawing scales",
+      "rule": "A scale shows how much real space a line stands for.",
+      "practice": "Use the scale on the plan to read a sample wall length.",
+      "check": "Check the written size first when a copy looks stretched."
+    },
+    {
+      "title": "Material identification",
+      "rule": "The plan tells you which kind of material the job needs.",
+      "practice": "Match each sample label to the material list.",
+      "check": "Ask before you use a different part."
+    },
+    {
+      "title": "Safe material storage",
+      "rule": "A safe stack stays put and leaves a clear path.",
+      "practice": "Draw where each load can sit on a site map.",
+      "check": "Check that doors and walkways stay open."
+    },
+    {
+      "title": "Work sequencing",
+      "rule": "Some work must be checked before it gets covered.",
+      "practice": "Put the tasks and sign-offs in order on paper.",
+      "check": "Find the check that must happen before the wall is closed."
+    },
+    {
+      "title": "Quality checkpoints",
+      "rule": "A good work check gives you a clear rule to use.",
+      "practice": "Write the size or fit the plan calls for before work starts.",
+      "check": "Compare the result with the rule on the plan."
+    },
+    {
+      "title": "Jobsite housekeeping",
+      "rule": "Clean paths help the whole crew move without getting hurt.",
+      "practice": "Make a short list of what goes in each waste bin.",
+      "check": "Keep sharp scraps out of bags meant for loose trash."
+    },
+    {
+      "title": "Reporting problems",
+      "rule": "A useful report tells the lead exactly what you saw.",
+      "practice": "Name the place, time, and part of the job that is affected.",
+      "check": "Keep guesses about the cause out of the facts."
+    },
+    {
+      "title": "Entry-level career paths",
+      "rule": "A helper and a paid trainee can have different job rules.",
+      "practice": "Compare two local jobs and list what each asks for.",
+      "check": "Check the training and entry rules with the program."
+    },
+    {
+      "title": "Readiness plan",
+      "rule": "A first-week plan gives you a way to get to work and ask for help.",
+      "practice": "Write an arrival time, a backup ride, and a person to call.",
+      "check": "Check who to tell if you think you may be late."
+    }
+  ],
+  "carpentry-fundamentals": [
+    {
+      "title": "Wood properties",
+      "rule": "Grain is the line pattern in wood. Damp wood can swell.",
+      "practice": "Compare the grain and size of two sample boards.",
+      "check": "Check for a change in size before you plan to use a board."
+    },
+    {
+      "title": "Lumber dimensions",
+      "rule": "The name on a board may not match its true size.",
+      "practice": "Read its name and write down the width you measure.",
+      "check": "Use the size you measured when you check the fit."
+    },
+    {
+      "title": "Reading fractions",
+      "rule": "A fraction shows part of an inch.",
+      "practice": "Put two tape marks in order by how far they are from zero.",
+      "check": "Check that you used equal parts of an inch for both marks."
+    },
+    {
+      "title": "Square and level",
+      "rule": "Square means a right angle. Level means flat. Plumb means straight up and down.",
+      "practice": "Match each check to a sample drawing of a wall or shelf.",
+      "check": "Use the word that tells what you are checking."
+    },
+    {
+      "title": "Layout marks",
+      "rule": "A cut mark needs a clear side for the scrap piece.",
+      "practice": "Draw a cut line and put an X on the waste side.",
+      "check": "Check the finished size on the part you plan to keep."
+    },
+    {
+      "title": "Fastener selection",
+      "rule": "The right screw or nail depends on the job and the plan.",
+      "practice": "Compare the size, type, and use on two part labels.",
+      "check": "Ask a trainer before you swap a part that holds a load."
+    },
+    {
+      "title": "Joinery concepts",
+      "rule": "A joint is where two pieces meet.",
+      "practice": "Draw how the wood meets in a butt joint and a lap joint.",
+      "check": "Check that your drawing shows where the boards touch."
+    },
+    {
+      "title": "Framing vocabulary",
+      "rule": "Wall parts do different jobs. Some carry weight.",
+      "practice": "Label a stud, a plate, and a header on a drawing.",
+      "check": "Get a skilled person to check the plan before any change to a real wall."
+    },
+    {
+      "title": "Sheet materials",
+      "rule": "A sheet can look right and still be the wrong type for a job.",
+      "practice": "Read the stamp for the grade and thickness.",
+      "check": "Check where the maker says it can be used."
+    },
+    {
+      "title": "Cut planning",
+      "rule": "A cut list gives the name, count, and size of each part.",
+      "practice": "Write a cut list for a small box on paper.",
+      "check": "Check the size and count of each part before any cut."
+    },
+    {
+      "title": "Sanding concepts",
+      "rule": "Rough sandpaper takes off more wood. Fine paper leaves smaller marks.",
+      "practice": "Put three grit sizes in the order your shop plan calls for.",
+      "check": "Check what the plan says about dust and gear before real work."
+    },
+    {
+      "title": "Surface finishing",
+      "rule": "A wood finish needs the right prep and time to dry.",
+      "practice": "Find the prep and drying steps on a product label.",
+      "check": "Check what the label says about fresh air and safe use."
+    },
+    {
+      "title": "Troubleshooting fit",
+      "rule": "A tight fit can have more than one cause.",
+      "practice": "Check size, angle, and any raised spot in a paper example.",
+      "check": "Write down the gap before asking what should be changed."
+    },
+    {
+      "title": "Estimating materials",
+      "rule": "A material estimate starts with the sizes and counts on the plan.",
+      "practice": "Add the board lengths you need for a sample job.",
+      "check": "Check how much you can get from each stock length."
+    },
+    {
+      "title": "Carpentry portfolio",
+      "rule": "A portfolio is a group of work samples you can explain.",
+      "practice": "Choose a drawing, a cut list, and a check from a practice job.",
+      "check": "Say what you learned from one change you made."
+    }
+  ],
+  "electrical-foundations": [
+    {
+      "title": "Electrical safety boundaries",
+      "rule": "A switch set to off does not prove a part is safe to touch.",
+      "practice": "In a paper case, tell the lead why power must be checked by a trained worker.",
+      "check": "Stay outside the work area until the site lead says it is safe."
+    },
+    {
+      "title": "Voltage current resistance",
+      "rule": "Voltage is the push. Current is the flow. Resistance slows the flow.",
+      "practice": "Use a paper circuit to point out the source, path, and load.",
+      "check": "Keep volts, amps, and ohms on the right parts of your notes."
+    },
+    {
+      "title": "Ohm's law",
+      "rule": "Ohm's law links volts, amps, and ohms.",
+      "practice": "Work out a missing value on paper using the two known values.",
+      "check": "Write the unit beside the value you find."
+    },
+    {
+      "title": "Series and parallel",
+      "rule": "A series circuit has one path. A parallel circuit has more than one path.",
+      "practice": "Trace the paths in each paper drawing.",
+      "check": "Check which other parts would keep a path if one part opens."
+    },
+    {
+      "title": "Circuit diagrams",
+      "rule": "A circuit drawing uses symbols to show parts and paths.",
+      "practice": "Use the key to find a source, a switch, and a load.",
+      "check": "Trace the line on the page before you name what it joins."
+    },
+    {
+      "title": "Grounding and bonding",
+      "rule": "Bonding joins metal parts. Grounding makes a link to ground.",
+      "practice": "Use a drawing to point out each link.",
+      "check": "Ask a trainer to explain the path shown for a fault."
+    },
+    {
+      "title": "Overcurrent protection",
+      "rule": "A fuse or breaker opens a path when too much current flows.",
+      "practice": "Find the safety device in a sample circuit drawing.",
+      "check": "Ask the lead to check the cause if a device keeps opening."
+    },
+    {
+      "title": "Conductor identification",
+      "rule": "Wire color is a clue about its use. A label or plan gives more facts.",
+      "practice": "Match sample wire labels to the plan on paper.",
+      "check": "Leave unknown wires for a trained worker to check."
+    },
+    {
+      "title": "Meters and measurement",
+      "rule": "A meter reads a set kind of value and has its own limits.",
+      "practice": "Match a sample meter setting to the value on a worksheet.",
+      "check": "Have a trained worker choose the tool for any real test."
+    },
+    {
+      "title": "Loads and power",
+      "rule": "A load uses power to do work.",
+      "practice": "Find the watt rating on a sample nameplate.",
+      "check": "Check the unit before you compare two loads."
+    },
+    {
+      "title": "Switching concepts",
+      "rule": "A switch can open or close a path in a circuit.",
+      "practice": "Trace each path in the two drawings of a switch.",
+      "check": "Check which load has a full path in each drawing."
+    },
+    {
+      "title": "Lighting terminology",
+      "rule": "Watts tell you about power use. Lumens tell you how much light a lamp gives.",
+      "practice": "Compare two lamp labels for power and light.",
+      "check": "Check that you used lumens to compare light output."
+    },
+    {
+      "title": "Fault recognition",
+      "rule": "A hot smell or signs of damage can point to a fault.",
+      "practice": "Write what you saw in a practice report for the lead.",
+      "check": "Keep people clear and leave the cause for a trained worker to check."
+    },
+    {
+      "title": "Codes and permits",
+      "rule": "A permit shows that a job has approval to go ahead under local rules.",
+      "practice": "Find the right local office in a paper job plan.",
+      "check": "Ask that office what checks the job needs before it starts."
+    },
+    {
+      "title": "Apprenticeship readiness",
+      "rule": "An apprentice learns under a skilled worker and in class.",
+      "practice": "Find two real training programs and compare what they ask for.",
+      "check": "Check the dates and documents with each program."
+    }
+  ],
+  "plumbing-foundations": [
+    {
+      "title": "System boundaries",
+      "rule": "Potable water is safe to drink. Drain pipes carry used water away.",
+      "practice": "Use a drawing to mark the clean supply and the drain.",
+      "check": "Follow the labels and lines before you name any pipe."
+    },
+    {
+      "title": "Pressure and flow",
+      "rule": "Pressure is the push on water. Flow is how much water moves in a set time.",
+      "practice": "Compare the two values in a paper example of slow flow.",
+      "check": "Record the place and time where each value was taken."
+    },
+    {
+      "title": "Pipe materials",
+      "rule": "Pipe types have different uses and limits.",
+      "practice": "Read the name and use printed on two sample pipes.",
+      "check": "Check the plan and ask before a different pipe is used."
+    },
+    {
+      "title": "Pipe sizing",
+      "rule": "Pipe size affects how much water can pass through it.",
+      "practice": "Find the sizes listed on a sample plan.",
+      "check": "Use the size in the plan when you ask for a part."
+    },
+    {
+      "title": "Fitting vocabulary",
+      "rule": "A fitting links pipes, changes their path, or ends a line.",
+      "practice": "Match an elbow, a tee, and a cap to a simple drawing.",
+      "check": "Check the shape and size against the part list."
+    },
+    {
+      "title": "Reading layouts",
+      "rule": "A plumbing plan uses lines and marks to show a route.",
+      "practice": "Trace a pipe on paper from its source to the place it serves.",
+      "check": "Use the key to check any mark you have not seen before."
+    },
+    {
+      "title": "Valves and isolation",
+      "rule": "A valve can stop or change flow to part of a system.",
+      "practice": "Find which area a valve serves on a plan.",
+      "check": "For real work, ask the person in charge to confirm which line it controls."
+    },
+    {
+      "title": "Drainage concepts",
+      "rule": "A drain sends used water away, often with the help of gravity.",
+      "practice": "Find the direction of flow on a sample drain plan.",
+      "check": "Check the slope notes on the plan before you judge a pipe run."
+    },
+    {
+      "title": "Venting concepts",
+      "rule": "A vent lets air move so a drain can work as planned.",
+      "practice": "Mark the vent and drain with different colors on a drawing.",
+      "check": "Trace each line to see where it leads."
+    },
+    {
+      "title": "Trap seals",
+      "rule": "A trap holds a small amount of water to block sewer gas.",
+      "practice": "Find the water seal in a diagram under a sink.",
+      "check": "Take signs of a lost seal to a trained person to check."
+    },
+    {
+      "title": "Leak documentation",
+      "rule": "A leak report helps show where and when water first showed up.",
+      "practice": "Write the time, place, and signs you saw before calling for help.",
+      "check": "Report the signs without naming a cause you have not checked."
+    },
+    {
+      "title": "Cross-connection awareness",
+      "rule": "A cross-connection is a link that could let dirty water reach clean water.",
+      "practice": "Mark a possible link on a paper plan for review.",
+      "check": "Ask a skilled worker to check the risk and the required protection."
+    },
+    {
+      "title": "Fixture specifications",
+      "rule": "A fixture has size, space, and hookup needs shown on its spec sheet.",
+      "practice": "Find the listed space and connection size for a sample sink.",
+      "check": "Compare those needs with the job plan before a part is ordered."
+    },
+    {
+      "title": "Estimating and inventory",
+      "rule": "A parts list gives you a count and size for each item.",
+      "practice": "Mark how many fittings and pipe lengths the sample plan shows.",
+      "check": "Compare the list with the drawing a second time."
+    },
+    {
+      "title": "Plumbing career pathway",
+      "rule": "A plumbing trainee can learn rules, safety, and shop skills with a trainer.",
+      "practice": "Compare two entry routes and find the next step for each.",
+      "check": "Ask the school or local board to confirm current rules."
+    }
+  ],
+  "hvac-foundations": [
+    {
+      "title": "Service safety boundaries",
+      "rule": "A thermostat set to off does not prove a unit has no power or other risk.",
+      "practice": "In a paper case, name one risk a trained worker needs to check.",
+      "check": "Ask a qualified lead to confirm safe work steps before touching a unit."
+    },
+    {
+      "title": "Heat transfer",
+      "rule": "Heat moves from a warmer place to a cooler place.",
+      "practice": "Name one way heat moves in a sample room.",
+      "check": "Check which side is warmer and which side is cooler."
+    },
+    {
+      "title": "Refrigeration cycle",
+      "rule": "A cooling system takes heat from one place and lets it out in another.",
+      "practice": "Trace where heat goes in a labeled drawing.",
+      "check": "Find the side that takes in heat and the side that lets it out."
+    },
+    {
+      "title": "Heating systems",
+      "rule": "Different heating units use different ways to warm a space.",
+      "practice": "Read the name of the heat source on a sample label.",
+      "check": "Check the stated fuel or power source before you name the type."
+    },
+    {
+      "title": "Airflow basics",
+      "rule": "Air takes the paths that are open to it.",
+      "practice": "Find a blocked grille on a paper room plan.",
+      "check": "Write what you see for the lead before you guess at the cause."
+    },
+    {
+      "title": "Filtration",
+      "rule": "A filter catches some dust as air moves through it.",
+      "practice": "Find the size and arrow on a sample filter.",
+      "check": "Check the unit's list of approved sizes and types."
+    },
+    {
+      "title": "Thermostat concepts",
+      "rule": "A thermostat asks the system for heat or cooling based on the set point.",
+      "practice": "Compare the room reading and the set point in a paper example.",
+      "check": "Check which mode the thermostat is set to."
+    },
+    {
+      "title": "Ductwork vocabulary",
+      "rule": "Supply ducts carry air out. Return ducts bring air back.",
+      "practice": "Trace a supply and a return path in a drawing.",
+      "check": "Use the key to check where air goes next."
+    },
+    {
+      "title": "Insulation and air sealing",
+      "rule": "Insulation slows heat flow. A seal blocks an air leak.",
+      "practice": "Mark a gap and a thin spot in a sample wall plan.",
+      "check": "Choose the right term for each problem."
+    },
+    {
+      "title": "Humidity and condensation",
+      "rule": "Water drops can form when damp air meets a cold surface.",
+      "practice": "Name the damp air source and cold surface in a paper case.",
+      "check": "Note when droplets show up before you report them."
+    },
+    {
+      "title": "Refrigerant responsibility",
+      "rule": "Refrigerant is the fluid that moves heat in a cooling system.",
+      "practice": "Find the fluid type on a pretend label.",
+      "check": "Leave handling and service to a person with the right training."
+    },
+    {
+      "title": "Reading service labels",
+      "rule": "A service label lists facts a worker needs to check.",
+      "practice": "Copy the model number and other key facts from a practice label.",
+      "check": "Read the label again to check each digit."
+    },
+    {
+      "title": "Preventive maintenance records",
+      "rule": "A good service log says what was checked and when.",
+      "practice": "Write a short entry for a sample visit.",
+      "check": "Keep what was done separate from what is still due."
+    },
+    {
+      "title": "Customer communication",
+      "rule": "A clear update says what was seen and what will happen next.",
+      "practice": "Write a short note about a delay or a new finding.",
+      "check": "Check that you gave a time to follow up."
+    },
+    {
+      "title": "HVAC career preparation",
+      "rule": "A trainee needs a path to learn safety, tools, and service skills.",
+      "practice": "Compare the class and job training at two programs.",
+      "check": "Ask what licenses or certificates the local work calls for."
+    }
+  ],
+  "painting-drywall": [
+    {
+      "title": "Surface assessment",
+      "rule": "Paint can hide a mark while the cause stays below it.",
+      "practice": "Look for signs of water, dirt, or damage in a sample photo.",
+      "check": "Flag the area for review before you plan to cover it."
+    },
+    {
+      "title": "Product labels",
+      "rule": "A product label tells you how to prep, use, and store it.",
+      "practice": "Find the dry time, air needs, and cleanup steps on a sample label.",
+      "check": "Check the maker's rules for that exact product."
+    },
+    {
+      "title": "Containment and protection",
+      "rule": "Covers and barriers help keep dust or drops in the work area.",
+      "practice": "Mark what to cover before a sample job.",
+      "check": "Check that the plan keeps doors and paths clear."
+    },
+    {
+      "title": "Drywall components",
+      "rule": "Drywall is a set of panels fixed to a frame.",
+      "practice": "Point out a seam, a fastener, and a panel on a sample wall.",
+      "check": "Use the plan to find which board type belongs there."
+    },
+    {
+      "title": "Measuring surfaces",
+      "rule": "You need the wall size before you can estimate a finish job.",
+      "practice": "Write the height and width of each wall on a sketch.",
+      "check": "Use the same unit for all sizes."
+    },
+    {
+      "title": "Joint finishing stages",
+      "rule": "Tape and joint compound help hide the line where two boards meet.",
+      "practice": "Put the listed coat and dry stages in order on paper.",
+      "check": "Check what each coat needs before the next goes on."
+    },
+    {
+      "title": "Surface preparation",
+      "rule": "A clean, sound base helps a finish hold.",
+      "practice": "Use a sample photo to list dust, loose paint, or a hole.",
+      "check": "Ask which parts need repair before the new coat."
+    },
+    {
+      "title": "Primer purpose",
+      "rule": "Primer is a base coat made to help with a stated need.",
+      "practice": "Match a sample primer label to the wall type on the plan.",
+      "check": "Check that the primer and top coat work together."
+    },
+    {
+      "title": "Application tools",
+      "rule": "A brush and a roller suit different shapes and tasks.",
+      "practice": "Choose a sample tool for a trim edge and for a wide wall.",
+      "check": "Check that both suit the product and the finish."
+    },
+    {
+      "title": "Coverage estimates",
+      "rule": "A label gives the area one can may cover under set conditions.",
+      "practice": "Compare the wall area and the stated coverage on paper.",
+      "check": "Allow for the number of coats and the kind of surface."
+    },
+    {
+      "title": "Drying versus curing",
+      "rule": "A coat can feel dry before it has reached full strength.",
+      "practice": "Find the dry time and full cure time on a label.",
+      "check": "Check how long the maker says to wait before heavy use."
+    },
+    {
+      "title": "Recognizing finish defects",
+      "rule": "A finish flaw can have more than one cause.",
+      "practice": "Name one mark or bump you see in a practice photo.",
+      "check": "Write when and where it appeared before you name a cause."
+    },
+    {
+      "title": "Moisture warning signs",
+      "rule": "A stain can point to water that is still getting in.",
+      "practice": "Mark the wet area and report any change in size.",
+      "check": "Have the cause checked before you cover the stain."
+    },
+    {
+      "title": "Cleanup planning",
+      "rule": "Cleanup depends on the product and where the waste can go.",
+      "practice": "Make a plan for the tools, covers, and waste before the job.",
+      "check": "Read the label and local job rules before you pour or toss anything."
+    },
+    {
+      "title": "Finishing portfolio",
+      "rule": "A finish work sample should show the prep, product, and result.",
+      "practice": "Pick photos and notes from a practice job.",
+      "check": "Say how you checked the work before you called it done."
+    }
+  ],
+  "masonry-fundamentals": [
+    {
+      "title": "Masonry materials",
+      "rule": "Mortar holds units together. Grout fills spaces. Concrete is a mix used to form solid parts.",
+      "practice": "Match each name to its place in a drawing.",
+      "check": "Check what the job plan calls for in each space."
+    },
+    {
+      "title": "Site preparation concepts",
+      "rule": "A firm, level base helps keep work in the right place.",
+      "practice": "Point out where the base and water path are shown on a site plan.",
+      "check": "Ask who must check the site before work can begin."
+    },
+    {
+      "title": "Measurement and layout",
+      "rule": "A layout shows where each line and corner should go.",
+      "practice": "Mark the corners and wall line on a sketch.",
+      "check": "Check that the two ends match the given size."
+    },
+    {
+      "title": "Mortar vocabulary",
+      "rule": "Mortar is used between bricks or blocks. Each type has a stated use.",
+      "practice": "Compare two bag labels against a sample plan.",
+      "check": "Use the type named for the job unless a change is approved."
+    },
+    {
+      "title": "Bond patterns",
+      "rule": "A bond pattern is the way bricks or blocks line up from row to row.",
+      "practice": "Sketch two rows with joints offset from each other.",
+      "check": "Check the pattern against the sample drawing."
+    },
+    {
+      "title": "Level and plumb",
+      "rule": "Level checks across. Plumb checks up and down.",
+      "practice": "Match each word to a line on a wall sketch.",
+      "check": "Check both ways before you call the wall straight."
+    },
+    {
+      "title": "Tool identification",
+      "rule": "Each tool does a certain job.",
+      "practice": "Match a trowel, a line, and a level to the right task.",
+      "check": "Check that a tool fits the work before you use it in class."
+    },
+    {
+      "title": "Joint profiles",
+      "rule": "A joint profile is the shape of mortar you see between units.",
+      "practice": "Look at two joint shapes in a drawing and name the difference.",
+      "check": "Compare the shape with the sample the job calls for."
+    },
+    {
+      "title": "Concrete basics",
+      "rule": "Concrete contains cement, water, and pieces of stone or sand.",
+      "practice": "Read the mix label and match each part to its role.",
+      "check": "Ask a trainer before making a change to a mix."
+    },
+    {
+      "title": "Curing concepts",
+      "rule": "Curing helps a new mix keep the right moisture and warmth as it gains strength.",
+      "practice": "Find the cure instructions in a sample job plan.",
+      "check": "Check the length of time and how the work should be covered."
+    },
+    {
+      "title": "Moisture and movement",
+      "rule": "Water and changes in heat can affect masonry over time.",
+      "practice": "Point to a drain or a joint meant to allow movement on a plan.",
+      "check": "Report a new crack and leave the cause for a skilled review."
+    },
+    {
+      "title": "Quantity estimates",
+      "rule": "A count starts with the wall size and the unit size.",
+      "practice": "Work out how many blocks a short row needs on paper.",
+      "check": "Check for gaps, cuts, and waste stated in the plan."
+    },
+    {
+      "title": "Material handling",
+      "rule": "Heavy loads need a safe way to be moved and set down.",
+      "practice": "Mark a clear route and a safe spot to set a sample load.",
+      "check": "Ask the lead what help or gear the load calls for."
+    },
+    {
+      "title": "Quality documentation",
+      "rule": "A work record lets the next person see what was checked.",
+      "practice": "List the location, size, and issue found in a sample check.",
+      "check": "Add a date and a clear photo or sketch when allowed."
+    },
+    {
+      "title": "Masonry career pathway",
+      "rule": "A masonry helper or trainee learns with a crew and a trainer.",
+      "practice": "Find a local class or paid training route and note its start rules.",
+      "check": "Check who runs the program and how to apply."
+    }
+  ],
+  "welding-foundations": [
+    {
+      "title": "Training boundaries",
+      "rule": "Welding work can bring heat, sparks, fumes, and risks from power.",
+      "practice": "Name which parts of a paper job call for a skilled lead.",
+      "check": "Ask who may do the work before anyone sets up real gear."
+    },
+    {
+      "title": "Process vocabulary",
+      "rule": "A weld process is the way heat is made and used to join metal.",
+      "practice": "Match each process name to a trade school diagram.",
+      "check": "Use the name on the approved task sheet before you make a plan."
+    },
+    {
+      "title": "Base metals",
+      "rule": "Base metal means the metal parts a weld will join.",
+      "practice": "Find the metal type listed on a practice job sheet.",
+      "check": "Ask a trainer to check any part with an unknown type."
+    },
+    {
+      "title": "Joint types",
+      "rule": "Joint types describe how the parts meet before a weld.",
+      "practice": "Match a lap joint and a butt joint to sketches.",
+      "check": "Check whether the parts overlap or meet at an edge."
+    },
+    {
+      "title": "Weld symbols",
+      "rule": "A weld symbol tells a trained worker where a weld goes and what it needs.",
+      "practice": "Use a key to find the arrow on a sample drawing.",
+      "check": "Check both sides of the joint before you read the full note."
+    },
+    {
+      "title": "Protective equipment",
+      "rule": "Welding gear helps guard against heat, bright light, and sparks.",
+      "practice": "Match gear names to the risks shown on a practice sheet.",
+      "check": "Check the job rules and leave damaged gear out of use."
+    },
+    {
+      "title": "Ventilation awareness",
+      "rule": "Weld fumes can build up when air does not move well.",
+      "practice": "Point out a place with poor air flow in a paper example.",
+      "check": "Tell the lead about the concern before any real work starts."
+    },
+    {
+      "title": "Fire prevention",
+      "rule": "Sparks can reach things that will burn.",
+      "practice": "Mark the nearby risks in a drawing of a job site.",
+      "check": "Ask what fire watch and site checks the work needs."
+    },
+    {
+      "title": "Electrical awareness",
+      "rule": "A weld power source can cause shock or burns.",
+      "practice": "Flag a damaged lead in a photo exercise.",
+      "check": "Keep the gear out of use and tell the person in charge."
+    },
+    {
+      "title": "Preparation concepts",
+      "rule": "Clean parts that fit the plan help prepare a joint.",
+      "practice": "List the prep needed on a practice job sheet.",
+      "check": "Get the fit and surface checked before any weld starts."
+    },
+    {
+      "title": "Parameters and procedures",
+      "rule": "A weld procedure is the approved set of steps for a certain job.",
+      "practice": "Find the list of allowed settings on a sample sheet.",
+      "check": "Check the actual work against the approved sheet with a trainer."
+    },
+    {
+      "title": "Defect recognition",
+      "rule": "A crack, hole, or uneven shape can be a sign to report.",
+      "practice": "Mark where a flaw appears on the sample image.",
+      "check": "Record what you see and leave any pass decision to the right inspector."
+    },
+    {
+      "title": "Inspection records",
+      "rule": "An inspection record gives a way to find the weld and its results.",
+      "practice": "Write the joint ID, date, and point that needs review.",
+      "check": "Check that someone else can find the same joint from your note."
+    },
+    {
+      "title": "Certification pathways",
+      "rule": "A weld test can cover a set process, metal, or position.",
+      "practice": "Compare two tests by the work each one covers.",
+      "check": "Ask the employer or test site what proof the job calls for."
+    },
+    {
+      "title": "Career portfolio",
+      "rule": "A work sample can show the plan, practice, and checks you can explain.",
+      "practice": "Choose a drawing and notes from a class project.",
+      "check": "Tell what you did under a trainer and what still needs practice."
+    }
+  ],
+  "cdl-preparation": [
+    {
+      "title": "CDL classes and career routes",
+      "rule": "CDL stands for commercial driver's license. The class depends on the vehicle and work.",
+      "practice": "Match a paper job to the vehicle and load it lists.",
+      "check": "Check the exact license and added tests with the state guide."
+    },
+    {
+      "title": "Commercial learner permit preparation",
+      "rule": "A permit is a step toward supervised driving practice.",
+      "practice": "Find what you need to bring to apply for a permit.",
+      "check": "Check the current manual for the tests for your goal."
+    },
+    {
+      "title": "Entry-level driver training",
+      "rule": "ELDT is entry-level driver training from a registered provider where it is required.",
+      "practice": "Find a listed school for the license or endorsement you need.",
+      "check": "Check the provider list and the state rules before you pay."
+    },
+    {
+      "title": "Vehicle inspection awareness",
+      "rule": "A vehicle check looks for signs that need a closer review before a road trip.",
+      "practice": "Mark the damaged tire and loose item in the practice picture.",
+      "check": "Tell the lead what you found and wait for a decision from the right person."
+    },
+    {
+      "title": "Controls and backing concepts",
+      "rule": "Large vehicles have blind spots and need room to turn or back up.",
+      "practice": "Draw the space a vehicle may need in a practice lot.",
+      "check": "Review the plan with a trainer before any real move."
+    },
+    {
+      "title": "Seeing and communicating",
+      "rule": "You need to see your path and let others know what you plan to do.",
+      "practice": "Point out mirrors, blind spots, and signals in a paper case.",
+      "check": "Check when you can see the whole path and when you need help."
+    },
+    {
+      "title": "Speed and space management",
+      "rule": "More road space gives you time to react.",
+      "practice": "Compare two following gaps in a paper example with rain.",
+      "check": "Choose a gap that gives more time when the road gets slick."
+    },
+    {
+      "title": "Road weather and terrain",
+      "rule": "Rain, ice, hills, and wind can change what is safe.",
+      "practice": "Name the road changes shown on a route plan.",
+      "check": "Ask a trainer how to change the plan for current road conditions."
+    },
+    {
+      "title": "Air brake fundamentals",
+      "rule": "Air brakes use air pressure. Gauges show facts a driver must know.",
+      "practice": "Find the warning and gauge locations in a training diagram.",
+      "check": "Use the current manual and a trainer for real checks."
+    },
+    {
+      "title": "Combination vehicle fundamentals",
+      "rule": "A tractor and trailer must stay safely linked and ready to move.",
+      "practice": "Label the link points shown in a paper diagram.",
+      "check": "Ask a trainer to show how the required checks are done."
+    },
+    {
+      "title": "Cargo and securement awareness",
+      "rule": "A load can shift if it is not held in place.",
+      "practice": "Find a loose item in a drawing of loaded cargo.",
+      "check": "Report the issue before anyone starts the trip."
+    },
+    {
+      "title": "Hazards and emergency planning",
+      "rule": "A trip plan should say what to do if the road or truck is unsafe.",
+      "practice": "Choose a safe way to report a problem in a paper route case.",
+      "check": "Check the contacts and stop points before the trip."
+    },
+    {
+      "title": "Fatigue and driver readiness",
+      "rule": "Fatigue means being too tired to drive well.",
+      "practice": "Name two warning signs in a sample shift.",
+      "check": "Pick a safe place to stop and use the carrier's call plan."
+    },
+    {
+      "title": "Hours of service and records",
+      "rule": "Driving and on-duty time must be tracked under the rules that apply.",
+      "practice": "Read the time blocks on a sample log.",
+      "check": "Check the current rules for the job with a trainer."
+    },
+    {
+      "title": "Skills training and career action plan",
+      "rule": "A career plan links a license goal with practice, tests, and job needs.",
+      "practice": "List the school, dates, and cost for your next training step.",
+      "check": "Confirm that the plan fits the license and job you want."
+    }
+  ],
+  "facilities-maintenance": [
+    {
+      "title": "Maintenance roles",
+      "rule": "Facilities staff keep a building ready for the people who use it.",
+      "practice": "Name which tasks staff can do and which need a trade worker.",
+      "check": "Check who has permission before work starts."
+    },
+    {
+      "title": "Inspection versus diagnosis",
+      "rule": "A first check tells what you see. A diagnosis tells what caused it.",
+      "practice": "Write where a leak or noise shows up in the sample case.",
+      "check": "Keep the cause open until a skilled person checks it."
+    },
+    {
+      "title": "Work-order intake",
+      "rule": "A work order is a record of a job that needs attention.",
+      "practice": "Write the room, problem, and person to call on a practice form.",
+      "check": "Make sure the crew can find the spot with your note."
+    },
+    {
+      "title": "Prioritizing requests",
+      "rule": "Some calls need a reply sooner because harm can spread.",
+      "practice": "Put an open safety issue ahead of a request for paint.",
+      "check": "Check the site rules for calls that need help right away."
+    },
+    {
+      "title": "Tool accountability",
+      "rule": "A tool log shows who took a tool and when it came back.",
+      "practice": "Record the name, number, and state of a sample tool.",
+      "check": "Flag a lost or broken item with the lead."
+    },
+    {
+      "title": "Routine observations",
+      "rule": "A regular walk can show what has changed over time.",
+      "practice": "Write one sign you see in a sample hallway check.",
+      "check": "Note the same place and time so others can compare it later."
+    },
+    {
+      "title": "Preventive schedules",
+      "rule": "A schedule helps the team check building parts before they fail.",
+      "practice": "Put sample tasks on the days the site plan calls for.",
+      "check": "Check what is due soon and what has been missed."
+    },
+    {
+      "title": "Energy awareness",
+      "rule": "Lights, fans, and other gear use power when they are on.",
+      "practice": "Find a change in power use in a practice building log.",
+      "check": "Check the hours and rooms before you explain the change."
+    },
+    {
+      "title": "Water conservation",
+      "rule": "A small leak can waste water for many days.",
+      "practice": "Record where you see water and how long it has been there.",
+      "check": "Report the spot and ask who can check it."
+    },
+    {
+      "title": "Cleaning compatibility",
+      "rule": "A cleaner made for one surface may harm another.",
+      "practice": "Read the label and compare it with a sample floor type.",
+      "check": "Follow site and label rules before any cleaner is used."
+    },
+    {
+      "title": "Access and emergency routes",
+      "rule": "An emergency path must stay open and easy to find.",
+      "practice": "Mark a blocked exit on a practice floor plan.",
+      "check": "Report the block using the building's site plan."
+    },
+    {
+      "title": "Contractor coordination",
+      "rule": "A contractor needs to know the job, where to go, and who is in charge.",
+      "practice": "Draft a short check-in note for a sample visit.",
+      "check": "Check who can approve extra work or an area change."
+    },
+    {
+      "title": "Repair documentation",
+      "rule": "A repair note shows the issue, the steps taken, and what remains.",
+      "practice": "Write what was fixed and what still needs review.",
+      "check": "Include a result someone else could check."
+    },
+    {
+      "title": "Occupant communication",
+      "rule": "People need to know when work will affect their space.",
+      "practice": "Write a note with the area, time, and way to ask for help.",
+      "check": "Read it back to make sure the next update time is clear."
+    },
+    {
+      "title": "Career readiness",
+      "rule": "A new hire can show skill with a few clear work samples.",
+      "practice": "Choose a sample work order, safety note, and training plan.",
+      "check": "Say which tasks still need help from a licensed worker."
+    }
+  ],
+  "digital-literacy": [
+    {
+      "title": "Device vocabulary",
+      "rule": "Hardware is the part you can touch. Software tells it what to do.",
+      "practice": "Point to a device, an app, and a file in the sample.",
+      "check": "Check which one holds the work you want to find."
+    },
+    {
+      "title": "Operating systems",
+      "rule": "The operating system runs the device and helps its apps work.",
+      "practice": "Open the settings on a practice device and find the system name.",
+      "check": "Check which system a new app needs before you install it."
+    },
+    {
+      "title": "Keyboard and touch skills",
+      "rule": "Copy leaves the first text in place. Cut is meant to move it.",
+      "practice": "Copy a line of sample text and paste it in a new spot.",
+      "check": "Look in both places to see if the first line is still there."
+    },
+    {
+      "title": "Files and folders",
+      "rule": "A folder groups files so you can find them later.",
+      "practice": "Put two practice files into folders with clear names.",
+      "check": "Open each one to check that it is in the right folder."
+    },
+    {
+      "title": "Saving and backups",
+      "rule": "A backup is an extra copy you can use if you lose the first one.",
+      "practice": "Save a practice file and make a second copy in a safe place.",
+      "check": "Try to open the spare copy before you count on it."
+    },
+    {
+      "title": "Browser basics",
+      "rule": "A browser is an app you use to view sites on the web.",
+      "practice": "Type a known site name in the address bar on a practice device.",
+      "check": "Check the site address before you enter any private facts."
+    },
+    {
+      "title": "Downloads and uploads",
+      "rule": "A download brings a file to your device. An upload sends it out.",
+      "practice": "Mark which way a sample file moves in each case.",
+      "check": "Check the file name and where it will go before you share it."
+    },
+    {
+      "title": "Account recovery",
+      "rule": "A recovery method can help you get back into your own account.",
+      "practice": "Find the recovery choices on a practice sign-in page.",
+      "check": "Use the service's own help page if you cannot sign in."
+    },
+    {
+      "title": "Password management",
+      "rule": "A new password for each account limits the harm from a leak.",
+      "practice": "List where a password manager could help with sample accounts.",
+      "check": "Keep the vault locked and keep its recovery details safe."
+    },
+    {
+      "title": "Accessibility tools",
+      "rule": "Access tools can help you see, hear, or use a device.",
+      "practice": "Try larger text or captions on a sample screen.",
+      "check": "Check that you can still read or use the controls you need."
+    },
+    {
+      "title": "Storage awareness",
+      "rule": "Storage space holds apps, files, and other data.",
+      "practice": "Find out which kind of file uses the most space on a practice list.",
+      "check": "Check what a file is before you clear it or move it."
+    },
+    {
+      "title": "Updates and restarts",
+      "rule": "An update can fix a problem and may need a restart.",
+      "practice": "Save your work and check for an update through the device settings.",
+      "check": "After the restart, check whether the update is marked done."
+    },
+    {
+      "title": "Troubleshooting basics",
+      "rule": "A clear first check can help you find where a problem starts.",
+      "practice": "Write what went wrong and test one simple change.",
+      "check": "Check the result before trying another change."
+    },
+    {
+      "title": "Digital service forms",
+      "rule": "A web form asks for facts so a service can act on your request.",
+      "practice": "Fill out a practice form with made-up names and dates.",
+      "check": "Read it back and save a copy of the receipt if you need one."
+    },
+    {
+      "title": "Digital confidence plan",
+      "rule": "A simple practice plan helps you build trust in your skills.",
+      "practice": "Pick one task to try and a safe place to practice it.",
+      "check": "Make a note when you can do the task on your own."
+    }
+  ],
+  "email-communication": [
+    {
+      "title": "Email anatomy",
+      "rule": "To is for the main readers. Cc keeps others in the loop. Bcc hides those addresses from other readers.",
+      "practice": "Pick who should act and who needs a copy in a sample note.",
+      "check": "Look at the full address list before you send."
+    },
+    {
+      "title": "Clear subject lines",
+      "rule": "A subject line helps a reader see what the note is about.",
+      "practice": "Write a short subject that names the task and a due date if needed.",
+      "check": "Read it on its own and check that it makes sense."
+    },
+    {
+      "title": "Purpose-first writing",
+      "rule": "Put the reason for the note near the start.",
+      "practice": "Say what you need before you add the full story.",
+      "check": "Check that the reader can find the request in the first few lines."
+    },
+    {
+      "title": "Tone and respect",
+      "rule": "A calm tone helps a reader focus on the work.",
+      "practice": "Change one sharp line into a clear request.",
+      "check": "Read it out loud and remove blame or guesses."
+    },
+    {
+      "title": "Attachment checks",
+      "rule": "A reader needs the right file in a form they can open.",
+      "practice": "Attach the sample file and check the name before you send.",
+      "check": "Open the file to make sure it is the planned copy."
+    },
+    {
+      "title": "Links and phishing",
+      "rule": "A link in a message can lead to a fake page.",
+      "practice": "Use the known site or number to check a strange request.",
+      "check": "Keep your sign-in details out of pages reached by a doubtful link."
+    },
+    {
+      "title": "Calendar invitations",
+      "rule": "A meeting invite needs a date, time, and way to join.",
+      "practice": "Send a practice invite with a short reason for the meeting.",
+      "check": "Check the time zone, people, and join link."
+    },
+    {
+      "title": "Reply and reply-all",
+      "rule": "Reply sends to the sender. Reply all sends to the group.",
+      "practice": "Choose who needs to see a sample answer.",
+      "check": "Check each name on the list before you send."
+    },
+    {
+      "title": "Follow-up messages",
+      "rule": "A follow-up can ask for news without adding pressure.",
+      "practice": "Write a short note that names your last message and the next step.",
+      "check": "Give the reader time to reply based on the stated due date."
+    },
+    {
+      "title": "Message organization",
+      "rule": "A few clear folders or tags can make old notes easier to find.",
+      "practice": "Set up a place for messages that still need action.",
+      "check": "Find a sample message using the tag or search."
+    },
+    {
+      "title": "Response commitments",
+      "rule": "A clear promise tells the reader when to expect news.",
+      "practice": "Write a reply with a time you can keep.",
+      "check": "If the date changes, share the new date as soon as you know."
+    },
+    {
+      "title": "Video meeting readiness",
+      "rule": "A short test helps you get ready for a video call.",
+      "practice": "Check the mic, sound, and link before a sample call.",
+      "check": "Find a way to join or reach the host if your first plan fails."
+    },
+    {
+      "title": "Communicating a problem",
+      "rule": "A problem report needs facts, impact, and a clear ask.",
+      "practice": "Write what went wrong and what would help fix it.",
+      "check": "Give enough detail for the reader to take the next step."
+    },
+    {
+      "title": "Professional signatures",
+      "rule": "A signature tells the reader who you are and how to reach you.",
+      "practice": "Build a short sign-off with your name, role, and work contact.",
+      "check": "Leave out home details or extra data the reader does not need."
+    },
+    {
+      "title": "Communication portfolio",
+      "rule": "Work samples can show how you write requests and replies.",
+      "practice": "Pick a sample email, invite, and follow-up to share.",
+      "check": "Remove real names and private details before you share them."
+    }
+  ],
+  "office-documents": [
+    {
+      "title": "Choosing a format",
+      "rule": "A document helps people read. A sheet helps them sort or count. Slides help them follow a talk.",
+      "practice": "Match three sample work tasks to the right file type.",
+      "check": "Check what the reader needs to do with the file."
+    },
+    {
+      "title": "Document structure",
+      "rule": "Headings help a reader see the parts of a file.",
+      "practice": "Split a sample note into a title and three short parts.",
+      "check": "Use the same heading order the reader will need."
+    },
+    {
+      "title": "Formatting consistency",
+      "rule": "A style sets the look of text in more than one place.",
+      "practice": "Use one heading style for all parts at the same level.",
+      "check": "Scan the page for any heading that looks out of place."
+    },
+    {
+      "title": "Tables for information",
+      "rule": "A table helps a reader compare facts side by side.",
+      "practice": "Make a small table with a label for each column.",
+      "check": "Check that each value is under the right label."
+    },
+    {
+      "title": "Reviewing documents",
+      "rule": "A comment asks a question. A tracked edit shows a change.",
+      "practice": "Review one comment and one edit in a sample draft.",
+      "check": "Open the copy you plan to share and check that notes are gone if needed."
+    },
+    {
+      "title": "Spreadsheet cells",
+      "rule": "A cell is one box in a sheet. Its address shows its row and column.",
+      "practice": "Find B3 on a practice sheet and enter a sample value.",
+      "check": "Check both the row and the column before you move on."
+    },
+    {
+      "title": "Basic formulas",
+      "rule": "A formula uses a rule to find a result from values.",
+      "practice": "Use a sum formula in a practice sheet.",
+      "check": "Check the total by adding a few small test values by hand."
+    },
+    {
+      "title": "Sorting and filters",
+      "rule": "A sort changes the order. A filter shows just the rows that match a rule.",
+      "practice": "Sort a sample list by date and filter it by status.",
+      "check": "Make sure the facts in each row still stay together."
+    },
+    {
+      "title": "Readable charts",
+      "rule": "A chart needs a clear title and labels to tell its story.",
+      "practice": "Choose a bar chart to compare a few counts.",
+      "check": "Check the scale and units before you share it."
+    },
+    {
+      "title": "Presentation outlines",
+      "rule": "A talk outline puts the main points in a clear order.",
+      "practice": "List a start, a few points, and a close before you build slides.",
+      "check": "Check that each point helps the audience reach the goal."
+    },
+    {
+      "title": "Slide readability",
+      "rule": "A slide should be easy to read while a person talks.",
+      "practice": "Cut extra words and make the text large enough to read.",
+      "check": "View the slide from a distance to check it."
+    },
+    {
+      "title": "Speaker notes",
+      "rule": "Speaker notes hold what you plan to say out loud.",
+      "practice": "Put a sample detail in the notes instead of on the slide.",
+      "check": "Check that the shared copy shows only what readers should see."
+    },
+    {
+      "title": "Exporting and sharing",
+      "rule": "An export makes a new copy in another file type.",
+      "practice": "Save a sample file as a PDF and open it.",
+      "check": "Check that links, text, and pages look right in the copy."
+    },
+    {
+      "title": "Version control habits",
+      "rule": "Version control helps a team find its latest approved work.",
+      "practice": "Write the date and status on a sample file name.",
+      "check": "Check which file the team agreed to use."
+    },
+    {
+      "title": "Workplace project",
+      "rule": "A work project starts with a reader and a task.",
+      "practice": "Make a short file that helps a sample team do one job.",
+      "check": "Show how you checked that it works for that team."
+    }
+  ],
+  "it-support": [
+    {
+      "title": "Support roles",
+      "rule": "A support ticket is a note about a work problem. You can only make changes you have permission to make.",
+      "practice": "Send a request that needs more access to the person who can handle it.",
+      "check": "Check who owns the system and what support you can give."
+    },
+    {
+      "title": "Ticket quality",
+      "rule": "A useful ticket says what failed and what the user needs.",
+      "practice": "Write the device, time, error, and steps to see the issue.",
+      "check": "Check that the next worker could use your note."
+    },
+    {
+      "title": "Reproducing issues",
+      "rule": "To reproduce a problem means to make it happen again in a safe test.",
+      "practice": "Repeat the user's steps with test data and write what you see.",
+      "check": "Record when the problem does and does not show up."
+    },
+    {
+      "title": "Change one variable",
+      "rule": "One change at a time helps you see what made a difference.",
+      "practice": "Pick one safe test in a sample case and write its result.",
+      "check": "Put the setup back if the test did not help."
+    },
+    {
+      "title": "Hardware basics",
+      "rule": "Hardware means the parts of a device you can touch.",
+      "practice": "Match each sample part to its job.",
+      "check": "Check the device model before you suggest a new part."
+    },
+    {
+      "title": "Software installation",
+      "rule": "New software should come from a trusted place and have approval.",
+      "practice": "Find the approved source in a practice install request.",
+      "check": "Check the app name, device, and result with the work plan."
+    },
+    {
+      "title": "User accounts",
+      "rule": "Each work account should have the access its owner needs for the job.",
+      "practice": "Send a sample access request to the person who can approve it.",
+      "check": "Check the user, role, and scope before a change is made."
+    },
+    {
+      "title": "Network symptoms",
+      "rule": "A network issue can affect one device, one app, or many people.",
+      "practice": "Ask who has the same problem and what still works.",
+      "check": "Write which devices and sites were part of the test."
+    },
+    {
+      "title": "Printer troubleshooting",
+      "rule": "A print issue can come from the job, queue, or printer.",
+      "practice": "Check which printer a sample file was sent to.",
+      "check": "Use a safe test page and record what happens."
+    },
+    {
+      "title": "Remote support consent",
+      "rule": "Remote support means helping from a different place.",
+      "practice": "Ask the user to agree before you view or control their screen.",
+      "check": "Explain what you will do and end access when the work is done."
+    },
+    {
+      "title": "Data handling",
+      "rule": "A support worker may see data that needs to stay private.",
+      "practice": "Keep real names and records out of a practice ticket.",
+      "check": "Use the approved way to store or share the needed facts."
+    },
+    {
+      "title": "Escalation decisions",
+      "rule": "Escalation sends a problem to the next person who can act.",
+      "practice": "Pass along the facts, steps tried, and why you need help.",
+      "check": "Check that the new owner knows what to do next."
+    },
+    {
+      "title": "Knowledge articles",
+      "rule": "A help article gives short steps for a known task.",
+      "practice": "Write steps a new worker can try on a safe sample system.",
+      "check": "Ask someone to follow the steps and flag gaps."
+    },
+    {
+      "title": "Service confirmation",
+      "rule": "A fix is ready to close when the user can do the work again.",
+      "practice": "Ask a sample user to try the task that was blocked.",
+      "check": "Record how the user or test showed it worked."
+    },
+    {
+      "title": "Support portfolio",
+      "rule": "A support portfolio can show how you find, test, and log a fix.",
+      "practice": "Pick a practice ticket with a clear test and handoff.",
+      "check": "Take out private data and explain why you chose each step."
+    }
+  ],
+  "networking-fundamentals": [
+    {
+      "title": "Network purpose",
+      "rule": "A network lets devices and services send data to each other.",
+      "practice": "Trace the path from a device to a sample shared service.",
+      "check": "Check that the link works and that the service can reply."
+    },
+    {
+      "title": "Switches and routers",
+      "rule": "A switch links devices on a local network. A router links networks.",
+      "practice": "Find each one on a practice network map.",
+      "check": "Follow where data stays local and where it moves to another network."
+    },
+    {
+      "title": "IP addresses",
+      "rule": "An IP address helps identify where data should go.",
+      "practice": "Match a sample address to a device on a practice diagram.",
+      "check": "Check the full address before you use it in a note."
+    },
+    {
+      "title": "Private and public addresses",
+      "rule": "A private address is used within a local network.",
+      "practice": "Mark which sample address is meant for use inside the network.",
+      "check": "Check the role of the router before you explain public access."
+    },
+    {
+      "title": "DHCP concepts",
+      "rule": "DHCP can hand a device an address and other network settings.",
+      "practice": "Follow an address request on a paper diagram.",
+      "check": "Check which service gave the address and when it ends."
+    },
+    {
+      "title": "DNS concepts",
+      "rule": "DNS helps turn a site name into an address.",
+      "practice": "Match a made-up site name to its address in a practice list.",
+      "check": "Check whether the name or the address is failing in the sample."
+    },
+    {
+      "title": "Ports and services",
+      "rule": "A port number helps send data to the right service on a device.",
+      "practice": "Match a sample service to the port listed for it.",
+      "check": "Check the stated setup before you assume a service is open."
+    },
+    {
+      "title": "Wi-Fi conditions",
+      "rule": "Walls, distance, and other signals can affect Wi-Fi.",
+      "practice": "Compare signal readings from two sample spots.",
+      "check": "Test one change at a time so you can tell what helped."
+    },
+    {
+      "title": "Cables and links",
+      "rule": "A bad cable or loose plug can break a link.",
+      "practice": "Find the cable and link lights in a practice case.",
+      "check": "Record which link changed before you blame another part."
+    },
+    {
+      "title": "Latency and bandwidth",
+      "rule": "Latency is a wait. Bandwidth is how much data can move over time.",
+      "practice": "Match lag on a call and a slow file move to the two terms.",
+      "check": "Check the right measure for the problem you see."
+    },
+    {
+      "title": "Firewall purpose",
+      "rule": "A firewall can let traffic through or block it based on rules.",
+      "practice": "Read a sample rule and say what kind of traffic it covers.",
+      "check": "Check the direction, source, and service named in the rule."
+    },
+    {
+      "title": "Network segmentation",
+      "rule": "A network can use groups to limit which devices can reach each other.",
+      "practice": "Mark a guest group and a staff group on a practice map.",
+      "check": "Check which approved paths still join the groups."
+    },
+    {
+      "title": "Troubleshooting sequence",
+      "rule": "A good network check starts with the first part that may have failed.",
+      "practice": "Write down what works and test one part of the path.",
+      "check": "Keep the test result with the time and device name."
+    },
+    {
+      "title": "Network documentation",
+      "rule": "A network record helps a worker find links and spot changes.",
+      "practice": "Label a practice map with device names and the date.",
+      "check": "Use the latest approved copy and keep secrets off the map."
+    },
+    {
+      "title": "Career learning plan",
+      "rule": "A beginner can build network skills in a safe lab.",
+      "practice": "Pick one lab task and a course or trainer who can help.",
+      "check": "Write down how you will show that the task works."
+    }
+  ],
+  "cybersecurity-basics": [
+    {
+      "title": "Security goals",
+      "rule": "Security helps keep data private, correct, and ready to use.",
+      "practice": "Match a sample problem to the goal it harms.",
+      "check": "Check which goal the planned fix helps most."
+    },
+    {
+      "title": "Threats and vulnerabilities",
+      "rule": "A threat can cause harm. A weakness makes harm easier.",
+      "practice": "Name the weak point and the possible harm in a paper case.",
+      "check": "Write one safe change that lowers the risk."
+    },
+    {
+      "title": "Unique passwords",
+      "rule": "A long, unique password helps protect each account on its own.",
+      "practice": "Use a made-up example to show what happens if one reused password leaks.",
+      "check": "Plan how to store unique passwords in an approved tool."
+    },
+    {
+      "title": "Multi-factor authentication",
+      "rule": "MFA uses more than one kind of proof to sign in.",
+      "practice": "Find the second sign-in step in a sample account plan.",
+      "check": "Use a trusted recovery option and report sign-in requests you did not start."
+    },
+    {
+      "title": "Phishing clues",
+      "rule": "A phishing message tries to get you to share data or take a bad step.",
+      "practice": "Point out a fake address or rush request in a sample note.",
+      "check": "Check with the real sender through a contact you already trust."
+    },
+    {
+      "title": "Software updates",
+      "rule": "An update can fix a known weakness in an app or device.",
+      "practice": "Find the approved update path in a sample work guide.",
+      "check": "Check the install result after the device restarts if needed."
+    },
+    {
+      "title": "Device locks",
+      "rule": "A screen lock helps block access when you step away.",
+      "practice": "Find the lock control on a practice device.",
+      "check": "Check that the screen asks for a sign-in when you return."
+    },
+    {
+      "title": "Least privilege",
+      "rule": "Least privilege means giving just the access a job calls for.",
+      "practice": "Choose view access for a person who only needs to read a file.",
+      "check": "Check the rights again when the job or role changes."
+    },
+    {
+      "title": "Safe sharing",
+      "rule": "A sharing link can let more people see a file than you meant to.",
+      "practice": "Pick specific readers for a practice file link.",
+      "check": "Check who can open it and whether they can change it."
+    },
+    {
+      "title": "Backups and recovery",
+      "rule": "A backup helps you get a file back when a copy is lost or damaged.",
+      "practice": "Plan a safe place for a spare copy of a sample file.",
+      "check": "Test that you can get a file back from the copy."
+    },
+    {
+      "title": "Scam payments",
+      "rule": "Scam requests often ask for a fast payment or secret change.",
+      "practice": "Check a new payment request through a known number.",
+      "check": "Pause until the right person confirms what changed."
+    },
+    {
+      "title": "Public networks",
+      "rule": "A public network is shared by people you may not know.",
+      "practice": "Check the name of the network through the site staff.",
+      "check": "Use the work plan for private tasks and turn off auto-join if needed."
+    },
+    {
+      "title": "Incident reporting",
+      "rule": "A quick report helps a team limit harm and check what happened.",
+      "practice": "Write the time, device, and signs in a practice report.",
+      "check": "Send the note to the right team and keep it free of secrets."
+    },
+    {
+      "title": "Social engineering",
+      "rule": "Social engineering uses trust or pressure to get someone to act.",
+      "practice": "Name the pressure tactic in a sample help desk call.",
+      "check": "Use the normal ID check even if the caller says it is urgent."
+    },
+    {
+      "title": "Security habits plan",
+      "rule": "A short security plan works best when you can act on it each week.",
+      "practice": "Pick one check for sign-ins, files, or updates to add to your work.",
+      "check": "Set a time to see whether you kept doing the check."
+    }
+  ],
+  "web-design": [
+    {
+      "title": "Audience and purpose",
+      "rule": "A web page should help a reader do a clear task.",
+      "practice": "Name the main reader and the one thing the page should help them do.",
+      "check": "See if the reader can spot that task near the top."
+    },
+    {
+      "title": "Page structure",
+      "rule": "Page parts such as headings help people find what they need.",
+      "practice": "Put the title, sections, and links in a clear order.",
+      "check": "Check that the heading order still makes sense on its own."
+    },
+    {
+      "title": "Links and navigation",
+      "rule": "A link should say where it leads.",
+      "practice": "Replace a vague link label with words that name the next page.",
+      "check": "Try the link and check that it opens the right place."
+    },
+    {
+      "title": "Images and alternatives",
+      "rule": "Alt text gives the meaning of an image to a person who cannot see it.",
+      "practice": "Write short alt text for a useful image in a sample page.",
+      "check": "Check that it explains why the image is there."
+    },
+    {
+      "title": "CSS selectors",
+      "rule": "A CSS selector picks which parts of a page get a style.",
+      "practice": "Match a style rule to its class name on a sample page.",
+      "check": "Check that no other part changed by mistake."
+    },
+    {
+      "title": "Spacing and hierarchy",
+      "rule": "Space and size make it easier to see which items go together.",
+      "practice": "Group a label and its controls in a rough page plan.",
+      "check": "Check if the main action stands out when you scan the page."
+    },
+    {
+      "title": "Responsive layouts",
+      "rule": "A page that responds to screen size can fit a phone or a large screen.",
+      "practice": "Try a sample page at two widths.",
+      "check": "Check that text, links, and buttons fit without side scroll."
+    },
+    {
+      "title": "Color and contrast",
+      "rule": "Contrast is the gap between light and dark on a page.",
+      "practice": "Compare two sample color pairs with a contrast tool.",
+      "check": "Check text and buttons in each state the site uses."
+    },
+    {
+      "title": "Forms and labels",
+      "rule": "A form label helps a person know what to type in a box.",
+      "practice": "Give each sample field a clear label and a useful error message.",
+      "check": "Check that the page points to the box that needs a fix."
+    },
+    {
+      "title": "Keyboard navigation",
+      "rule": "A person should be able to use each main control with a keyboard.",
+      "practice": "Use Tab to move through links and buttons on a sample page.",
+      "check": "Check that you can see the current control and move away from it."
+    },
+    {
+      "title": "Content clarity",
+      "rule": "Short text helps readers find what to do next.",
+      "practice": "Put the main point first and cut words that repeat it.",
+      "check": "Ask a reader to find the next step with a quick scan."
+    },
+    {
+      "title": "Performance basics",
+      "rule": "Large files can make a page take more time to open.",
+      "practice": "Check the size of a sample image and choose a smaller copy that looks clear.",
+      "check": "Try the page again to check whether it loads faster."
+    },
+    {
+      "title": "Publishing concepts",
+      "rule": "Publishing puts a chosen build where readers can reach it.",
+      "practice": "Use a test link to check a sample site before it goes live.",
+      "check": "Check that the right build works at the public address."
+    },
+    {
+      "title": "Page testing",
+      "rule": "A test should show how a real reader would use the page.",
+      "practice": "Try one page task on a phone and with a keyboard.",
+      "check": "Write where you got stuck and check that a fix works."
+    },
+    {
+      "title": "Portfolio project",
+      "rule": "A web portfolio can show who a page helps and what you built.",
+      "practice": "Choose a practice page and write what problem it solved.",
+      "check": "Add a test result you can explain to a hiring team."
+    }
+  ],
+  "javascript-foundations": [
+    {
+      "title": "Programs and instructions",
+      "rule": "A program runs steps in a set order.",
+      "practice": "Read a short sample program one line at a time.",
+      "check": "Write the value you expect to see when it ends."
+    },
+    {
+      "title": "Variables and values",
+      "rule": "A variable is a name that holds a value.",
+      "practice": "Track the value of a sample variable after each line.",
+      "check": "Check whether the last line changes the value."
+    },
+    {
+      "title": "Data types",
+      "rule": "A data type tells what kind of value you have.",
+      "practice": "Mark which sample values are text, numbers, or true or false.",
+      "check": "Check the type before you try to add two values."
+    },
+    {
+      "title": "Operators",
+      "rule": "An operator does something with one or more values.",
+      "practice": "Use parentheses to show which part of a sample sum happens first.",
+      "check": "Check the result by tracing the steps by hand."
+    },
+    {
+      "title": "Conditions",
+      "rule": "A condition is a test that can be true or false.",
+      "practice": "Trace which branch runs for a sample value.",
+      "check": "Try a value on the edge of the rule as well."
+    },
+    {
+      "title": "Arrays",
+      "rule": "An array holds items in a set order.",
+      "practice": "Find the item at index zero in a sample list.",
+      "check": "Check the index before reading or changing a value."
+    },
+    {
+      "title": "Loops",
+      "rule": "A loop repeats steps while its rule allows it.",
+      "practice": "Trace a short loop and count how many times it runs.",
+      "check": "Find the rule that makes the loop stop."
+    },
+    {
+      "title": "Functions",
+      "rule": "A function is a named set of steps you can call when needed.",
+      "practice": "Trace a sample call from the input to its result.",
+      "check": "Check which value the function sends back."
+    },
+    {
+      "title": "Objects",
+      "rule": "An object keeps values under named keys.",
+      "practice": "Find a key and its value in a sample record.",
+      "check": "Check the name before you try to read a value."
+    },
+    {
+      "title": "Input validation",
+      "rule": "An input check helps stop wrong or missing data from being used.",
+      "practice": "Try a blank value and a valid value in a sample form.",
+      "check": "Check that each one gets a clear result or error."
+    },
+    {
+      "title": "DOM concepts",
+      "rule": "The DOM is the page structure a browser lets code read or change.",
+      "practice": "Find a heading in a small practice page using its ID.",
+      "check": "Check that the result matches the node you meant to find."
+    },
+    {
+      "title": "Events",
+      "rule": "An event is something that happens, such as a click.",
+      "practice": "Match a sample button click to the code that should run.",
+      "check": "Try a click and check that it runs the right action once."
+    },
+    {
+      "title": "Debugging",
+      "rule": "Debugging means finding and fixing the cause of a code problem.",
+      "practice": "Use a small test case to find the first value that goes wrong.",
+      "check": "Run the test again after you fix one thing."
+    },
+    {
+      "title": "Testing cases",
+      "rule": "A test compares the result you expect with the result you get.",
+      "practice": "Write a normal, edge, and wrong input for a small function.",
+      "check": "Record what each case should return before you run it."
+    },
+    {
+      "title": "Coding project",
+      "rule": "A coding project should do a clear job for its user.",
+      "practice": "Pick a small task and write what the program should do.",
+      "check": "Show one test that proves a key part works."
+    }
+  ],
+  "data-spreadsheets": [
+    {
+      "title": "Data questions",
+      "rule": "A clear data question says who or what counts and what time it covers.",
+      "practice": "Write one question a small work list can answer.",
+      "check": "Check that the rows cover the group and time in your question."
+    },
+    {
+      "title": "Rows and columns",
+      "rule": "A row holds one record. A column holds one kind of fact.",
+      "practice": "Put sample orders in a sheet with one order in each row.",
+      "check": "Check that the same kind of fact stays in each column."
+    },
+    {
+      "title": "Field definitions",
+      "rule": "A field definition tells people what a column means.",
+      "practice": "Write what goes in each column and which unit it uses.",
+      "check": "Ask a second person to use the rule on a sample row."
+    },
+    {
+      "title": "Data entry checks",
+      "rule": "An entry check can catch a value that does not fit the rule.",
+      "practice": "Set a rule for a sample date or number column.",
+      "check": "Test a good value and a value the rule should flag."
+    },
+    {
+      "title": "Cleaning duplicates",
+      "rule": "A duplicate is a record that may have been saved more than once.",
+      "practice": "Compare the ID and details in two sample rows before taking one out.",
+      "check": "Keep both rows if they show two real events."
+    },
+    {
+      "title": "Missing values",
+      "rule": "A blank and a zero can mean different things.",
+      "practice": "Mark why a field is blank when that reason is known.",
+      "check": "Check before you treat a blank as a measured zero."
+    },
+    {
+      "title": "Useful formulas",
+      "rule": "A formula can add, count, or compare values using a rule.",
+      "practice": "Choose a formula that answers a sample work question.",
+      "check": "Check its range and test it on values you can count by hand."
+    },
+    {
+      "title": "Conditional logic",
+      "rule": "An IF rule gives one result when a test is true and another when it is false.",
+      "practice": "Write a rule to label a sample record as on time or late.",
+      "check": "Test what happens right at the due time."
+    },
+    {
+      "title": "Lookup concepts",
+      "rule": "A lookup joins a key to a value on a list.",
+      "practice": "Use a sample item ID to find its price.",
+      "check": "Check that the key is unique and note any missing match."
+    },
+    {
+      "title": "Pivot summaries",
+      "rule": "A pivot summary groups rows and shows a count, total, or other measure.",
+      "practice": "Group a sample list by work team and count the rows.",
+      "check": "Check the full count against the source sheet."
+    },
+    {
+      "title": "Charts and scales",
+      "rule": "A scale helps people see the true size of a change.",
+      "practice": "Compare two charts of the same numbers with different scales.",
+      "check": "Check that the labels and scale make the change clear."
+    },
+    {
+      "title": "Percentages",
+      "rule": "A percent compares a part with the whole.",
+      "practice": "Find the total number that each sample rate is based on.",
+      "check": "Use percentage points for the gap between two rates."
+    },
+    {
+      "title": "Privacy and minimization",
+      "rule": "Only keep personal facts you need for the task.",
+      "practice": "Make a sample report with group totals in place of names.",
+      "check": "Check who can see the source and the shared copy."
+    },
+    {
+      "title": "Findings and limits",
+      "rule": "A finding says what the data shows and where it has gaps.",
+      "practice": "Write one finding and one limit for a sample report.",
+      "check": "Check that the claim fits the time, rows, and facts you used."
+    },
+    {
+      "title": "Data project",
+      "rule": "A data project starts with a question and ends with a result you can check.",
+      "practice": "Make one small summary from sample work data.",
+      "check": "Show the rule, source, and check that back up your answer."
+    }
+  ],
+  "responsible-ai": [
+    {
+      "title": "What AI generates",
+      "rule": "Generative AI makes new text or images from patterns it learned.",
+      "practice": "Ask it to draft a note using made-up facts.",
+      "check": "Check each key claim before you use the draft."
+    },
+    {
+      "title": "Task suitability",
+      "rule": "An AI tool can help with a draft or a list of ideas.",
+      "practice": "Pick a low-risk part of a task to try with the tool.",
+      "check": "Keep the final choice with the person who owns the work."
+    },
+    {
+      "title": "Clear prompts",
+      "rule": "A prompt tells the tool what you want it to do.",
+      "practice": "Give the tool a goal, reader, and clear limits in a sample prompt.",
+      "check": "Check whether the draft followed each part of the prompt."
+    },
+    {
+      "title": "Source verification",
+      "rule": "An answer can sound right and still be wrong.",
+      "practice": "Look up a claim in a trusted source you can open.",
+      "check": "Check the date and make sure the source backs up the claim."
+    },
+    {
+      "title": "Privacy boundaries",
+      "rule": "Some work data must stay out of AI tools.",
+      "practice": "Write a practice prompt using made-up names and no private data.",
+      "check": "Check the tool's work rules before you share any real file."
+    },
+    {
+      "title": "Editing drafts",
+      "rule": "An AI draft is a first pass that a person needs to edit.",
+      "practice": "Read a sample draft and fix any facts, tone, or names that are wrong.",
+      "check": "Check the final version against the original task."
+    },
+    {
+      "title": "Learning with AI",
+      "rule": "An AI tool can give a hint while you work out the answer.",
+      "practice": "Ask for a clue on a practice task, then try the work yourself.",
+      "check": "Explain your result without copying from the tool."
+    },
+    {
+      "title": "Bias and assumptions",
+      "rule": "An AI draft may repeat a bias or a guess about a group.",
+      "practice": "Look for a claim about people that has no facts behind it.",
+      "check": "Change or remove the claim before you share the draft."
+    },
+    {
+      "title": "Job-search support",
+      "rule": "A job draft should match the skills and work you can show.",
+      "practice": "Give the tool a made-up job and a short list of real-type skills to practice.",
+      "check": "Check each claim against the facts you gave it."
+    },
+    {
+      "title": "Spreadsheet assistance",
+      "rule": "A formula from AI can be wrong even if it looks neat.",
+      "practice": "Test a suggested formula on a tiny practice sheet.",
+      "check": "Check the answer with a total you know is right."
+    },
+    {
+      "title": "Creative rights",
+      "rule": "A tool's output can raise questions about rights and use.",
+      "practice": "Check the rules for the tool and any source you plan to use.",
+      "check": "Ask before you share work if the rights are unclear."
+    },
+    {
+      "title": "Automation boundaries",
+      "rule": "Automation can run a task many times without a person watching.",
+      "practice": "Choose a place where a person should check the draft before it goes out.",
+      "check": "Make sure there is a way to pause the task if something goes wrong."
+    },
+    {
+      "title": "Recognizing uncertainty",
+      "rule": "A tool may give a firm answer even when facts are missing.",
+      "practice": "Mark the parts of a sample reply that need a source.",
+      "check": "Say what is known and keep open what still needs a check."
+    },
+    {
+      "title": "Output evaluation",
+      "rule": "A review checks whether an AI answer fits the goal and the facts.",
+      "practice": "Use a short list to check a sample draft for errors and gaps.",
+      "check": "Decide which parts are ready to use and which need more work."
+    },
+    {
+      "title": "Responsible workflow",
+      "rule": "A sound AI work plan has a clear task, input rules, review, and sign-off.",
+      "practice": "Draft a short plan for using AI on a low-risk work task.",
+      "check": "Keep a record of who checked and approved the final work."
+    }
+  ],
+  "reentry-planning": [
+    {
+      "title": "A realistic first week",
+      "rule": "A first-week plan starts with basic needs and dates you can't move.",
+      "practice": "Write where you will sleep, how you will get there, and when you need to check in.",
+      "check": "Call ahead to check hours and what you need to bring."
+    },
+    {
+      "title": "Documents and identity",
+      "rule": "An ID can help you apply for work, housing, or services.",
+      "practice": "Make a list of the papers you have and the ones you need.",
+      "check": "Ask the issuing office what proof it will take."
+    },
+    {
+      "title": "Appointment planning",
+      "rule": "A planned visit needs a time, place, and way to get there.",
+      "practice": "Write a plan for one sample appointment.",
+      "check": "Check the address, travel time, and papers to bring."
+    },
+    {
+      "title": "Transportation options",
+      "rule": "A backup ride helps when the first plan falls through.",
+      "practice": "Compare two ways to get to a sample appointment.",
+      "check": "Check what the spare ride will cost and when it runs."
+    },
+    {
+      "title": "A reachable contact method",
+      "rule": "People need a safe way to reach you about your next step.",
+      "practice": "Pick a phone or email you can check each day.",
+      "check": "Test it and set a time to check for replies."
+    },
+    {
+      "title": "Daily structure",
+      "rule": "A daily routine gives key tasks a place in the day.",
+      "practice": "Put meals, a set duty, and one goal on a sample day plan.",
+      "check": "Leave a small gap for a task that runs long."
+    },
+    {
+      "title": "Service navigation",
+      "rule": "A service may have rules about who it can help.",
+      "practice": "Ask who can use the service and how to apply.",
+      "check": "Write down the name, time, and next step you were given."
+    },
+    {
+      "title": "Tracking applications",
+      "rule": "An application log helps you see which requests are still open.",
+      "practice": "Record where you sent each form and when.",
+      "check": "Set a day to check on any open request."
+    },
+    {
+      "title": "Supervision communication",
+      "rule": "A clear message can help when a supervision plan may change.",
+      "practice": "Tell your contact about a sample problem early and ask what to do.",
+      "check": "Write down what was agreed and any due date."
+    },
+    {
+      "title": "Unexpected barriers",
+      "rule": "A backup plan gives you a next step when a problem comes up.",
+      "practice": "Name a likely barrier and one way around it.",
+      "check": "Check that you can use the backup in time."
+    },
+    {
+      "title": "Resource mapping",
+      "rule": "A list of local resources is useful when it shows how to reach them.",
+      "practice": "Add the address, phone, and hours for three kinds of help.",
+      "check": "Call or check the official page before you rely on a listing."
+    },
+    {
+      "title": "Choosing priorities",
+      "rule": "A first task can be the one that makes other steps possible.",
+      "practice": "Put the tasks with fixed dates or big effects near the top.",
+      "check": "Check what must happen before you can start each one."
+    },
+    {
+      "title": "Asking for help",
+      "rule": "A clear ask helps another person know what support you need.",
+      "practice": "Name the goal, the block, and the kind of help you want.",
+      "check": "Set one next step you can take even if the person says no."
+    },
+    {
+      "title": "Weekly review",
+      "rule": "A weekly check helps you see what worked and what needs to change.",
+      "practice": "Mark what you finished, missed, or need to move.",
+      "check": "Set a new time for one open step."
+    },
+    {
+      "title": "A 30-day plan",
+      "rule": "A 30-day plan works best when you can act on it now.",
+      "practice": "Pick a goal, a step for this week, and a day to check it.",
+      "check": "Name who can help and what you will do if a step is blocked."
+    }
+  ],
+  "employment-readiness": [
+    {
+      "title": "Work goals",
+      "rule": "A work goal should fit the job you want and the hours and travel you can handle.",
+      "practice": "List two tasks you want to do and two needs your job must meet.",
+      "check": "Check those needs against a sample job post."
+    },
+    {
+      "title": "Transferable skills",
+      "rule": "A skill from one part of life can help you in a new job.",
+      "practice": "Name a skill and a time you used it to get a result.",
+      "check": "Match it to a task listed in a job post."
+    },
+    {
+      "title": "Reading job descriptions",
+      "rule": "A job post often lists must-haves and skills an employer would like.",
+      "practice": "Mark the main tasks and each required skill in a sample post.",
+      "check": "Check which skills you can show with a work example."
+    },
+    {
+      "title": "Resume structure",
+      "rule": "A resume helps a hiring team find the facts that matter for its job.",
+      "practice": "Put your skills, work history, and training in clear sections.",
+      "check": "Read each bullet and check that it says what you did."
+    },
+    {
+      "title": "Application accuracy",
+      "rule": "A work form should match the facts in your own records.",
+      "practice": "Compare the dates and names with your resume before you send it.",
+      "check": "Keep a safe copy of the final form and the day you sent it."
+    },
+    {
+      "title": "Explaining employment gaps",
+      "rule": "A work gap can be explained in a short, honest way.",
+      "practice": "Write one line about the gap and one line about what you can do now.",
+      "check": "Keep private facts out unless they are needed for the question."
+    },
+    {
+      "title": "Record-related questions",
+      "rule": "Read the exact question when a work form asks about a record.",
+      "practice": "Mark which dates or facts the sample question asks for.",
+      "check": "Use a trusted local source for help if the rules are unclear."
+    },
+    {
+      "title": "Interview examples",
+      "rule": "A clear work story says what happened, what you did, and how it turned out.",
+      "practice": "Write a short story about a time you solved a problem.",
+      "check": "Check that you named the part you did yourself."
+    },
+    {
+      "title": "Interview practice",
+      "rule": "Practice helps you give a clear answer without reading a script.",
+      "practice": "Try an interview answer aloud with a friend or on your own.",
+      "check": "Listen for one detail you can make more clear."
+    },
+    {
+      "title": "Employer research",
+      "rule": "Knowing an employer's work can help you ask a useful question.",
+      "practice": "Read its own site and the job post before a sample interview.",
+      "check": "Find one fact you can check and one question to ask."
+    },
+    {
+      "title": "References",
+      "rule": "A reference can tell an employer about work they have seen you do.",
+      "practice": "Ask a person if you may list them and let them know the job.",
+      "check": "Check that the name and way to reach them are current."
+    },
+    {
+      "title": "Workplace reliability",
+      "rule": "Being reliable includes showing up and raising problems early.",
+      "practice": "Write a plan for your start time, ride, and late call.",
+      "check": "Check who to tell if a delay may affect the team."
+    },
+    {
+      "title": "Handling rejection",
+      "rule": "A rejection can give you a chance to improve one part of your search.",
+      "practice": "Note what you can learn and pick one action for another post.",
+      "check": "Keep guesses about why you were turned down out of your notes."
+    },
+    {
+      "title": "Offer evaluation",
+      "rule": "An offer has more details than its pay rate.",
+      "practice": "Compare hours, travel cost, pay, and start date on two sample offers.",
+      "check": "Ask for clear answers in writing before you make a choice."
+    },
+    {
+      "title": "Job-search operating plan",
+      "rule": "A job search plan helps you keep track of work you can do each week.",
+      "practice": "Set times to find jobs, apply, and follow up.",
+      "check": "Review how many good-fit jobs you reached and choose a next step."
+    }
+  ],
+  "personal-finance": [
+    {
+      "title": "Money inventory",
+      "rule": "A money list shows what you have now, what may come in, and what is due.",
+      "practice": "Put cash on hand, bills, and possible income on separate lines.",
+      "check": "Use money you have now when you check what you can pay today."
+    },
+    {
+      "title": "Needs and priorities",
+      "rule": "A need has to be met to keep day-to-day life stable.",
+      "practice": "Put food, housing, and other needs ahead of each sample want.",
+      "check": "Check which bills are due first and what a delay could cost."
+    },
+    {
+      "title": "Cash flow timing",
+      "rule": "Cash flow looks at when money comes in and when it goes out.",
+      "practice": "Put pay days and bill dates on the same calendar.",
+      "check": "Look for a bill that comes due before the money you need arrives."
+    },
+    {
+      "title": "Budget categories",
+      "rule": "A budget gives each set of costs its own place.",
+      "practice": "Group sample costs such as rent, food, rides, and savings.",
+      "check": "Check that their total fits the money you plan to use."
+    },
+    {
+      "title": "Payment tracking",
+      "rule": "A bill log can show what you paid and what still needs payment.",
+      "practice": "Write each bill's amount, due day, and paid day.",
+      "check": "Keep the receipt where you can find it when needed."
+    },
+    {
+      "title": "Bank account questions",
+      "rule": "Bank accounts can differ in fees and the rules for taking money out.",
+      "practice": "Ask what fees a sample account charges and how to avoid them.",
+      "check": "Read the fee list before you open an account."
+    },
+    {
+      "title": "Emergency buffers",
+      "rule": "A buffer is money you set aside for a cost you did not plan for.",
+      "practice": "Pick a small amount you can save after basic bills are covered.",
+      "check": "Check that you can reach it when a real need comes up."
+    },
+    {
+      "title": "Debt inventory",
+      "rule": "A debt list helps you see what you owe and when it is due.",
+      "practice": "Write the lender, amount, rate, and payment date.",
+      "check": "Check the notes against a current bill or statement."
+    },
+    {
+      "title": "Credit reports",
+      "rule": "A credit report lists some past and current credit facts.",
+      "practice": "Read a sample report and mark an account that looks wrong.",
+      "check": "Use the official dispute steps if you find a real error."
+    },
+    {
+      "title": "Interest concepts",
+      "rule": "Interest is a cost of borrowing or money earned on some savings.",
+      "practice": "Compare two loans with the same amount and time but different rates.",
+      "check": "Check the total cost, including fees."
+    },
+    {
+      "title": "Predatory offers",
+      "rule": "A loan offer can look fast and still be costly.",
+      "practice": "Find the rate, fees, and payment terms in a sample offer.",
+      "check": "Take time to check the full cost before you agree."
+    },
+    {
+      "title": "Income records",
+      "rule": "An income record helps show how much you earned and when.",
+      "practice": "Put sample pay notes in order by date and payer.",
+      "check": "Check which amounts came in and which are still due."
+    },
+    {
+      "title": "Spending triggers",
+      "rule": "A spending trigger is a thing that makes you want to buy on the spot.",
+      "practice": "Name a time or mood that may lead to a quick buy.",
+      "check": "Pick a pause or rule you can try before paying."
+    },
+    {
+      "title": "Financial conversations",
+      "rule": "A money talk is easier when the facts and request are clear.",
+      "practice": "Write a short request to change a payment date in a sample case.",
+      "check": "Check the new amount and date in writing."
+    },
+    {
+      "title": "A 90-day money plan",
+      "rule": "A 90-day money plan turns one goal into a few tasks with dates.",
+      "practice": "Pick a goal and one small step for this week.",
+      "check": "Set a day to see what changed and adjust the plan if needed."
+    }
+  ],
+  "relationships-boundaries": [
+    {
+      "title": "Relationship inventory",
+      "rule": "A relationship list shows who offers help and where you need space.",
+      "practice": "Name one action that felt helpful and one that caused stress.",
+      "check": "Use things people did as clues instead of labels."
+    },
+    {
+      "title": "Listening before reacting",
+      "rule": "Listening first helps you check what a person meant.",
+      "practice": "Say what you heard in your own words before you reply.",
+      "check": "Ask if you heard the main point right."
+    },
+    {
+      "title": "Naming needs",
+      "rule": "A clear need gives the other person a chance to hear what matters.",
+      "practice": "Name what happened and ask for one change you can see.",
+      "check": "Check that your request leaves room for a reply."
+    },
+    {
+      "title": "Boundaries and control",
+      "rule": "A boundary says what you will do to protect your needs.",
+      "practice": "Write a boundary for a sample request you cannot take on.",
+      "check": "Keep the action in your control."
+    },
+    {
+      "title": "Concise boundary scripts",
+      "rule": "A short boundary can be firm and kind.",
+      "practice": "Say no in one line and name any help you can still offer.",
+      "check": "Read it back and take out details you do not need to share."
+    },
+    {
+      "title": "Conflict pause",
+      "rule": "A pause can help when a talk gets too heated.",
+      "practice": "Say you need a break and name when you can come back.",
+      "check": "Check that both people know how the talk can start again."
+    },
+    {
+      "title": "Accountability language",
+      "rule": "You can own a choice by naming what you did and how it affected others.",
+      "practice": "Write a short apology with one way to repair the harm.",
+      "check": "Keep blame and excuses out of the apology."
+    },
+    {
+      "title": "Repairing trust",
+      "rule": "Trust grows when promises are small, clear, and kept.",
+      "practice": "Make one promise for a date you can meet.",
+      "check": "Ask if the other person saw the change you hoped to make."
+    },
+    {
+      "title": "Forgiveness and access",
+      "rule": "You can forgive a person and still set limits on contact.",
+      "practice": "Name an option that gives you the space you need.",
+      "check": "Check what would make that choice safe for you."
+    },
+    {
+      "title": "Family expectations",
+      "rule": "Family members may expect different kinds of help.",
+      "practice": "Ask what kind of help they want and say what you can give.",
+      "check": "Agree on a time, cost, or task that fits your limits."
+    },
+    {
+      "title": "Supportive friendships",
+      "rule": "A good friend can respect your goals and your right to say no.",
+      "practice": "Name two signs of support you can see in a sample story.",
+      "check": "Check how the friend acts when you set a limit."
+    },
+    {
+      "title": "Communication channels",
+      "rule": "The way you reach someone can change how a message lands.",
+      "practice": "Pick a call, text, or in-person talk for a sample issue.",
+      "check": "Check the time, privacy, and chance to reply."
+    },
+    {
+      "title": "Recognizing unsafe dynamics",
+      "rule": "Pressure and threats are signs that a talk may be unsafe.",
+      "practice": "Name one safe person or service you could ask for support.",
+      "check": "Pick a way to reach help that fits your safety needs."
+    },
+    {
+      "title": "Keeping agreements",
+      "rule": "A good agreement tells who will do what and by when.",
+      "practice": "Write a short note about a shared task and its due date.",
+      "check": "Tell the other person early if the plan must change."
+    },
+    {
+      "title": "Relationship practice plan",
+      "rule": "A practice plan helps you try one new relationship skill at a time.",
+      "practice": "Pick a safe talk and one skill you want to use.",
+      "check": "Notice what worked and name one change for next time."
+    }
+  ],
+  "entrepreneurship": [
+    {
+      "title": "A customer problem",
+      "rule": "A clear customer problem says who has it and when it gets in the way.",
+      "practice": "Write the problem a sample customer wants solved.",
+      "check": "Ask how they handle it now before you plan a new service."
+    },
+    {
+      "title": "Customer conversations",
+      "rule": "A customer talk helps you hear what people do and need.",
+      "practice": "Ask a person to tell you about the last time they faced the problem.",
+      "check": "Write down their words before you pitch your idea."
+    },
+    {
+      "title": "Value proposition",
+      "rule": "A value statement says who you help and what result they get.",
+      "practice": "Write one line that names the buyer, problem, and result.",
+      "check": "Ask someone to say back what they think you offer."
+    },
+    {
+      "title": "Skills and capacity",
+      "rule": "Your skills and time set a limit on the work you can take on.",
+      "practice": "List tasks you can do now and tasks you need help with.",
+      "check": "Check how many jobs fit the time and tools you have."
+    },
+    {
+      "title": "Competitor research",
+      "rule": "Other firms can show how buyers get help today.",
+      "practice": "Compare two public offers for the same kind of work.",
+      "check": "Note one gap buyers might want you to fill."
+    },
+    {
+      "title": "Startup costs",
+      "rule": "Startup costs include what you buy once and what you keep paying for.",
+      "practice": "Put sample costs on an up-front list and a monthly list.",
+      "check": "Check how much cash you need before the first paid job."
+    },
+    {
+      "title": "Pricing concepts",
+      "rule": "A price has to cover the cost of doing the work.",
+      "practice": "Add time, supplies, and other costs for a sample job.",
+      "check": "Check what is left after you take costs out of the price."
+    },
+    {
+      "title": "Small tests",
+      "rule": "A small test can show if people want your offer before you spend a lot.",
+      "practice": "Try one offer with a few customers and record what they do.",
+      "check": "Set the result that would make you keep, change, or stop the test."
+    },
+    {
+      "title": "Business structure questions",
+      "rule": "The way a business is set up can affect taxes, forms, and who takes on risk.",
+      "practice": "Write down what you need to ask a trusted adviser.",
+      "check": "Check current rules with the right office before you file."
+    },
+    {
+      "title": "Customer agreements",
+      "rule": "A service agreement says what both sides are taking on.",
+      "practice": "Write what the customer gets, when it is due, and what it costs.",
+      "check": "Check how both sides can ask for a change."
+    },
+    {
+      "title": "Money separation",
+      "rule": "Keeping work and home money apart makes records easier to follow.",
+      "practice": "Record sample business money in a separate list from home costs.",
+      "check": "Check the list against the right account at the end of the month."
+    },
+    {
+      "title": "Marketing clarity",
+      "rule": "A clear ad tells who the service helps and what to do next.",
+      "practice": "Write a short offer with one way to ask for a quote.",
+      "check": "Check that every claim about the service can be backed up."
+    },
+    {
+      "title": "Service delivery",
+      "rule": "A service checklist can help you do the same good work each time.",
+      "practice": "Put the job steps and the final check in order.",
+      "check": "Ask what the customer should see when the job is done."
+    },
+    {
+      "title": "Feedback and improvement",
+      "rule": "Good feedback can show where your service needs work.",
+      "practice": "Ask a customer what helped and what was hard to use.",
+      "check": "Pick one change you can test on the next job."
+    },
+    {
+      "title": "Launch plan",
+      "rule": "A launch plan gives a small offer, a buyer, a cost, and a date.",
+      "practice": "List the first action for each part of the plan.",
+      "check": "Choose a review date and a clear sign that the launch is on track."
+    }
+  ],
+  "housing-stability": [
+    {
+      "title": "Housing needs",
+      "rule": "A home has to fit your needs for cost, space, and travel.",
+      "practice": "Rank the things you need in a sample home search.",
+      "check": "Check that each home meets the items you cannot give up."
+    },
+    {
+      "title": "A housing budget",
+      "rule": "A housing budget adds rent and other monthly costs.",
+      "practice": "List rent, lights, water, and rides for a sample home.",
+      "check": "Check what is left after these and other basic bills."
+    },
+    {
+      "title": "Document preparation",
+      "rule": "Having your papers ready can make a housing request easier.",
+      "practice": "List the ID, proof of pay, and contacts a sample form asks for.",
+      "check": "Ask how to send them safely and keep your own copy."
+    },
+    {
+      "title": "Search sources",
+      "rule": "A trusted search source gives you a way to check who lists the home.",
+      "practice": "Find a few agents, housing offices, or other known sources.",
+      "check": "Confirm the listing and the right contact before you share data."
+    },
+    {
+      "title": "Listing scams",
+      "rule": "A fake listing may try to rush you into paying before you can check it.",
+      "practice": "Look for a sample fee request that gives no way to see the home.",
+      "check": "Check the owner or agent through a source you trust before you pay."
+    },
+    {
+      "title": "Application questions",
+      "rule": "A housing form may ask questions with a set time or scope.",
+      "practice": "Read each question and match your answer to what it asks.",
+      "check": "Ask a trusted local housing service if a rule is unclear."
+    },
+    {
+      "title": "Comparing options",
+      "rule": "A side-by-side list helps you see what each home offers.",
+      "practice": "Compare three homes for total cost, travel, and basic needs.",
+      "check": "Check any missing fact before you rule a home in or out."
+    },
+    {
+      "title": "Lease vocabulary",
+      "rule": "A lease says what the renter and owner agree to do.",
+      "practice": "Find the rent, due dates, repair steps, and end date in a sample lease.",
+      "check": "Ask about any term you do not understand before you sign."
+    },
+    {
+      "title": "Move-in records",
+      "rule": "A move-in record shows the state of a home when you got the keys.",
+      "practice": "Write or take photos of damage where the rules allow it.",
+      "check": "Date your record and share it through the stated channel."
+    },
+    {
+      "title": "Communicating maintenance",
+      "rule": "A repair request should tell what happened and where it is.",
+      "practice": "Write the room, issue, and best way to reach you.",
+      "check": "Keep a copy and note when to ask for an update."
+    },
+    {
+      "title": "Shared housing agreements",
+      "rule": "A shared home needs clear rules about space, bills, and guests.",
+      "practice": "Write one agreement about a bill and one about time or space.",
+      "check": "Check that each person knows what they agreed to."
+    },
+    {
+      "title": "Neighborhood resources",
+      "rule": "Local services can make a home easier to live in.",
+      "practice": "Map work, rides, food, and help near a sample place.",
+      "check": "Compare the real trip times at the hours you will travel."
+    },
+    {
+      "title": "Emergency alternatives",
+      "rule": "A backup housing plan lists a safe place or service you can reach.",
+      "practice": "Find two options for a time when your first plan falls through.",
+      "check": "Check hours, rules, and how to get there before you need them."
+    },
+    {
+      "title": "Keeping records",
+      "rule": "Good records can help you answer questions about rent or repairs.",
+      "practice": "Keep sample notes and receipts in order by date and topic.",
+      "check": "Store private papers where you can find them and keep them safe."
+    },
+    {
+      "title": "Housing stability plan",
+      "rule": "A housing plan links a budget, the next home step, and a backup.",
+      "practice": "Give each task a date and a person or place to check with.",
+      "check": "Review what changed before you make the next choice."
+    }
+  ],
+  "stress-resilience": [
+    {
+      "title": "Stress signals",
+      "rule": "Stress can change your sleep, focus, mood, or body.",
+      "practice": "Notice one change and write what was going on then.",
+      "check": "Use the sign as a clue and check for other facts before you name a cause."
+    },
+    {
+      "title": "Triggers and context",
+      "rule": "A trigger is an event or cue that can start a stress response.",
+      "practice": "Name the place, time, and thing that happened in a sample case.",
+      "check": "See if the same cue shows up again before you draw a pattern."
+    },
+    {
+      "title": "Pause and notice",
+      "rule": "A short pause can give you time to choose what comes next.",
+      "practice": "Stop in a safe spot and name what you can see or hear.",
+      "check": "Choose one task you can do when you are ready."
+    },
+    {
+      "title": "Grounding attention",
+      "rule": "Grounding means bringing your focus back to the present.",
+      "practice": "If you wish, notice the color or shape of one object near you.",
+      "check": "Stop or try a different step if it makes you feel worse."
+    },
+    {
+      "title": "Managing overload",
+      "rule": "Too many tasks at once can make it hard to pick a next step.",
+      "practice": "List the tasks and choose the one that needs action now.",
+      "check": "Decide what can wait and where you can ask for help."
+    },
+    {
+      "title": "Sleep-supporting routines",
+      "rule": "A simple sleep routine can help cue your body that it is time to rest.",
+      "practice": "Pick a quiet step you can repeat near bedtime.",
+      "check": "Note how the routine fits your work and rest needs."
+    },
+    {
+      "title": "Movement and breaks",
+      "rule": "A short break or a safe move can help you reset during a task.",
+      "practice": "Pick a time and place for a break that fits your day.",
+      "check": "Notice how you feel when you return to the task."
+    },
+    {
+      "title": "Thoughts versus facts",
+      "rule": "A thought about what may happen is different from a fact you can check.",
+      "practice": "Write one worry and one thing you know for sure.",
+      "check": "Think of a safe next step based on the fact."
+    },
+    {
+      "title": "Small wins",
+      "rule": "A small win gives you a clear sign that you moved forward.",
+      "practice": "Pick a short action you can finish today.",
+      "check": "Write down the action you took once it is done."
+    },
+    {
+      "title": "Support requests",
+      "rule": "A clear support request tells a person how they can help.",
+      "practice": "Name what is hard and ask for one small thing.",
+      "check": "Pick another safe source of help if the first one is not free."
+    },
+    {
+      "title": "Setback review",
+      "rule": "A setback can show where a plan needs help.",
+      "practice": "Look at what got in the way without blaming yourself.",
+      "check": "Change one part of the plan and try it again when safe."
+    },
+    {
+      "title": "Boundaries around stress",
+      "rule": "A boundary can lower a source of stress you can control.",
+      "practice": "Name one task or time you can protect with a clear limit.",
+      "check": "Say what you will do if the same request comes back."
+    },
+    {
+      "title": "Recognizing when to seek help",
+      "rule": "Stress that makes daily life harder can be a reason to ask for help.",
+      "practice": "Name a trusted person or trained provider you can reach.",
+      "check": "Use local emergency help if there is immediate danger."
+    },
+    {
+      "title": "A sustainable rhythm",
+      "rule": "A steady routine makes room for work, rest, and change.",
+      "practice": "Plan one task, one break, and one time to check your day.",
+      "check": "Change the plan if you cannot keep it without harm."
+    },
+    {
+      "title": "Personal resilience plan",
+      "rule": "A resilience plan says what helps you cope and who you can ask for help.",
+      "practice": "Pick one warning sign, one safe step, and one support contact.",
+      "check": "Keep the plan where you can find it when you need it."
+    }
+  ],
+  "purpose-leadership": [
+    {
+      "title": "Values in action",
+      "rule": "A value is something you show through choices and actions.",
+      "practice": "Pick a value and name one way to show it at work.",
+      "check": "Check that another person could see the action."
+    },
+    {
+      "title": "Responsibility without shame",
+      "rule": "You can own your part in a problem and still treat yourself with care.",
+      "practice": "Say what you did and what you can do to fix it.",
+      "check": "Keep the focus on the act and its effect."
+    },
+    {
+      "title": "Lived experience and service",
+      "rule": "Lived experience can help when it meets a need the group has named.",
+      "practice": "Ask the group what help it wants before you share a story.",
+      "check": "Share only parts you choose and keep other people's facts private."
+    },
+    {
+      "title": "A personal mission",
+      "rule": "A mission says who you want to help and what you plan to do.",
+      "practice": "Write one short line that connects your skill to a real need.",
+      "check": "Check that it can help you choose which work to take on."
+    },
+    {
+      "title": "Goals and evidence",
+      "rule": "A goal is easier to track when you know what counts as progress.",
+      "practice": "Pick one action, a date, and a sign that it is done.",
+      "check": "Look at the same sign each time you review the goal."
+    },
+    {
+      "title": "Accountability partners",
+      "rule": "An accountability partner helps you check a goal you chose.",
+      "practice": "Set a time to share progress and ask for one kind of help.",
+      "check": "Check what both people are willing to do."
+    },
+    {
+      "title": "Honest self-review",
+      "rule": "A good review uses facts about what you did.",
+      "practice": "Write one thing you did well and one thing to change.",
+      "check": "Give a real example for each point."
+    },
+    {
+      "title": "Repair and follow-through",
+      "rule": "Repair depends on what you do after you speak.",
+      "practice": "Offer one act that may help make things right.",
+      "check": "Check with the person before you act and follow through if they agree."
+    },
+    {
+      "title": "Community listening",
+      "rule": "Community listening starts with asking what people need.",
+      "practice": "Ask an open question and write what people say.",
+      "check": "Read back the main point to check that you heard it right."
+    },
+    {
+      "title": "Volunteer reliability",
+      "rule": "A volunteer can be counted on when the task and time are clear.",
+      "practice": "Accept a shift you can keep and record who to call.",
+      "check": "Let the team know early if your plan changes."
+    },
+    {
+      "title": "Leading by example",
+      "rule": "People can learn a work habit by watching you use it.",
+      "practice": "Pick one good habit you can show during a group task.",
+      "check": "Ask the group whether the action helped them do their work."
+    },
+    {
+      "title": "Facilitating discussion",
+      "rule": "A group lead can help more people get a chance to speak.",
+      "practice": "Use one clear question and give each person time to think.",
+      "check": "Check who has not spoken and give them a choice to pass."
+    },
+    {
+      "title": "Giving useful feedback",
+      "rule": "Useful feedback says what happened, why it mattered, and what might help.",
+      "practice": "Write a short note about one thing you saw during a task.",
+      "check": "Ask the person what they think would help next time."
+    },
+    {
+      "title": "Measuring contribution",
+      "rule": "A count of tasks tells how much you did. A result tells what changed.",
+      "practice": "Pick one measure for work done and one for its effect.",
+      "check": "Check whether the evidence can support the claim you want to make."
+    },
+    {
+      "title": "A 90-day contribution plan",
+      "rule": "A 90-day plan turns a way to help into short tasks with dates.",
+      "practice": "Choose a group need, your first step, and a day to check in.",
+      "check": "Ask for feedback and change the plan if the need changes."
+    }
+  ]
+}

@@ -1,74 +1,181 @@
 import depth from '../lib/learning/lesson-depth.json' with {type:'json'};
+import plain from '../lib/learning/plain-lessons.json' with {type:'json'};
 import readings from '../lib/learning/pdf-lessons.json' with {type:'json'};
-// Course-specific source material, not a category-wide answer/distractor bank.
-// Alternatives are deliberately other tasks from the SAME course. They remain
-// factual statements; the question asks which belongs to the stated task.
-const words=s=>new Set(s.toLowerCase().match(/[a-z]{4,}/g)||[]);
-function peersFor(slug,row,field){
- const current=words(row[field]);
- return depth[slug].filter(p=>p.number!==row.number).map(p=>({p,score:[...words(p[field])].filter(w=>current.has(w)).length})).sort((a,b)=>b.score-a.score||a.p.number-b.p.number).map(x=>x.p);
+import {CURRENT_ASSESSMENT_VERSION} from '../lib/learning/assessment-version.mjs';
+
+const normalize = text => text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const mentions = (text, phrase) => (' '+normalize(text)+' ').includes(' '+normalize(phrase)+' ');
+const words = text => new Set(normalize(text).match(/[a-z]{4,}/g) || []);
+
+// Stable ordering across builds and sessions, independent of the lesson number.
+function answerPosition(id) {
+ let hash = 2166136261;
+ for (const character of id) hash = Math.imul(hash ^ character.charCodeAt(0), 16777619);
+ return ((hash ^ (hash >>> 16)) >>> 0) % 4;
 }
-function item(id,prompt,answer,others,rotation,feedback){
- const alternatives=[...new Set(others)].filter(s=>s!==answer).slice(0,3);
- if(alternatives.length!==3)throw Error(`Not enough distinct alternatives: ${id}`);
- const raw=[answer,...alternatives],shift=rotation%4;
- const options=raw.slice(shift).concat(raw.slice(0,shift));
- return {id,prompt,options,correctIndex:options.indexOf(answer),feedback};
-}
-export function courseSpecificContent(content,row,course){
- const d=depth[course.slug]?.[row.number-1],pdf=readings[course.slug]?.[row.number-1];
- if(!d||d.title!==row.title)throw Error(`Course-specific teaching missing: ${course.slug}/${row.number}`);
- const k=content.knowledge,local=row.title.toLowerCase(),id=`${course.slug}-${row.number}`;
- const peers=peersFor(course.slug,d,'explanation');
- const noteFor=p=>readings[course.slug][p.number-1];
- const useDirectPDF=pdf.relationship==='matched-course';
- const task=useDirectPDF?pdf.practice:d.application;
- const result=useDirectPDF?pdf.check:d.check;
- const questions=[
-  item(`${id}-concept`,`${d.application} Which explanation addresses the concept at work in this example?`,d.explanation,peers.map(p=>p.explanation),row.number,`The relevant concept is ${local}. ${d.explanation}`),
-  item(`${id}-decision`,`${k.example} Which lesson-specific instruction addresses this situation, rather than a different task in ${course.title}?`,k.tips[0],peers.map(p=>depth[course.slug][p.number-1].check),row.number+1,`${k.tips[0]} The instruction applies to the situation described in ${local}.`),
-  item(`${id}-application`,`${d.application} Select the practical check assigned to this particular worked application.`,d.check,peers.map(p=>p.check),row.number+2,`For this application: ${d.check} ${d.explanation}`),
-  item(`${id}-practice`,`${useDirectPDF?pdf.teaching:d.explanation} Which practice exercise directly tests this teaching?`,task,peers.map(p=>useDirectPDF?noteFor(p).practice:p.application),row.number+3,`${task} ${result}`),
-  useDirectPDF
-   ? item(`${id}-result`,`${task} Which check belongs to this exercise, rather than another lesson's exercise?`,result,peers.map(p=>noteFor(p).check),row.number+4,`${result} Compare the result to the task in ${local}.`)
-   : item(`${id}-transfer`,`${d.explanation} Which additional example demonstrates this principle in a different setting?`,k.example,peers.map(p=>p.application),row.number+4,`${k.example} ${k.tips[0]}`),
- ];
- const topics=[
-  {title:`Understand: ${row.title}`,paragraphs:[d.explanation,...content.topics[0].paragraphs.filter(p=>p.startsWith('From the course reading:'))]},
-  {title:`Practice: ${row.title}`,paragraphs:[k.tips[0],`Worked application: ${d.application}`,`Worked example: ${k.example}`,...content.topics[1].paragraphs.filter(p=>p.startsWith('Short practice:'))]},
-  {title:`Check: ${row.title}`,paragraphs:[`Practical check: ${d.check}`,...content.topics[2].paragraphs.filter(p=>p.startsWith('Reading check:'))]},
- ];
- // Preserve source-attributed teaching, but stop recycling supporting PDF tasks
- // across the three courses that have no matching PDF of their own.
- if(!useDirectPDF){
-  topics[0].paragraphs=topics[0].paragraphs.filter(p=>!p.startsWith('From the course reading:'));
-  topics[0].paragraphs.push(`From the course reading: ${pdf.teaching}`);
-  topics[1].paragraphs=topics[1].paragraphs.filter(p=>!p.startsWith('Short practice:'));
-  topics[1].paragraphs.push(`Short practice: ${d.application} ${d.check}`);
-  topics[2].paragraphs=topics[2].paragraphs.filter(p=>!p.startsWith('Reading check:'));
-  topics[2].paragraphs.push(`Reading check: ${d.check}`);
+
+function item(id, prompt, answer, peers, reviewStep, feedback = answer) {
+ const known = new Set([normalize(answer)]);
+ const alternatives = [];
+ for (const peer of peers) {
+  const key = normalize(peer);
+  if (known.has(key)) continue;
+  alternatives.push(peer);
+  known.add(key);
+  if (alternatives.length === 3) break;
  }
- const positive=row.number%2===1;
- const story=positive?`${d.application} Work out the response before reading the check: ${d.check}`:`${k.example} Compare this situation with the worked application: ${d.application} Identify the mismatch or difficulty using this criterion: ${d.check}`;
- const reflectionQuestions=[
-  `In the ${local} situation, how does this concept explain what is happening: ${d.explanation.replace(/[.!?]+$/,'')}?`,
-  `For this application — ${d.application} — what response would you choose, and why?`,
-  `How would you use this lesson's criterion to judge your response: ${d.check.replace(/[.!?]+$/,'')}?`,
- ];
- const microlearning={...content.microlearning,
-  focus:d.explanation,purpose:`${course.title}: ${d.explanation} ${d.check}`,
-  retrieval:[
-   {prompt:`Explain the concept illustrated here without rereading: ${d.application}`,guide:d.explanation+' '+pdf.teaching},
-   {prompt:`Choose a response to this practice situation and explain your reason: ${task}`,guide:k.tips[0]+' '+d.application},
-   {prompt:`What evidence would you produce for this particular ${local} exercise? ${task}`,guide:d.check+' '+result},
-  ],
-  successCriteria:[d.explanation,task,d.check],
-  habit:{...content.microlearning.habit,evidence:d.check,reviewPrompt:`Return to this application with one detail changed: ${d.application} Explain how that changes your response using ${local}.`},
+ if (alternatives.length !== 3) throw Error(`Not enough distinct answers for ${id}`);
+ const correctIndex = answerPosition(id);
+ alternatives.splice(correctIndex, 0, answer);
+ return {id, prompt, options:alternatives, correctIndex, reviewStep, feedback};
+}
+
+function relatedRows(slug, number, rule) {
+ const target = words(rule);
+ return plain[slug].map((entry, index) => ({
+  entry, index, rank:[...words(entry.rule)].filter(word => target.has(word)).length,
+ })).filter(({index}) => index !== number-1).sort((a,b) => b.rank-a.rank || a.index-b.index);
+}
+
+// Shorten recurring formal phrases in the source-derived examples. Keep field terms and the
+// full background available in the source notes when a learner wants to go further.
+function simpleExample(text) {
+ return text
+  .replace(/\bA fictional (?:learner|participant)\b/g, 'A learner')
+  .replace(/\bA fictional (?:case|example)\b/g, 'A sample case')
+  .replace(/\b([Aa]) fictional (\w+)/g, '$1 sample $2')
+  .replace(/\b([Ff])ictional\b/g, (_,first) => first === 'F' ? 'Sample' : 'sample')
+  .replace(/\b(?:prior to)\b/g, 'before')
+  .replace(/\bin order to\b/g, 'to')
+  .replace(/\b(?:in the event that)\b/g, 'if')
+  .replace(/\bsubsequent\b/g, 'next')
+  .replace(/\bthe intended result\b/g, 'what you want to happen')
+  .replace(/\bauthorization\b/g, 'permission')
+  .replace(/\bthe appropriate\b/g, 'the right')
+  .replace(/\bdocumentation\b/g, 'written records')
+  .replace(/\badditional\b/g, 'more')
+  .replace(/\bobserved condition\b/g, 'what you saw')
+  .replace(/\b(?:[Cc])onfirm\b/g, match => match[0] === 'C' ? 'Check' : 'check')
+  .replace(/\bthe relevant\b/g, 'the right')
+  .replace(/\b(?:[Vv])erify\b/g, match => match[0] === 'V' ? 'Check' : 'check')
+  .replace(/\b(?:[Dd])ocument\b(?= (?:the|what|one|each|[a-z]+ and)\b)/g, match => match[0] === 'D' ? 'Write down' : 'write down')
+  .replace(/\b(?:[Ii])dentify\b/g, match => match[0] === 'I' ? 'Find' : 'find')
+  .replace(/; (?!and |or |but )([a-z])/g, (_, char) => '. '+char.toUpperCase());
+}
+
+function checkQuestionCoverage(id, questions, topics) {
+ for (const question of questions) {
+  const answer = question.options[question.correctIndex];
+  if (!topics[question.reviewStep-1]?.paragraphs.some(paragraph => mentions(paragraph, answer))) {
+   throw Error(`Review step is missing the teaching for ${question.id}`);
+  }
+  if (questions.some(({prompt}) => mentions(prompt, answer))) {
+   throw Error(`A quiz prompt in ${id} gives away the answer to ${question.id}`);
+  }
+ }
+}
+
+const fearMapping = {
+ example:'You applied for a job last week. You worry that a follow-up will bother the hiring team.',
+ task:'Write a short follow-up note and choose a day to send it.',
+ solution:'Pick one step you can take even while you feel afraid.',
+ prompts:[
+  ['Which part of Fear Mapping comes first?', 'Name what you fear will happen.', ['Write the follow-up note.', 'Pick a day to send the note.', 'Look at how the step went.'], 1],
+  ['You sent an application but have heard nothing back. Which line is a fact?', 'You sent an application and are still waiting.', ['The team did not like you.', 'A note will cost you the job.', 'The job has already gone to someone else.'], 1],
+  ['You think the team might take a few days to reply. What kind of thought is that?', 'It is one likely outcome to weigh.', ['It is proof you got the job.', 'It is the worst outcome you can think of.', 'It is a step you can take this week.'], 1],
+  ['You want to take one step this week while you wait to hear back. What could you do?', 'Draft a short follow-up and choose when to send it.', ['Set a date when the hiring team must call you.', 'Make yourself stop feeling afraid before you act.', 'Decide what the hiring team thinks based on the delay.'], 2],
+  ['How do you know that the step you chose fits the Fear Mapping plan?', 'It is small, in your control, and can be done this week.', ['It makes someone else give you the result you want.', 'It keeps you from ever having to face the worry.', 'It depends on the hiring team getting back to you first.'], 3],
+ ],
+};
+
+export function courseSpecificContent(content, row, course) {
+ const {slug} = course;
+ const index = row.number-1;
+ const original = depth[slug]?.[index];
+ const core = plain[slug]?.[index];
+ const pdf = readings[slug]?.[index];
+ if (!original || !core || !pdf || [original,core,pdf].some(entry => entry.title !== row.title)) {
+  throw Error(`Lesson sources do not match ${slug}/${row.number}`);
+ }
+ const matched = pdf.relationship === 'matched-course';
+ const title = slug === 'welding-foundations' && row.title === 'Protective equipment'
+  ? 'Protective gear for welding'
+  : row.title;
+ const local = title.toLowerCase();
+ const id = `${slug}-${row.number}`;
+ const {rule, practice, check} = core;
+ const knowledge = content.knowledge;
+ const special = id === 'turning-forward-2';
+ const example = special ? fearMapping.example : id === 'cdl-preparation-4'
+  ? 'The illustration shows a damaged tire and an unsecured item. How would you report what you see?'
+  : simpleExample(original.application);
+ const constructive = row.number % 2 === 1;
+ const scenario = {
+  kind:special || constructive ? 'Constructive response' : 'Setback and recovery',
+  text:special || constructive ? example : `${example} Think about what could go wrong if a step is missed.`,
  };
- return {...content,question:questions[0].prompt,options:questions[0].options,correctIndex:questions[0].correctIndex,feedback:questions[0].feedback,teaching:d.explanation,assessmentRevision:'course-specific-v3',topics,outcomes:topics.map(t=>t.title),questions,microlearning,
-  why:`${course.title} develops this skill for a particular purpose: ${course.description} In ${local}, ${d.explanation} The practical application is concrete: ${d.application} Use this check to decide whether your response meets the lesson's goal: ${d.check}`,
-  overview:`In ${local}, ${d.explanation}`,objective:`Apply ${local}: ${d.check}`,
-  scenario:{kind:positive?'Constructive response':'Setback and recovery',text:story},practice:story,reflectionQuestions,
-  actionPrompt:`For ${local}, write your response to the supplied situation. Use this criterion in your explanation: ${d.check}`,
+ const exercise = special ? fearMapping.task : simpleExample(matched ? pdf.practice : knowledge.example);
+ const workCheck = special ? fearMapping.solution : simpleExample(original.check);
+ const topics = [
+  {title:'What to know', paragraphs:[rule]},
+  {title:'Try the skill', paragraphs:[practice, `Practice example: ${exercise}`]},
+  {title:'Check your work', paragraphs:[check, `One more check: ${workCheck}`]},
+ ];
+ if (special) {
+  topics[0].paragraphs.push(
+   'Name what you fear will happen. Write the worst case and the most likely case. Use facts to help tell them apart.',
+   'You sent an application and are still waiting. Those are facts. A wait of a few days is one possible result. It is one likely outcome to weigh.',
+  );
+  topics[1].paragraphs.push('Draft a short follow-up and choose when to send it.');
+  topics[2].paragraphs.push('How do you know the step fits your plan? It is small, in your control, and can be done this week.');
+ }
+ const peers = relatedRows(slug, row.number, rule);
+ const questions = special ? fearMapping.prompts.map(([prompt, answer, alternatives, step], i) =>
+  item(`${id}-${i+1}`, prompt, answer, alternatives, step)
+ ) : [
+  item(`${id}-concept`, `What is the main idea in “${title}”?`, rule, peers.map(({entry}) => entry.rule), 1),
+  item(`${id}-decision`, `Which step will help you practice ${local}?`, practice, peers.map(({entry}) => entry.practice), 2),
+  item(`${id}-check`, `How can you tell if you used the skill in “${title}”?`, check, peers.map(({entry}) => entry.check), 3),
+  item(`${id}-example`, `Which example fits the lesson on ${local}?`, exercise, peers.map(({index,entry}) => simpleExample(matched ? readings[slug][index].practice : entry.practice)), 2),
+  item(`${id}-application`, `${example} What should you check in this case?`, workCheck, peers.map(({index}) => simpleExample(depth[slug][index].check)), 3),
+ ];
+ checkQuestionCoverage(id, questions, topics);
+
+ const extraTeaching = [
+  [original.explanation, `From the course reading: ${pdf.teaching}`],
+  [`Worked application: ${original.application}`, `Worked example: ${knowledge.example}`, ...(matched ? [`Short practice: ${pdf.practice}`] : [])],
+  [`Practical check: ${original.check}`, ...(matched ? [`Reading check: ${pdf.check}`] : [])],
+ ];
+ const microlearning = {
+  ...content.microlearning,
+  focus:rule,
+  purpose:practice,
+  retrieval:[
+   {prompt:`In your own words, how does this idea help with ${local}?`, guide:rule},
+   {prompt:'What is one useful step you could take in this case?', guide:practice},
+   {prompt:'How could you tell if the step helped you do the task?', guide:check},
+  ],
+  successCriteria:[rule,practice,check],
+  connection:'If you choose, talk through the sample with someone you trust. Use the example or make up a new one. Keep private facts out of it.',
+  habit:{
+   cue:`a task comes up that uses ${row.title.toLowerCase()}`,
+   routine:`take a moment to use this tip. ${practice}`,
+   evidence:check,
+   restart:'If you miss a chance to practice, try again at the next suitable cue.',
+   reviewPrompt:`Try the skill in “${title}” with one detail changed. What would you do now?`,
+  },
+ };
+ const first = questions[0];
+ return {
+  ...content,
+  question:first.prompt, options:first.options, correctIndex:first.correctIndex, feedback:first.feedback,
+  teaching:rule, assessmentRevision:CURRENT_ASSESSMENT_VERSION, topics, extraTeaching, questions, microlearning,
+  outcomes:topics.map(topic => topic.title),
+  why:practice, overview:rule, objective:practice,
+  scenario, practice:scenario.text,
+  reflectionQuestions:special
+   ? ['What do you fear will happen?', 'What is the worst case? What is most likely?', 'What is one small step you can take this week?']
+   : ['What do you know from this case?', 'What step would you take next?', 'How would you check your choice?'],
+  actionPrompt:special ? 'Write a two-line follow-up note. Pick a day this week when you could send it.' : 'Write one step you would take in the case. Say how you would check your work.',
  };
 }

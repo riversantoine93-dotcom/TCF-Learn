@@ -21,10 +21,14 @@ describe('Course-specific curriculum and progression audit',()=>{
     expect(row.title).toBe(course.outline[row.number-1].title);
     concepts.add(source.explanation);cases.add(source.application);checks.add(source.check);
     expect(row.content.questions).toHaveLength(5);
+    const normalized=(text:string)=>' '+text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()+' ';
     expect(new Set(row.content.questions.map(q=>q.options[q.correctIndex])).size).toBe(5);
     const answers=row.content.questions.map(q=>q.correctIndex);
     expect(gradeKnowledgeCheck(answers,row.content.questions).passed).toBe(true);
     row.content.questions.forEach((q,i)=>{
+     const answer=normalized(q.options[q.correctIndex]);
+     expect(row.content.topics[q.reviewStep-1].paragraphs.some(p=>normalized(p).includes(answer))).toBe(true);
+     expect(row.content.questions.some(other=>normalized(other.prompt).includes(answer))).toBe(false);
      expect(prompts.has(q.prompt)).toBe(false);prompts.add(q.prompt);
      for(let wrong=0;wrong<4;wrong++)if(wrong!==q.correctIndex){const attempt=[...answers];attempt[i]=wrong;expect(gradeKnowledgeCheck(attempt,row.content.questions).passed).toBe(false)}
     });
@@ -55,7 +59,7 @@ describe('Course-specific curriculum and progression audit',()=>{
   expect(pathways['housing-stability'].steps[2]).toContain('work');
  });
  it('keeps earned completion valid while isolating old answer positions from the revised bank',()=>{
-  expect(ACCEPTED_COMPLETION_VERSIONS).toContain('self-paced-v2');expect(ACCEPTED_COMPLETION_VERSIONS).toContain(CURRENT_ASSESSMENT_VERSION);
+  expect(ACCEPTED_COMPLETION_VERSIONS).toContain('self-paced-v2');expect(ACCEPTED_COMPLETION_VERSIONS).toContain('course-specific-v3');expect(ACCEPTED_COMPLETION_VERSIONS).toContain(CURRENT_ASSESSMENT_VERSION);
   const route=readFileSync('app/api/learning/lesson/route.ts','utf8');
   expect(route).toContain('body.assessmentRevision!==CURRENT_ASSESSMENT_VERSION');expect(route).toContain('status:409');
   expect(route).toContain('saved.data.assessment_version===CURRENT_ASSESSMENT_VERSION?saved.data.answers:[]');

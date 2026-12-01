@@ -17,7 +17,7 @@ describe('facilitator guides',()=>{
       for(const guide of guides){
         const lesson=lessons.find(l=>l.course_slug===course.slug&&l.number===guide.globalLessonNumber)!;
         expect(guide.lessonTitle).toBe(lesson.title);
-        expect(guide.teaching.map(t=>({title:t.title,paragraphs:t.explanation}))).toEqual(lesson.content.topics);
+        expect(guide.teaching.map(t=>({title:t.title,paragraphs:t.explanation}))).toEqual(lesson.content.topics.map((topic,i)=>({...topic,paragraphs:[...topic.paragraphs,...lesson.content.extraTeaching[i]]})));
         expect(guide.scenario.text).toBe(lesson.content.scenario.text);
         expect(guide.scenario.reflectionQuestions).toEqual(lesson.content.reflectionQuestions);
         expect(guide.answerKey).toHaveLength(5);

@@ -26,7 +26,7 @@ describe('Microlearning across the complete catalog',()=>{
     expect(m.successCriteria).toHaveLength(3);
     expect(m.connection).toContain('If you choose');
     expect(m.habit.cue).toContain(row.title.includes(': ')?row.title.split(': ').slice(1).join(': ').toLowerCase():row.title.toLowerCase());
-    expect(m.habit.routine).toContain(row.content.knowledge.tips[0]);
+    expect(m.habit.routine).toContain(row.content.objective);
     expect(m.habit.restart).toContain('next suitable cue');
    }
   }
