@@ -4,193 +4,193 @@
       "number": 1,
       "title": "You Are Not Starting Over",
       "sourceId": "samhsa-recovery",
-      "explanation": "A fresh start does not erase existing skills, relationships, responsibilities, or barriers. A strengths inventory becomes useful when each strength has a concrete example and a realistic next use.",
-      "application": "A learner connects experience organizing supplies with a truthful application example rather than claiming an unearned job title.",
-      "check": "List an asset, evidence, current constraint, and one practical use for that asset."
+      "explanation": "A fresh start does not erase the skills you already have. Think about what you do well. Give an example of each skill and how you can use it again.",
+      "application": "You helped keep supplies in order. You can tell an employer about that work without claiming a job title you never held.",
+      "check": "Name one skill, a real example, one barrier, and a way to use the skill."
     },
     {
       "number": 2,
       "title": "Fear Is Information, Not Instruction",
       "sourceId": "nhs-thoughts",
-      "explanation": "Fear can signal perceived threat without accurately predicting what will happen. Separate the event, your interpretation, observable evidence, and the action that is appropriate under actual conditions.",
-      "application": "A learner distinguishes an uncertain interview outcome from a real missing document that can be prepared.",
-      "check": "Do not treat either fear or reassurance as proof; identify what can be checked."
+      "explanation": "Fear can warn you about a threat. But fear does not prove that something bad will happen. Look at what you know and what you can do next.",
+      "application": "You worry about a job interview. You cannot know if you will get the job. But you can find a missing document before the interview.",
+      "check": "Check the facts before you act. Fear and hope alone are not proof."
     },
     {
       "number": 3,
       "title": "The First Discipline: Structure",
       "sourceId": "nhs-problem",
-      "explanation": "Structure reduces repeated decisions by assigning a cue, action, and place in the day. A useful routine should fit real obligations and capacity rather than an idealized schedule.",
-      "application": "A fictional morning anchor checks appointments and transport before optional tasks fill the available time.",
-      "check": "Choose one repeatable anchor and review whether it actually supported follow-through."
+      "explanation": "A routine helps you make fewer choices each day. Pick a time, a reminder, and a task. Make sure the plan fits your real life.",
+      "application": "Each morning, check your appointments and how you will get there before you start other tasks.",
+      "check": "Pick one daily task you can repeat. Check if it helps you keep your plans."
     },
     {
       "number": 4,
       "title": "Name the Real Threat",
       "sourceId": "nhs-thoughts",
-      "explanation": "Naming a threat precisely distinguishes an immediate safety concern, a practical uncertainty, and a prediction about rejection. These require different responses and should not be collapsed into one feeling.",
-      "application": "A learner turns 'everything will go wrong' into a specific question about whether a required document is accepted.",
-      "check": "Identify the evidence and the person or official source able to clarify the uncertainty."
+      "explanation": "Name the problem you face. A real safety threat is not the same as a missing fact or a fear of rejection. Each calls for a different response.",
+      "application": "You worry that everything will go wrong. Ask if the office will accept the document you have.",
+      "check": "Name the fact you need. Find the person or official source that can help you check it."
     },
     {
       "number": 5,
       "title": "The Avoidance Tax",
       "sourceId": "nhs-problem",
-      "explanation": "Avoidance can reduce discomfort briefly while leaving the original task and its consequences unchanged. A practical review names the short-term relief and longer-term cost without self-attack.",
-      "application": "A fictional unpaid notice remains unresolved while unopened; a first step is to inspect the actual deadline and verified contact route.",
-      "check": "Choose an appropriately small action that addresses the real task rather than only the feeling around it."
+      "explanation": "Putting off a task may help you feel better for a short time. But the problem may still be there. Look at the cost of waiting without blaming yourself.",
+      "application": "You leave a bill unopened. The due date still gets closer. Open the notice and check the due date and the official contact details.",
+      "check": "Choose one small step that deals with the task, not just the way you feel."
     },
     {
       "number": 6,
       "title": "Build a Courage Ladder",
       "sourceId": "nhs-problem",
-      "explanation": "A graded task sequence breaks a manageable goal into steps with increasing independence. It should not require unsafe exposure, denial of real risk, or confronting a dangerous person.",
-      "application": "A learner moves from drafting a question to practicing it, then asking it through an appropriate channel.",
-      "check": "Adjust the step to actual capacity and seek qualified support when anxiety or safety concerns need more than self-directed practice."
+      "explanation": "Break a goal into small steps. Start with a step you can handle. Build up as you gain skill. Do not take unsafe risks or face a dangerous person.",
+      "application": "Write a question first. Practice asking it. Then ask the right person in a safe way.",
+      "check": "Choose a step you can handle. Seek trained help if fear or safety makes the task too hard."
     },
     {
       "number": 7,
       "title": "Motivation Is a Visitor",
       "sourceId": "nhs-problem",
-      "explanation": "Motivation can fluctuate while a cue and small routine remain available. A minimum action should advance the task without pretending that practical barriers are only attitude problems.",
-      "application": "A fictional learner completes one verified application field when a whole application session is unrealistic.",
-      "check": "Check whether the small action moves the task forward and what support or resource is still missing."
+      "explanation": "You may not feel ready to work every day. A small routine can still help you move ahead. Real barriers may call for help, not just effort.",
+      "application": "You do not have time to fill out a whole job form. You fill in one part with facts you have checked.",
+      "check": "Check whether the small step helps you move ahead. Name any help or tools you still need."
     },
     {
       "number": 8,
       "title": "Design Your Minimum Standard",
       "sourceId": "nhs-problem",
-      "explanation": "A minimum standard is an attainable behavior under ordinary difficult conditions, not an excuse to ignore essentials or a demand to work through illness.",
-      "application": "A learner defines one short records check and a permitted restart when a day is disrupted.",
-      "check": "Make the standard observable and revise it if it repeatedly exceeds actual capacity."
+      "explanation": "Set a small goal you can meet on a hard day. It should not mean skipping basic needs or working while sick.",
+      "application": "Plan a short daily check of your records. If your day gets off track, choose a safe time to start again.",
+      "check": "Pick an action you can track. Change the goal if it is often too hard to meet."
     },
     {
       "number": 9,
       "title": "Build Your Weekly Operating System",
       "sourceId": "cfpb-cashflow",
-      "explanation": "A weekly operating system coordinates appointments, work, travel, payments, and preparation. A list without timing can conceal conflicts and dependencies.",
-      "application": "A fictional weekly review notices a bill due before income and an appointment requiring a document that is still pending.",
-      "check": "Mark confirmed obligations and unresolved dependencies, then assign a feasible next action."
+      "explanation": "Plan your week so work, bills, trips, and visits fit together. Add dates and times. Check which tasks depend on other steps.",
+      "application": "You see that a bill is due before payday. You also need a form for a visit next week.",
+      "check": "Mark the dates you know. Find out what is still missing and plan your next step."
     },
     {
       "number": 10,
       "title": "Not Everyone Can Follow You Forward",
       "sourceId": "va-assertive",
-      "explanation": "Moving forward can require changing contact, shared activities, or expectations while respecting other people's choices. A boundary should identify your safe action, not control another person.",
-      "application": "A fictional learner declines an invitation that conflicts with a required appointment without demanding that the friend approve.",
-      "check": "Use specific limits and preserve appropriate support rather than assuming every difficult relationship must end identically."
+      "explanation": "Moving ahead may mean changing who you see or what you do together. A boundary is a limit on what you will do. It does not control someone else.",
+      "application": "A friend asks you to go out when you have an appointment. You say no without asking the friend to agree with your choice.",
+      "check": "Set a clear limit. Keep safe sources of help and judge each relationship on its own."
     },
     {
       "number": 11,
       "title": "Stop Over-Explaining",
       "sourceId": "va-assertive",
-      "explanation": "Explanations can clarify a decision, but repeated justification can invite a cycle that never resolves the actual request. Concise communication still needs truth and respect.",
-      "application": "A learner states a limit and one relevant reason rather than rehearsing their entire personal history.",
-      "check": "Check whether the other person needs information, clarification, or simply a clear answer."
+      "explanation": "A short reason can help someone understand your choice. You do not need to keep defending it if the facts have not changed. Be clear, kind, and truthful.",
+      "application": "You tell a friend what you can do and give one reason. You do not need to share your whole life story.",
+      "check": "Check if the person needs more facts, a clearer reason, or just a clear answer."
     },
     {
       "number": 12,
       "title": "Trust Is Built in Layers",
       "sourceId": "nhs-relationships",
-      "explanation": "Trust can develop through small consistent actions and respected boundaries. It does not have to be granted all at once after an apology or one successful interaction.",
-      "application": "A fictional agreement starts with one modest shared responsibility before either person considers expanding access.",
-      "check": "Observe behavior over time and allow each person to decide their own level of participation."
+      "explanation": "Trust can grow as people keep their word and respect limits. One apology or one good act does not mean you must trust someone with everything.",
+      "application": "Two people agree to share one small task. They wait to see how it goes before they share more.",
+      "check": "Watch what people do over time. Let each person choose how much to share."
     },
     {
       "number": 13,
       "title": "Face the Numbers",
       "sourceId": "cfpb-toolkit",
-      "explanation": "Facing finances means distinguishing confirmed balances, obligations, uncertain claims, and payment dates. A guessed total cannot support the same decision as verified records.",
-      "application": "A learner records an unfamiliar debt as unverified and checks the official process rather than treating a demand as automatically accurate.",
-      "check": "Preserve evidence and identify which amount or due date needs clarification next."
+      "explanation": "Know what you owe and what money you have. Check the amounts and due dates. Mark any debt you have not confirmed. Do not make a plan based on guesses.",
+      "application": "You get a notice about a debt you do not know. Mark it as unconfirmed and check how to verify it through an official source.",
+      "check": "Keep the records. Pick one amount or due date to check next."
     },
     {
       "number": 14,
       "title": "Stability Before Appearance",
       "sourceId": "cfpb-cashflow",
-      "explanation": "Visible spending and actual stability are different. A purchase can improve appearance while reducing the money available for housing, transport, or required payments.",
-      "application": "A fictional learner compares an optional purchase with the next essential payment date before deciding.",
-      "check": "Use current balances and consequences rather than measuring progress by what other people can see."
+      "explanation": "Looking successful is not the same as being stable. Buying something new may leave you short on rent, travel costs, or other bills.",
+      "application": "You want to buy new shoes. Check how much money you need for your next bill before you decide.",
+      "check": "Use your real balance and upcoming bills to make a choice, not what others may think."
     },
     {
       "number": 15,
       "title": "Create a Rebuild Sequence",
       "sourceId": "nhs-problem",
-      "explanation": "A rebuild sequence orders actions by dependencies, consequence, and feasibility. It should not assume that motivation can bypass unavailable documents, transport, services, or authorization.",
-      "application": "A learner secures an official document requirement before repeating an application that cannot yet be completed.",
-      "check": "Identify the next actionable dependency and an alternative if that step is delayed."
+      "explanation": "Put your tasks in an order that makes sense. Some steps must come first. Hard work alone cannot replace a required form, ride, or permit.",
+      "application": "You need an ID to finish a job form. Find out how to get the right ID before you try the form again.",
+      "check": "Find the next step you can take. Make a backup plan in case it is delayed."
     },
     {
       "number": 16,
       "title": "Pain Is Material, Not the Mission",
       "sourceId": "samhsa-recovery",
-      "explanation": "Lived experience can inform meaning without requiring continued exposure to painful material. Sharing should serve an appropriate purpose and remain within personal boundaries.",
-      "application": "A fictional speaker chooses a brief relevant example rather than feeling obligated to disclose graphic details.",
-      "check": "Notice what the audience needs and what you freely choose to share; seek qualified support for unresolved distress."
+      "explanation": "Your past can help you find meaning in your life. You do not have to share painful details to help someone. Set limits on what you share.",
+      "application": "You give a talk about your life. You choose one useful story without sharing private or painful details.",
+      "check": "Think about what the audience needs and what you want to share. Seek trained help if painful feelings persist."
     },
     {
       "number": 17,
       "title": "Purpose Requires Usefulness",
       "sourceId": "americorps-volunteer",
-      "explanation": "Usefulness begins with a verified need and a contribution others actually want. A personal sense of calling does not substitute for listening or the training a role requires.",
-      "application": "A learner asks a community organization about one manageable task instead of designing an unsolicited service for it.",
-      "check": "Check fit, capacity, safeguarding, and the organization's acceptance before making promises."
+      "explanation": "Helping others starts with finding out what they need. Listen before you offer help. Some kinds of work also require special training.",
+      "application": "You ask a local group what small task you could help with instead of starting a service they did not request.",
+      "check": "Check that the group wants your help, that you can do the task safely, and that you have time."
     },
     {
       "number": 18,
       "title": "Serve Without Self-Abandonment",
       "sourceId": "va-assertive",
-      "explanation": "Service and self-abandonment are different. A sustainable contribution includes role limits, realistic availability, basic needs, and a way to communicate a barrier.",
-      "application": "A fictional volunteer declines an extra shift they cannot perform reliably and confirms the commitment they can keep.",
-      "check": "Respect others' needs without claiming responsibility for everything or giving up your own essential obligations."
+      "explanation": "Helping others should not mean giving up your basic needs. Know your role and how much time you can give. Tell people when you cannot meet a request.",
+      "application": "You volunteer for a group. You turn down an extra shift because you cannot keep that promise. You confirm the shift you can work.",
+      "check": "Respect other people's needs while keeping your own duties and limits."
     },
     {
       "number": 19,
       "title": "Survival Is Not the Same as Leadership",
       "sourceId": "va-assertive",
-      "explanation": "Leadership requires communication, consistent standards, listening, and accountability, not merely surviving difficult circumstances or exercising control. A useful response can admit uncertainty.",
-      "application": "A fictional leader asks for clarification and follows the same reporting process expected of others.",
-      "check": "Compare the action with the agreed standard rather than treating authority as evidence that the action was correct."
+      "explanation": "A good leader listens, shares clear rules, and takes responsibility. Getting through hard times does not by itself make someone a good leader.",
+      "application": "A team leader asks a question about a problem. They follow the same reporting rules as the rest of the team.",
+      "check": "Judge the action by the agreed rules, not by the person's job title."
     },
     {
       "number": 20,
       "title": "Accountability Without Shame",
       "sourceId": "nhs-thoughts",
-      "explanation": "Accountability names the behavior, impact, and repair while shame makes a global claim about the person. A balanced review avoids both self-condemnation and excuses.",
-      "application": "A learner replaces 'I ruin everything' with the exact missed commitment and a feasible corrective action.",
-      "check": "Keep the consequence visible and identify what can change next."
+      "explanation": "Taking responsibility means naming what you did, how it affected others, and how you can make it right. Shame says you are a bad person. You can admit a mistake without making excuses or attacking yourself.",
+      "application": "Instead of saying you ruin everything, name the promise you broke and one step you can take to fix it.",
+      "check": "Name the harm caused and what you can change next."
     },
     {
       "number": 21,
       "title": "Create Your Leadership Code",
       "sourceId": "americorps-volunteer",
-      "explanation": "A leadership code translates values into observable conduct, limits, and repair steps. It is useful only if it guides behavior when the choice is inconvenient.",
-      "application": "A fictional code includes communicating delays early and correcting inaccurate information rather than simply promising integrity.",
-      "check": "Test each statement against a realistic decision and identify what follow-through would look like."
+      "explanation": "A leadership code is a set of rules for how you will act. Turn your values into clear actions. Plan how you will fix mistakes, even when it is hard.",
+      "application": "You make a rule to report delays early and correct wrong facts instead of just saying you value honesty.",
+      "check": "Test each rule against a real choice. Describe what keeping that rule looks like."
     },
     {
       "number": 22,
       "title": "Measure Evidence, Not Emotion",
       "sourceId": "nhs-problem",
-      "explanation": "Emotions provide information about experience, while progress claims need evidence. Feeling discouraged does not erase completed work, and feeling confident does not prove readiness.",
-      "application": "A fictional review lists completed appointments and unresolved tasks separately from the learner's mood that day.",
-      "check": "Use dates, actions, and verified results without dismissing the emotion or exaggerating the achievement."
+      "explanation": "Your feelings tell you something about your day. They do not prove how much work you have done. Check real results to see your progress.",
+      "application": "You feel down even though you kept two appointments. Write down what you finished and what you still need to do.",
+      "check": "Use dates, actions, and facts to track progress. Take your feelings seriously without changing the facts."
     },
     {
       "number": 23,
       "title": "Build a 90-Day Forward Plan",
       "sourceId": "career-guide",
-      "explanation": "A 90-day plan needs a defined goal, staged actions, realistic resources, dependencies, and review dates. Outcome goals should be supported by actions you can actually take.",
-      "application": "A job-search goal is paired with verified applications and interview practice rather than a promise to control employer responses.",
-      "check": "Adjust to actual results and barriers while preserving the goal's practical purpose."
+      "explanation": "A 90-day plan needs a clear goal and small steps. Check what help and tools you need. Set dates to review your progress.",
+      "application": "You want a job in three months. Plan to send job forms and practice interviews. You cannot promise that an employer will hire you.",
+      "check": "Review what worked and what got in your way. Change your next steps when needed."
     },
     {
       "number": 24,
       "title": "Create a Return Plan",
       "sourceId": "nhs-problem",
-      "explanation": "A return plan identifies early signs of drift, the smallest useful restart, support, and unresolved consequences. Restarting does not erase the need to repair a missed obligation.",
-      "application": "After a disrupted week, a learner reviews the nearest deadline and contacts the affected person before rebuilding the whole schedule.",
-      "check": "Use the next suitable cue and seek appropriate help instead of waiting to feel fully ready."
+      "explanation": "A return plan helps you get back on track. Notice early signs that your plan is slipping. Choose a small step to restart and ask for help when needed. Fix missed duties too.",
+      "application": "After a hard week, you check the nearest due date. You contact the person affected before you plan the rest of your week.",
+      "check": "Use the next safe chance to start again. Do not wait until you feel fully ready."
     }
   ],
   "thought-to-freedom": [
