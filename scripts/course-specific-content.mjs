@@ -25,13 +25,13 @@ export function courseSpecificContent(content,row,course){
  const task=useDirectPDF?pdf.practice:d.application;
  const result=useDirectPDF?pdf.check:d.check;
  const questions=[
-  item(`${id}-concept`,`${d.application} Which explanation addresses the concept at work in this example?`,d.explanation,peers.map(p=>p.explanation),row.number,`The relevant concept is ${local}. ${d.explanation}`),
-  item(`${id}-decision`,`${k.example} Which lesson-specific instruction addresses this situation, rather than a different task in ${course.title}?`,k.tips[0],peers.map(p=>depth[course.slug][p.number-1].check),row.number+1,`${k.tips[0]} The instruction applies to the situation described in ${local}.`),
-  item(`${id}-application`,`${d.application} Select the practical check assigned to this particular worked application.`,d.check,peers.map(p=>p.check),row.number+2,`For this application: ${d.check} ${d.explanation}`),
-  item(`${id}-practice`,`${useDirectPDF?pdf.teaching:d.explanation} Which practice exercise directly tests this teaching?`,task,peers.map(p=>useDirectPDF?noteFor(p).practice:p.application),row.number+3,`${task} ${result}`),
+  item(`${id}-concept`,`${d.application} What idea best explains what happens here?`,d.explanation,peers.map(p=>p.explanation),row.number,`The relevant concept is ${local}. ${d.explanation}`),
+  item(`${id}-decision`,`${k.example} What should you do in this case?`,k.tips[0],peers.map(p=>depth[course.slug][p.number-1].check),row.number+1,`${k.tips[0]} The instruction applies to the situation described in ${local}.`),
+  item(`${id}-application`,`${d.application} What should you check in this case?`,d.check,peers.map(p=>p.check),row.number+2,`For this application: ${d.check} ${d.explanation}`),
+  item(`${id}-practice`,`${useDirectPDF?pdf.teaching:d.explanation} Which task lets you practice this skill?`,task,peers.map(p=>useDirectPDF?noteFor(p).practice:p.application),row.number+3,`${task} ${result}`),
   useDirectPDF
-   ? item(`${id}-result`,`${task} Which check belongs to this exercise, rather than another lesson's exercise?`,result,peers.map(p=>noteFor(p).check),row.number+4,`${result} Compare the result to the task in ${local}.`)
-   : item(`${id}-transfer`,`${d.explanation} Which additional example demonstrates this principle in a different setting?`,k.example,peers.map(p=>p.application),row.number+4,`${k.example} ${k.tips[0]}`),
+   ? item(`${id}-result`,`${task} How can you check your work?`,result,peers.map(p=>noteFor(p).check),row.number+4,`${result} Compare the result to the task in ${local}.`)
+   : item(`${id}-transfer`,`${d.explanation} Which other example shows this same idea?`,k.example,peers.map(p=>p.application),row.number+4,`${k.example} ${k.tips[0]}`),
  ];
  const topics=[
   {title:`Understand: ${row.title}`,paragraphs:[d.explanation,...content.topics[0].paragraphs.filter(p=>p.startsWith('From the course reading:'))]},
@@ -48,27 +48,38 @@ export function courseSpecificContent(content,row,course){
   topics[2].paragraphs=topics[2].paragraphs.filter(p=>!p.startsWith('Reading check:'));
   topics[2].paragraphs.push(`Reading check: ${d.check}`);
  }
- const positive=row.number%2===1;
- const story=positive?`${d.application} Work out the response before reading the check: ${d.check}`:`${k.example} Compare this situation with the worked application: ${d.application} Identify the mismatch or difficulty using this criterion: ${d.check}`;
+ // Every keyed response must be present in the teaching before the quiz.
+// Keep PDF tasks and checks explicit even when the upstream formatting changes.
+if(useDirectPDF){
+ for(const [index,prefix,value] of [[1,'Short practice: ',task],[2,'Reading check: ',result]]){
+  if(!topics[index].paragraphs.some(p=>p.includes(value)))topics[index].paragraphs.push(prefix+value);
+ }
+}
+for(const q of questions){
+ const answer=q.options[q.correctIndex];
+ if(!topics.some(t=>t.paragraphs.some(p=>p.includes(answer))))throw Error('Missing teaching for '+q.id);
+}
+const positive=row.number%2===1;
+ const story=positive?`${d.application} Think about what you would do. Then read this tip: ${d.check}`:`${k.example} Compare this situation with the worked application: ${d.application} Use this tip to spot the problem: ${d.check}`;
  const reflectionQuestions=[
-  `In the ${local} situation, how does this concept explain what is happening: ${d.explanation.replace(/[.!?]+$/,'')}?`,
-  `For this application — ${d.application} — what response would you choose, and why?`,
-  `How would you use this lesson's criterion to judge your response: ${d.check.replace(/[.!?]+$/,'')}?`,
+  `What does this idea mean in your own words? ${d.explanation}`,
+  `${d.application} What would you do, and why?`,
+  `How would you check your work? ${d.check}`,
  ];
  const microlearning={...content.microlearning,
   focus:d.explanation,purpose:`${course.title}: ${d.explanation} ${d.check}`,
   retrieval:[
-   {prompt:`Explain the concept illustrated here without rereading: ${d.application}`,guide:d.explanation+' '+pdf.teaching},
-   {prompt:`Choose a response to this practice situation and explain your reason: ${task}`,guide:k.tips[0]+' '+d.application},
-   {prompt:`What evidence would you produce for this particular ${local} exercise? ${task}`,guide:d.check+' '+result},
+   {prompt:`Without looking back, explain the main idea in this example: ${d.application}`,guide:d.explanation+' '+pdf.teaching},
+   {prompt:`What would you do here? Explain why: ${task}`,guide:k.tips[0]+' '+d.application},
+   {prompt:`How would you show that you did this task well? ${task}`,guide:d.check+' '+result},
   ],
   successCriteria:[d.explanation,task,d.check],
-  habit:{...content.microlearning.habit,evidence:d.check,reviewPrompt:`Return to this application with one detail changed: ${d.application} Explain how that changes your response using ${local}.`},
+  habit:{...content.microlearning.habit,evidence:d.check,reviewPrompt:`Try this example again. Change one detail: ${d.application} Explain how that changes your response using ${local}.`},
  };
  return {...content,question:questions[0].prompt,options:questions[0].options,correctIndex:questions[0].correctIndex,feedback:questions[0].feedback,teaching:d.explanation,assessmentRevision:'course-specific-v3',topics,outcomes:topics.map(t=>t.title),questions,microlearning,
   why:`${course.title} develops this skill for a particular purpose: ${course.description} In ${local}, ${d.explanation} The practical application is concrete: ${d.application} Use this check to decide whether your response meets the lesson's goal: ${d.check}`,
   overview:`In ${local}, ${d.explanation}`,objective:`Apply ${local}: ${d.check}`,
   scenario:{kind:positive?'Constructive response':'Setback and recovery',text:story},practice:story,reflectionQuestions,
-  actionPrompt:`For ${local}, write your response to the supplied situation. Use this criterion in your explanation: ${d.check}`,
+  actionPrompt:`For ${local}, write your response to the supplied situation. Use this tip to explain your choice: ${d.check}`,
  };
 }
