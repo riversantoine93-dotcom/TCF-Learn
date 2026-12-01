@@ -10,3 +10,6 @@ node_modules
 .task-seed/
 *.tsbuildinfo
 scripts/learning-lessons.json
+
+/test-results/
+/playwright-report/
