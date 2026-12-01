@@ -4,97 +4,97 @@
       "number": 1,
       "title": "You Are Not Starting Over",
       "sourceId": "samhsa-recovery",
-      "explanation": "A fresh start does not erase existing skills, relationships, responsibilities, or barriers. A strengths inventory becomes useful when each strength has a concrete example and a realistic next use.",
-      "application": "A learner connects experience organizing supplies with a truthful application example rather than claiming an unearned job title.",
-      "check": "List an asset, evidence, current constraint, and one practical use for that asset."
+      "explanation": "A fresh start does not erase the skills you already have. Think about what you do well. Give an example of each skill and how you can use it again.",
+      "application": "You helped keep supplies in order. You can tell an employer about that work without claiming a job title you never held.",
+      "check": "Name one skill, a real example, one barrier, and a way to use the skill."
     },
     {
       "number": 2,
       "title": "Fear Is Information, Not Instruction",
       "sourceId": "nhs-thoughts",
-      "explanation": "Fear can signal perceived threat without accurately predicting what will happen. Separate the event, your interpretation, observable evidence, and the action that is appropriate under actual conditions.",
-      "application": "A learner distinguishes an uncertain interview outcome from a real missing document that can be prepared.",
-      "check": "Do not treat either fear or reassurance as proof; identify what can be checked."
+      "explanation": "Fear can warn you about a threat. But fear does not prove that something bad will happen. Look at what you know and what you can do next.",
+      "application": "You worry about a job interview. You cannot know if you will get the job. But you can find a missing document before the interview.",
+      "check": "Check the facts before you act. Fear and hope alone are not proof."
     },
     {
       "number": 3,
       "title": "The First Discipline: Structure",
       "sourceId": "nhs-problem",
-      "explanation": "Structure reduces repeated decisions by assigning a cue, action, and place in the day. A useful routine should fit real obligations and capacity rather than an idealized schedule.",
-      "application": "A fictional morning anchor checks appointments and transport before optional tasks fill the available time.",
-      "check": "Choose one repeatable anchor and review whether it actually supported follow-through."
+      "explanation": "A routine helps you make fewer choices each day. Pick a time, a reminder, and a task. Make sure the plan fits your real life.",
+      "application": "Each morning, check your appointments and how you will get there before you start other tasks.",
+      "check": "Pick one daily task you can repeat. Check if it helps you keep your plans."
     },
     {
       "number": 4,
       "title": "Name the Real Threat",
       "sourceId": "nhs-thoughts",
-      "explanation": "Naming a threat precisely distinguishes an immediate safety concern, a practical uncertainty, and a prediction about rejection. These require different responses and should not be collapsed into one feeling.",
-      "application": "A learner turns 'everything will go wrong' into a specific question about whether a required document is accepted.",
-      "check": "Identify the evidence and the person or official source able to clarify the uncertainty."
+      "explanation": "Name the problem you face. A real safety threat is not the same as a missing fact or a fear of rejection. Each calls for a different response.",
+      "application": "You worry that everything will go wrong. Ask if the office will accept the document you have.",
+      "check": "Name the fact you need. Find the person or official source that can help you check it."
     },
     {
       "number": 5,
       "title": "The Avoidance Tax",
       "sourceId": "nhs-problem",
-      "explanation": "Avoidance can reduce discomfort briefly while leaving the original task and its consequences unchanged. A practical review names the short-term relief and longer-term cost without self-attack.",
-      "application": "A fictional unpaid notice remains unresolved while unopened; a first step is to inspect the actual deadline and verified contact route.",
-      "check": "Choose an appropriately small action that addresses the real task rather than only the feeling around it."
+      "explanation": "Putting off a task may help you feel better for a short time. But the problem may still be there. Look at the cost of waiting without blaming yourself.",
+      "application": "You leave a bill unopened. The due date still gets closer. Open the notice and check the due date and the official contact details.",
+      "check": "Choose one small step that deals with the task, not just the way you feel."
     },
     {
       "number": 6,
       "title": "Build a Courage Ladder",
       "sourceId": "nhs-problem",
-      "explanation": "A graded task sequence breaks a manageable goal into steps with increasing independence. It should not require unsafe exposure, denial of real risk, or confronting a dangerous person.",
-      "application": "A learner moves from drafting a question to practicing it, then asking it through an appropriate channel.",
-      "check": "Adjust the step to actual capacity and seek qualified support when anxiety or safety concerns need more than self-directed practice."
+      "explanation": "Break a goal into small steps. Start with a step you can handle. Build up as you gain skill. Do not take unsafe risks or face a dangerous person.",
+      "application": "Write a question first. Practice asking it. Then ask the right person in a safe way.",
+      "check": "Choose a step you can handle. Seek trained help if fear or safety makes the task too hard."
     },
     {
       "number": 7,
       "title": "Motivation Is a Visitor",
       "sourceId": "nhs-problem",
-      "explanation": "Motivation can fluctuate while a cue and small routine remain available. A minimum action should advance the task without pretending that practical barriers are only attitude problems.",
-      "application": "A fictional learner completes one verified application field when a whole application session is unrealistic.",
-      "check": "Check whether the small action moves the task forward and what support or resource is still missing."
+      "explanation": "You may not feel ready to work every day. A small routine can still help you move ahead. Real barriers may call for help, not just effort.",
+      "application": "You do not have time to fill out a whole job form. You fill in one part with facts you have checked.",
+      "check": "Check whether the small step helps you move ahead. Name any help or tools you still need."
     },
     {
       "number": 8,
       "title": "Design Your Minimum Standard",
       "sourceId": "nhs-problem",
-      "explanation": "A minimum standard is an attainable behavior under ordinary difficult conditions, not an excuse to ignore essentials or a demand to work through illness.",
-      "application": "A learner defines one short records check and a permitted restart when a day is disrupted.",
-      "check": "Make the standard observable and revise it if it repeatedly exceeds actual capacity."
+      "explanation": "Set a small goal you can meet on a hard day. It should not mean skipping basic needs or working while sick.",
+      "application": "Plan a short daily check of your records. If your day gets off track, choose a safe time to start again.",
+      "check": "Pick an action you can track. Change the goal if it is often too hard to meet."
     },
     {
       "number": 9,
       "title": "Build Your Weekly Operating System",
       "sourceId": "cfpb-cashflow",
-      "explanation": "A weekly operating system coordinates appointments, work, travel, payments, and preparation. A list without timing can conceal conflicts and dependencies.",
-      "application": "A fictional weekly review notices a bill due before income and an appointment requiring a document that is still pending.",
-      "check": "Mark confirmed obligations and unresolved dependencies, then assign a feasible next action."
+      "explanation": "Plan your week so work, bills, trips, and visits fit together. Add dates and times. Check which tasks depend on other steps.",
+      "application": "You see that a bill is due before payday. You also need a form for a visit next week.",
+      "check": "Mark the dates you know. Find out what is still missing and plan your next step."
     },
     {
       "number": 10,
       "title": "Not Everyone Can Follow You Forward",
       "sourceId": "va-assertive",
-      "explanation": "Moving forward can require changing contact, shared activities, or expectations while respecting other people's choices. A boundary should identify your safe action, not control another person.",
-      "application": "A fictional learner declines an invitation that conflicts with a required appointment without demanding that the friend approve.",
-      "check": "Use specific limits and preserve appropriate support rather than assuming every difficult relationship must end identically."
+      "explanation": "Moving ahead may mean changing who you see or what you do together. A boundary is a limit on what you will do. It does not control someone else.",
+      "application": "A friend asks you to go out when you have an appointment. You say no without asking the friend to agree with your choice.",
+      "check": "Set a clear limit. Keep safe sources of help and judge each relationship on its own."
     },
     {
       "number": 11,
       "title": "Stop Over-Explaining",
       "sourceId": "va-assertive",
-      "explanation": "Explanations can clarify a decision, but repeated justification can invite a cycle that never resolves the actual request. Concise communication still needs truth and respect.",
-      "application": "A learner states a limit and one relevant reason rather than rehearsing their entire personal history.",
-      "check": "Check whether the other person needs information, clarification, or simply a clear answer."
+      "explanation": "A short reason can help someone understand your choice. You do not need to keep defending it if the facts have not changed. Be clear, kind, and truthful.",
+      "application": "You tell a friend what you can do and give one reason. You do not need to share your whole life story.",
+      "check": "Check if the person needs more facts, a clearer reason, or just a clear answer."
     },
     {
       "number": 12,
       "title": "Trust Is Built in Layers",
       "sourceId": "nhs-relationships",
-      "explanation": "Trust can develop through small consistent actions and respected boundaries. It does not have to be granted all at once after an apology or one successful interaction.",
-      "application": "A fictional agreement starts with one modest shared responsibility before either person considers expanding access.",
-      "check": "Observe behavior over time and allow each person to decide their own level of participation."
+      "explanation": "Trust can grow as people keep their word and respect limits. One apology or one good act does not mean you must trust someone with everything.",
+      "application": "Two people agree to share one small task. They wait to see how it goes before they share more.",
+      "check": "Watch what people do over time. Let each person choose how much to share."
     },
     {
       "number": 13,
