@@ -7,7 +7,8 @@
     "build": "node scripts/build-learning-curriculum.mjs && vitest run tests/*.test.ts && next build",
     "start": "next start",
     "test": "node scripts/build-learning-curriculum.mjs && vitest run tests/*.test.ts",
-    "test:watch": "vitest tests/*.test.ts"
+    "test:watch": "vitest tests/*.test.ts",
+    "test:survey-browser": "playwright test"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.57.4",
@@ -16,6 +17,7 @@
     "react-dom": "19.2.8"
   },
   "devDependencies": {
+    "@playwright/test": "1.65.1",
     "@types/node": "22.18.0",
     "@types/react": "19.2.2",
     "@types/react-dom": "19.2.2",

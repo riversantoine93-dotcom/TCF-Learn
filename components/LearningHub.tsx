@@ -10,6 +10,7 @@ import './learning-platform.css';
 import LearnerCourseSurvey from './LearnerCourseSurvey';
 const courseThumbnails={trades:'/course-thumbnails/trade-skills.webp',technology:'/course-thumbnails/technology.webp',reentry:'/course-thumbnails/reentry-growth.webp'} as const;
 import LearningReviewQueue from './LearningReviewQueue';
+const publicCatalog = catalog as LearningCourse[];
 export function LearningIcon({kind='reentry'}:{kind?:string}){return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">{kind==='technology'?<><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M9 8l-2 2 2 2m6-4 2 2-2 2"/></>:kind==='trades'?<><path d="m14 4 1 4 4 1 2-3a7 7 0 0 1-9 8l-6 6a2 2 0 0 1-3-3l6-6a7 7 0 0 1 5-7Z"/></>:<><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14"/></>}</svg>}
 export function LearningShell({children,active='dashboard'}:{children:React.ReactNode;active?:string}){
  const {user,signOut}=useAuth();const [open,setOpen]=useState(false);const [admin,setAdmin]=useState(false);
@@ -19,12 +20,46 @@ export function LearningShell({children,active='dashboard'}:{children:React.Reac
  return <main className="learn-platform"><button className="learn-mobile-menu" type="button" onClick={()=>setOpen(!open)} aria-expanded={open}>☰ TCF LEARN <span>Menu</span></button><aside className={`learn-sidebar ${open?'is-open':''}`}><Link className="learn-brand" href="/dashboard"><img src="/learn-logo.png" alt="TCF Learn"/><div><b>TCF <span>LEARN</span></b><small>Changing the narrative.<br/>Changing lives.</small></div></Link><div className="learn-identity"><span>{name.charAt(0).toUpperCase()}</span><div><b>{user?name:'Welcome to TCF Learn'}</b><small>{user?'Your learning space':'Explore the course catalog'}</small></div></div><nav aria-label="Learning navigation"><Link className={active==='dashboard'?'selected':''} href="/dashboard">⌂ <span>Dashboard</span></Link><small>LEARN & GROW</small><Link className={active==='catalog'?'selected':''} href="/courses">▦ <span>Course Catalog</span><b>30</b></Link><Link href="/courses?view=mine">✓ <span>My Courses</span></Link><Link href="/profile">○ <span>My Profile</span></Link>{admin&&<Link href="/organization/admin">♙ <span>Admin Dashboard</span></Link>}<small>TCF COMMUNITY</small><Link href="/organizations">◇ <span>Organization Plans</span></Link><a href="https://theconvictionfictionpodcast.com/#episodes" target="_blank" rel="noreferrer">◉ <span>Listen to the Podcast</span>↗</a></nav><div className="learn-sidebar-bottom"><p>One decision.<br/><strong>A different direction.</strong></p>{user?<button onClick={()=>signOut()} type="button">Sign out →</button>:<Link href="/login">Learner Login →</Link>}</div></aside><div className="learn-content">{children}<footer className="learn-footer">TCF Learn · Learning you can put into practice.<a href="https://theconvictionfictionpodcast.com" target="_blank" rel="noreferrer">The Conviction Fiction ↗</a></footer></div></main>
 }
 export default function LearningHub({mode='dashboard'}:{mode?:'dashboard'|'catalog'}){
- const {user,loading}=useAuth();const [courses,setCourses]=useState<LearningCourse[]>(catalog as LearningCourse[]);const [busy,setBusy]=useState(true);const [error,setError]=useState('');const [search,setSearch]=useState('');const [category,setCategory]=useState('all');const [status,setStatus]=useState('all');const [attempt,setAttempt]=useState(0);
+ const {user,loading}=useAuth();
+ const userId = user?.id ?? null;
+ const [loadedCatalog, setLoadedCatalog] = useState<{userId: string | null; courses: LearningCourse[]} | null>(null);
+ const [fetching,setFetching]=useState(true);const [error,setError]=useState('');const [search,setSearch]=useState('');const [category,setCategory]=useState('all');const [status,setStatus]=useState('all');const [attempt,setAttempt]=useState(0);
+ // A mounted dashboard can switch users before the new account's catalog arrives.
+ const currentCatalog = loadedCatalog?.userId === userId ? loadedCatalog : null;
+ const courses = currentCatalog?.courses ?? publicCatalog;
+ const busy = loading || fetching || !currentCatalog;
+
  useEffect(()=>{if(new URLSearchParams(window.location.search).get('view')==='mine')setStatus('mine')},[]);
- useEffect(()=>{if(loading)return;let cancelled=false;setBusy(true);setError('');
- (async()=>{const headers:Record<string,string>={};if(user&&supabase){const {data,error}=await supabase.auth.getSession();if(error)throw error;if(!data.session)throw Error('Please sign in again.');headers.Authorization=`Bearer ${data.session.access_token}`}
- const r=await fetch('/api/learning/catalog',{headers,cache:'no-store'});const payload=await r.json();if(!r.ok)throw Error(payload.error);if(!cancelled)setCourses(payload.courses);
- })().catch(e=>{if(!cancelled){setError(e.message||'Unable to load your courses.');setCourses(catalog as LearningCourse[])}}).finally(()=>{if(!cancelled)setBusy(false)});return()=>{cancelled=true};},[user,loading,attempt]);
+ useEffect(() => {
+  if (loading) return;
+  let cancelled = false;
+  setFetching(true);
+  setError('');
+
+  async function loadCatalog() {
+   const headers: Record<string, string> = {};
+   if (userId && supabase) {
+    const {data, error} = await supabase.auth.getSession();
+    if (error) throw error;
+    if (data.session?.user.id !== userId) throw Error('Please sign in again.');
+    headers.Authorization = `Bearer ${data.session.access_token}`;
+   }
+
+   const response = await fetch('/api/learning/catalog', {headers, cache: 'no-store'});
+   const payload = await response.json();
+   if (!response.ok) throw Error(payload.error);
+   if (!cancelled) setLoadedCatalog({userId, courses: payload.courses});
+  }
+
+  loadCatalog().catch(error => {
+   if (cancelled) return;
+   setError(error.message || 'Unable to load your courses.');
+   setLoadedCatalog({userId, courses: publicCatalog});
+  }).finally(() => {
+   if (!cancelled) setFetching(false);
+  });
+  return () => { cancelled = true; };
+ }, [userId, user, loading, attempt]);
  const visible=useMemo(()=>courses.filter(c=>(category==='all'||c.category===category)&&(`${c.title} ${c.description}`.toLowerCase().includes(search.toLowerCase()))&&(status==='all'||status==='mine'&&c.accessible||status==='progress'&&c.accessible&&(c.completed||0)>0&&(c.percent||0)<100||status==='complete'&&c.accessible&&c.percent===100)),[courses,category,search,status]);
  const assigned=courses.filter(c=>c.accessible);const finished=assigned.filter(c=>c.percent===100);const totalLessons=courses.reduce((n,c)=>n+c.lesson_count,0);const next=assigned.find(c=>(c.percent||0)>0&&(c.percent||0)<100)||assigned[0];
  const first=typeof user?.user_metadata?.full_name==='string'?user.user_metadata.full_name.split(' ')[0]:null;

@@ -66,3 +66,11 @@ There should be no `package-lock.json`.
 If your Vercel project has a manually configured Install Command from an earlier attempt, clear it or set it to the same pnpm command above. `vercel.json` should then control the install.
 
 This version keeps the TCF LEARN course visuals, Supabase authentication/progress syncing, and Module 1 video.
+
+## Learner survey browser tests
+
+Install project dependencies, then run `yarn playwright install chromium`
+and `yarn test:survey-browser`. The suite starts TCF Learn on loopback and
+uses the real dashboard and Supabase JavaScript client with synthetic HTTP
+responses. It requires no Supabase credentials and does not contact a hosted
+learning database. Set `TCF_TEST_CHROMIUM` to use an existing Chromium binary.
