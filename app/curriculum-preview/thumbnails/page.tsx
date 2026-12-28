@@ -22,7 +22,7 @@ export default function ThumbnailReview() {
     <header className="curriculum-banner">
       <p>TCF LEARN · APPROVAL PREVIEW</p>
       <h1>Course thumbnail review</h1>
-      <p>The backpack illustration appears on all 10 Teen &amp; Young Adult course cards.</p>
+      <p>Compare the icon-only artwork across all four course categories.</p>
     </header>
     <div className="thumbnail-review-grid" aria-label="Compare course thumbnails">
       {categories.map(category => <figure key={category}>
@@ -31,8 +31,8 @@ export default function ThumbnailReview() {
         <figcaption>{CATEGORY_LABELS[category]}</figcaption>
       </figure>)}
     </div>
-    <Link className="thumbnail-catalog-link" href="/courses?category=youth">
-      View all 10 Teen &amp; Young Adult course cards →
+    <Link className="thumbnail-catalog-link" href="/courses">
+      View all 40 course cards →
     </Link>
   </main>;
 }
