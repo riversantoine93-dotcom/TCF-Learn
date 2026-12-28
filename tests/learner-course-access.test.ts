@@ -1,5 +1,5 @@
 import {NextRequest} from 'next/server';
-import {describe, expect, it, vi} from 'vitest';
+import {afterEach, describe, expect, it, vi} from 'vitest';
 import {GET, POST} from '@/app/api/learning/lesson/route';
 import {hasLearningAccess} from '@/lib/learning/server';
 import {requireAuthenticatedUser} from '@/lib/server-auth';
@@ -10,9 +10,22 @@ vi.mock('@/lib/learning/server', () => ({hasLearningAccess: vi.fn()}));
 vi.mock('@/lib/supabase-admin', () => ({getSupabaseAdmin: vi.fn()}));
 
 describe('Opening a suggested course directly', () => {
+  afterEach(() => {
+    vi.unstubAllEnvs();
+    vi.clearAllMocks();
+  });
+
+  it('does not write lesson progress from a preview', async () => {
+    vi.stubEnv('VERCEL_ENV', 'preview');
+    const response = await POST(new NextRequest('http://localhost/api/learning/lesson', {method:'POST'}));
+    expect(response.status).toBe(403);
+    expect(getSupabaseAdmin).not.toHaveBeenCalled();
+  });
+
   it.each([['GET', GET], ['POST', POST]] as const)(
     'denies lesson %s before any content or progress query when the learner lacks access',
     async (method, handler) => {
+      vi.stubEnv('VERCEL_ENV', 'production');
       const from = vi.fn();
       vi.mocked(getSupabaseAdmin).mockReturnValue({from} as unknown as ReturnType<typeof getSupabaseAdmin>);
       const learnerId = 'synthetic-learner';
