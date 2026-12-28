@@ -8,7 +8,7 @@ import {CATEGORY_LABELS} from '@/lib/learning/types';
 import catalog from '@/lib/learning/catalog.json';
 import './learning-platform.css';
 import LearnerCourseSurvey from './LearnerCourseSurvey';
-const courseThumbnails={trades:'/course-thumbnails/trade-skills.webp',technology:'/course-thumbnails/technology.webp',reentry:'/course-thumbnails/reentry-growth.webp',youth:'/course-thumbnails/reentry-growth.webp'} as const;
+import {courseThumbnails} from '@/lib/learning/course-thumbnails';
 import LearningReviewQueue from './LearningReviewQueue';
 const publicCatalog = catalog as LearningCourse[];
 export function LearningIcon({kind='reentry'}:{kind?:string}){return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">{kind==='technology'?<><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M9 8l-2 2 2 2m6-4 2 2-2 2"/></>:kind==='trades'?<><path d="m14 4 1 4 4 1 2-3a7 7 0 0 1-9 8l-6 6a2 2 0 0 1-3-3l6-6a7 7 0 0 1 5-7Z"/></>:<><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14"/></>}</svg>}
@@ -29,7 +29,14 @@ export default function LearningHub({mode='dashboard'}:{mode?:'dashboard'|'catal
  const courses = currentCatalog?.courses ?? publicCatalog;
  const busy = loading || fetching || !currentCatalog;
 
- useEffect(()=>{if(new URLSearchParams(window.location.search).get('view')==='mine')setStatus('mine')},[]);
+ useEffect(()=>{
+  const params = new URLSearchParams(window.location.search);
+  if (params.get('view') === 'mine') setStatus('mine');
+  const requestedCategory = params.get('category');
+  if (requestedCategory && Object.hasOwn(CATEGORY_LABELS, requestedCategory)) {
+   setCategory(requestedCategory);
+  }
+ },[]);
  useEffect(() => {
   if (loading) return;
   let cancelled = false;
