@@ -6,9 +6,10 @@ import type {LessonKnowledge} from '../lib/lesson-knowledge';
 import catalog from '../lib/learning/catalog.json';
 describe('Practical key-idea content',()=>{
  it('has a distinct worked scenario and practical guidance for every lesson',()=>{
-   expect(lessons).toHaveLength(474);
+   const originalLessons=lessons.filter(row=>catalog.find(course=>course.slug===row.course_slug)?.category!=='youth');
+   expect(originalLessons).toHaveLength(474);
    const scenarios=new Set<string>();
-   for(const row of lessons){const k=row.content.knowledge as LessonKnowledge;expect(k.example.length).toBeGreaterThan(70);scenarios.add(k.example);expect(k.tips.every(t=>t.length>35)).toBe(true);for(const r of k.references){expect(knowledgeSources[r.sourceId]).toBeDefined();expect(r.note.length).toBeGreaterThan(60)}}
+   for(const row of originalLessons){const k=row.content.knowledge as LessonKnowledge;expect(k.example.length).toBeGreaterThan(70);scenarios.add(k.example);expect(k.tips.every(t=>t.length>35)).toBe(true);for(const r of k.references){expect(knowledgeSources[r.sourceId]).toBeDefined();expect(r.note.length).toBeGreaterThan(60)}}
    expect(scenarios.size).toBe(474);
  });
  it('includes soft skills, specific focus points, and optional resets in all reentry lessons',()=>{

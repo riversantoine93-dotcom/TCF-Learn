@@ -12,9 +12,9 @@ import {gradeKnowledgeCheck} from '../lib/learning/validation';
 
 describe('Course-specific curriculum and progression audit',()=>{
  it('covers the exact course/lesson registry, with distinct teaching, cases, checks and question prompts',()=>{
-  expect(Object.keys(pathways).sort()).toEqual(catalog.map(c=>c.slug).sort());
+  expect(Object.keys(pathways).sort()).toEqual(catalog.filter(c=>c.category!=='youth').map(c=>c.slug).sort());
   const concepts=new Set<string>(),cases=new Set<string>(),checks=new Set<string>(),prompts=new Set<string>();
-  for(const course of catalog){
+  for(const course of catalog.filter(c=>c.category!=='youth')){
    const rows=lessons.filter(l=>l.course_slug===course.slug);expect(rows).toHaveLength(course.lesson_count);
    for(const row of rows){
     const source=depth[course.slug as keyof typeof depth][row.number-1];
@@ -49,12 +49,12 @@ describe('Course-specific curriculum and progression audit',()=>{
    expect(content.topics[1].paragraphs.join(' ')).toContain(model);
    expect(content.topics[2].paragraphs).toContain(jobAid[1]);
   }
-  expect(cases.size).toBe(474);
-  expect(models.size).toBe(474);
+  expect(cases.size).toBe(534);
+  expect(models.size).toBe(534);
  });
  it('gives all 30 courses independent practical routes with official links and visible credential limits',()=>{
   const fullRoutes=new Set<string>(),focuses=new Set<string>();
-  for(const course of catalog){
+  for(const course of catalog.filter(c=>c.category!=='youth')){
    const path=pathways[course.slug as keyof typeof pathways];
    focuses.add(path.focus);fullRoutes.add(JSON.stringify(path));
    expect(path.steps).toHaveLength(3);expect(path.sources.length).toBeGreaterThanOrEqual(2);

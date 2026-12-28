@@ -1,8 +1,8 @@
 begin;
 create table if not exists public.learning_courses (
  slug text primary key,title text not null,description text not null,
- category text not null check(category in ('trades','technology','reentry')),
- duration_minutes integer not null check(duration_minutes>0),lesson_count integer not null check(lesson_count>=15),
+ category text not null check(category in ('trades','technology','reentry','youth')),
+ duration_minutes integer not null check(duration_minutes>0),lesson_count integer not null check((category='youth' and lesson_count=6) or (category<>'youth' and lesson_count>=15)),
  outline jsonb not null,legacy_url text,published boolean not null default true,sort_order integer not null default 0
 );
 create table if not exists public.learning_lessons (

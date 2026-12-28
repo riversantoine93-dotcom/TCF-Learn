@@ -1,10 +1,11 @@
 import fs from 'node:fs';
+import {buildYoungAdultCurriculum} from './build-young-adult-curriculum.mjs';
 import { buildPDFLessons } from './build-pdf-lessons.mjs';
 import { build } from 'esbuild';
 import { lessonKnowledge, validateKnowledge, writeLegacyKnowledge } from './build-lesson-knowledge.mjs';
 await build({entryPoints:['scripts/build-scenario-art.ts'],bundle:true,platform:'node',format:'esm',outfile:'/tmp/tcf-scenario-art.mjs'});
 const {writeScenarioArt}=await import('/tmp/tcf-scenario-art.mjs');writeScenarioArt();
-buildPDFLessons(JSON.parse(fs.readFileSync('lib/learning/catalog.json','utf8')),JSON.parse(fs.readFileSync('lib/learning/pdf-sources.json','utf8')));
+buildPDFLessons(JSON.parse(fs.readFileSync('lib/learning/catalog.json','utf8')).filter(course => course.category !== 'youth'),JSON.parse(fs.readFileSync('lib/learning/pdf-sources.json','utf8')));
 const {selfPacedContent}=await import('./build-self-paced-lessons.mjs');
 const courses=[];const lessons=[];
 for (const category of ['trades','technology','reentry']) {
@@ -32,7 +33,13 @@ validateKnowledge(courses);
 if(courses.length!==30||new Set(courses.map(c=>c.slug)).size!==30)throw Error('Exactly thirty unique courses required');
 for(const lesson of lessons) lesson.content=selfPacedContent(lesson,courses.find(c=>c.slug===lesson.course_slug));
 writeLegacyKnowledge(lessons);
+const youth = buildYoungAdultCurriculum();
+courses.push(...youth.courses);
+lessons.push(...youth.lessons);
+if (new Set(courses.map(course => course.slug)).size !== 40 || lessons.length !== 534) {
+ throw Error('Expected forty courses and 534 lessons');
+}
 for(const course of courses)course.duration_minutes=course.lesson_count*20;
 fs.writeFileSync('lib/learning/catalog.json',JSON.stringify(courses,null,2)+'\n');
 fs.writeFileSync('scripts/learning-lessons.json',JSON.stringify(lessons,null,2)+'\n');
-console.log(`${courses.length} courses; ${lessons.length} lessons; all courses have at least 15 lessons.`);
+console.log(`${courses.length} courses; ${lessons.length} lessons.`);

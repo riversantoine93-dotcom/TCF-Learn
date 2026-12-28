@@ -29,7 +29,7 @@ describe('Uploaded PDF course readings',()=>{
  it('maps twenty-seven uploaded sources to 405 matched lessons and clearly labels the other 69 supporting applications',()=>{
   expect(sources).toHaveLength(27);expect(Object.keys(notes)).toHaveLength(30);
   const used=new Set<string>();let direct=0,supporting=0;
-  for(const course of catalog){const rows=notes[course.slug as keyof typeof notes];expect(rows).toHaveLength(course.lesson_count);
+  for(const course of catalog.filter(course=>course.category!=='youth')){const rows=notes[course.slug as keyof typeof notes];expect(rows).toHaveLength(course.lesson_count);
    for(const row of rows){expect(row.title).toBe(course.outline[row.number-1].title);used.add(row.sourceId);
     const source=sources.find(s=>s.id===row.sourceId)!;expect(source).toBeDefined();
     expect(row.pages.length).toBeGreaterThan(0);expect(row.pages.every(p=>Number.isInteger(p)&&p>=1&&p<=source.pageCount)).toBe(true);
@@ -39,7 +39,7 @@ describe('Uploaded PDF course readings',()=>{
   }expect(direct).toBe(405);expect(supporting).toBe(69);expect(used.size).toBe(27);
  });
  it('adds source teaching, small written practice, and checks without changing the seven-step structure or repeating references',()=>{
-  for(const lesson of lessons){const note=notes[lesson.course_slug as keyof typeof notes][lesson.number-1];const c=lesson.content;
+  for(const lesson of lessons.filter(row=>Object.hasOwn(notes,row.course_slug))){const note=notes[lesson.course_slug as keyof typeof notes][lesson.number-1];const c=lesson.content;
    expect(c.pdfVersion).toBe('pdf-reading-v1');expect(c.extraTeaching[0]).toContain('From the course reading: '+note.teaching);
    if(note.relationship==='matched-course'){
     expect(c.extraTeaching[1]).toContain('Short practice: '+note.practice);
@@ -66,8 +66,8 @@ describe('Uploaded PDF course readings',()=>{
   expect(notes['thought-to-freedom'].every(n=>n.check.includes('do not clinically validate'))).toBe(true);
   expect(sources.find(s=>s.id==='pdf-stress')!.scope).toContain('No diagnostic scales');
  });
- it('includes the same reading, page references, and original practice in all thirty facilitator packs',()=>{
-  for(const course of getFacilitatorCourses()){const guides=getFacilitatorGuides(course.slug),html=facilitatorCourseHTML(course,guides);
+ it('includes the same reading, page references, and original practice in the thirty facilitator packs with uploaded readings',()=>{
+  for(const course of getFacilitatorCourses().filter(course=>course.category!=='youth')){const guides=getFacilitatorGuides(course.slug),html=facilitatorCourseHTML(course,guides);
    for(const guide of guides){const note=notes[course.slug as keyof typeof notes][guide.globalLessonNumber-1];
     expect(guide.teaching[0].explanation).toContain('From the course reading: '+note.teaching);
     if(note.relationship==='matched-course')expect(guide.teaching[1].explanation).toContain('Short practice: '+note.practice);

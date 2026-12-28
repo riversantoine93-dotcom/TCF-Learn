@@ -96,6 +96,7 @@ maps['web-design'][3]='web-image';
 export type ScenarioVisual={kind:IllustrationKind;src:string;title:string;alt:string;caption:string;license:'CC0-1.0';licenseUrl:string};
 export function scenarioVisual(slug:string,number:number):ScenarioVisual|null{
  const course=catalog.find(c=>c.slug===slug);if(!course||!Number.isInteger(number)||number<1||number>course.lesson_count)return null;
+ if(course.category==='youth')return null;
  const kind=maps[slug]?.[number-1];if(!kind)throw Error(`Missing scenario illustration: ${slug}/${number}`);
  return {kind,src:`/illustrations/${kind}.svg`,...artwork[kind],license:'CC0-1.0',licenseUrl:'https://creativecommons.org/publicdomain/zero/1.0/'};
 }

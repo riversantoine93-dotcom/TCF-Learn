@@ -2224,5 +2224,355 @@
       }
     ],
     "legacy_url": null
+  },
+  {
+    "slug": "first-job",
+    "title": "Your First Job",
+    "description": "Go from reading a job ad to making a plan for your first shift.",
+    "category": "youth",
+    "duration_minutes": 120,
+    "lesson_count": 6,
+    "legacy_url": null,
+    "outline": [
+      {
+        "number": 1,
+        "title": "Read the job ad"
+      },
+      {
+        "number": 2,
+        "title": "Fill out a practice form"
+      },
+      {
+        "number": 3,
+        "title": "Choose a reference"
+      },
+      {
+        "number": 4,
+        "title": "Answer with a real example"
+      },
+      {
+        "number": 5,
+        "title": "Follow up on an application"
+      },
+      {
+        "number": 6,
+        "title": "Plan the first shift"
+      }
+    ]
+  },
+  {
+    "slug": "first-paycheck",
+    "title": "Your First Paycheck",
+    "description": "Read a pay stub and make a plan for your first pay.",
+    "category": "youth",
+    "duration_minutes": 120,
+    "lesson_count": 6,
+    "legacy_url": null,
+    "outline": [
+      {
+        "number": 1,
+        "title": "Find the pay period"
+      },
+      {
+        "number": 2,
+        "title": "Tell gross pay from take-home pay"
+      },
+      {
+        "number": 3,
+        "title": "Read a line you do not know"
+      },
+      {
+        "number": 4,
+        "title": "Check hours and report a mix-up"
+      },
+      {
+        "number": 5,
+        "title": "Plan for needs and goals"
+      },
+      {
+        "number": 6,
+        "title": "Make a plan when pay changes"
+      }
+    ]
+  },
+  {
+    "slug": "speak-up-at-work",
+    "title": "Show Up and Speak Up at Work",
+    "description": "Practice short talks that help a new worker keep a shift on track.",
+    "category": "youth",
+    "duration_minutes": 120,
+    "lesson_count": 6,
+    "legacy_url": null,
+    "outline": [
+      {
+        "number": 1,
+        "title": "Ask for a clear first step"
+      },
+      {
+        "number": 2,
+        "title": "Ask for one example of feedback"
+      },
+      {
+        "number": 3,
+        "title": "Own a mix-up early"
+      },
+      {
+        "number": 4,
+        "title": "Tell the lead a ride fell through"
+      },
+      {
+        "number": 5,
+        "title": "Speak up about a task you have not learned"
+      },
+      {
+        "number": 6,
+        "title": "Plan a talk with the shift lead"
+      }
+    ]
+  },
+  {
+    "slug": "digital-school-work",
+    "title": "Digital Skills for School and Work",
+    "description": "Send a clear email, share a practice file, use a form, and spot risky job messages.",
+    "category": "youth",
+    "duration_minutes": 120,
+    "lesson_count": 6,
+    "legacy_url": null,
+    "outline": [
+      {
+        "number": 1,
+        "title": "Write a subject that tells the reader why you wrote"
+      },
+      {
+        "number": 2,
+        "title": "Give a file a useful name"
+      },
+      {
+        "number": 3,
+        "title": "Share the right level of access"
+      },
+      {
+        "number": 4,
+        "title": "Check a form before you send it"
+      },
+      {
+        "number": 5,
+        "title": "Check a job message before you act"
+      },
+      {
+        "number": 6,
+        "title": "Send a sample email with the right file"
+      }
+    ]
+  },
+  {
+    "slug": "career-path-fit",
+    "title": "Find a Career Path That Fits You",
+    "description": "Compare work and training paths and pick a step to try this month.",
+    "category": "youth",
+    "duration_minutes": 120,
+    "lesson_count": 6,
+    "legacy_url": null,
+    "outline": [
+      {
+        "number": 1,
+        "title": "Link a skill to tasks people do at work"
+      },
+      {
+        "number": 2,
+        "title": "Compare a job with paid training"
+      },
+      {
+        "number": 3,
+        "title": "Find the full cost of a training option"
+      },
+      {
+        "number": 4,
+        "title": "Check what you need before you apply"
+      },
+      {
+        "number": 5,
+        "title": "Ask a worker what the job is like"
+      },
+      {
+        "number": 6,
+        "title": "Pick a step for this month"
+      }
+    ]
+  },
+  {
+    "slug": "peer-pressure-choices",
+    "title": "Peer Pressure and Making Your Own Choices",
+    "description": "Spot pressure, set a limit, and plan how to leave or get help.",
+    "category": "youth",
+    "duration_minutes": 120,
+    "lesson_count": 6,
+    "legacy_url": null,
+    "outline": [
+      {
+        "number": 1,
+        "title": "Spot a push after you said no"
+      },
+      {
+        "number": 2,
+        "title": "Buy time for a choice"
+      },
+      {
+        "number": 3,
+        "title": "Say no in a way you can repeat"
+      },
+      {
+        "number": 4,
+        "title": "Make a way to leave"
+      },
+      {
+        "number": 5,
+        "title": "Get support without giving the whole story"
+      },
+      {
+        "number": 6,
+        "title": "Plan how to handle two kinds of pressure"
+      }
+    ]
+  },
+  {
+    "slug": "teen-healthy-relationships",
+    "title": "Healthy Relationships, Boundaries, and Consent",
+    "description": "Practice setting limits, respecting a choice, and getting support.",
+    "category": "youth",
+    "duration_minutes": 120,
+    "lesson_count": 6,
+    "legacy_url": null,
+    "outline": [
+      {
+        "number": 1,
+        "title": "Name a limit you can explain"
+      },
+      {
+        "number": 2,
+        "title": "Ask before you post a picture"
+      },
+      {
+        "number": 3,
+        "title": "Respect a change of mind"
+      },
+      {
+        "number": 4,
+        "title": "Spot a pattern of control"
+      },
+      {
+        "number": 5,
+        "title": "Help a friend keep their choices"
+      },
+      {
+        "number": 6,
+        "title": "Make a support plan for a boundary"
+      }
+    ]
+  },
+  {
+    "slug": "teen-bullying-group-chats",
+    "title": "Bullying, Cyberbullying, and Group Chats",
+    "description": "Respond when group chats or public posts target someone.",
+    "category": "youth",
+    "duration_minutes": 120,
+    "lesson_count": 6,
+    "legacy_url": null,
+    "outline": [
+      {
+        "number": 1,
+        "title": "Tell facts apart from labels"
+      },
+      {
+        "number": 2,
+        "title": "Save useful details in a safe way"
+      },
+      {
+        "number": 3,
+        "title": "Back up a classmate without spreading a post"
+      },
+      {
+        "number": 4,
+        "title": "Report a post and set a chat limit"
+      },
+      {
+        "number": 5,
+        "title": "Know when to get help right away"
+      },
+      {
+        "number": 6,
+        "title": "Build a response plan for a group chat"
+      }
+    ]
+  },
+  {
+    "slug": "teen-stress-and-help",
+    "title": "Stress, Mental Health, and Asking for Help",
+    "description": "Notice stress, try a small coping step, and ask for support.",
+    "category": "youth",
+    "duration_minutes": 120,
+    "lesson_count": 6,
+    "legacy_url": null,
+    "outline": [
+      {
+        "number": 1,
+        "title": "Notice how stress shows up in a day"
+      },
+      {
+        "number": 2,
+        "title": "Try one short reset"
+      },
+      {
+        "number": 3,
+        "title": "Break a busy week into one small step"
+      },
+      {
+        "number": 4,
+        "title": "Ask for help when stress affects daily life"
+      },
+      {
+        "number": 5,
+        "title": "Choose the right kind of urgent help"
+      },
+      {
+        "number": 6,
+        "title": "Build a support plan for a fictional week"
+      }
+    ]
+  },
+  {
+    "slug": "teen-belonging-and-bias",
+    "title": "Belonging, Bias, and Speaking Up",
+    "description": "Spot unfair treatment and practice ways to respond or ask for help.",
+    "category": "youth",
+    "duration_minutes": 120,
+    "lesson_count": 6,
+    "legacy_url": null,
+    "outline": [
+      {
+        "number": 1,
+        "title": "Spot an assumption about a person"
+      },
+      {
+        "number": 2,
+        "title": "Notice who is left out"
+      },
+      {
+        "number": 3,
+        "title": "Speak up safely as a witness"
+      },
+      {
+        "number": 4,
+        "title": "Write down facts about unfair treatment"
+      },
+      {
+        "number": 5,
+        "title": "Choose someone who can act"
+      },
+      {
+        "number": 6,
+        "title": "Plan a response that makes room for others"
+      }
+    ]
   }
 ]

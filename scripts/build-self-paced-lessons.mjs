@@ -11,6 +11,7 @@ const wrong={
 };
 function question(id,prompt,correct,distractors,index,feedback){const options=[correct,...distractors];const shift=index%4;const mixed=options.slice(shift).concat(options.slice(0,shift));return{id,prompt,options:mixed,correctIndex:mixed.indexOf(correct),feedback};}
 export function selfPacedContent(row,course){
+ if(course.category==='youth')return row.content;
  const depth=lessonDepth[row.course_slug]?.[row.number-1];
  if(!depth||depth.title!==row.title||depth.number!==row.number)throw Error(`Missing or mismatched lesson depth: ${row.course_slug}/${row.number}`);
  const old=row.content,k=old.knowledge;const baseReferences=k.references.filter(r=>!r.pdfReading).flatMap(r=>r.lessonReading?(r.baselineNote?[{sourceId:r.sourceId,note:r.baselineNote}]:[]):[r]);const example=row.course_slug==='cdl-preparation'&&row.number===4?k.example.replace('A photo shows','The illustration shows'):k.example;const category=course.category;const title=row.title;const localTitle=title.includes(': ')?title.split(': ').slice(1).join(': '):title;

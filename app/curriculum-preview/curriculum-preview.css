@@ -17,3 +17,14 @@
 .curriculum-review a:focus-visible,.curriculum-review summary:focus-visible { outline:2px solid #195647; outline-offset:3px; }
 .curriculum-sample a { display:inline-block; margin-top:8px; }
 .curriculum-catalog { margin-top:18px; }
+.curriculum-review #interest-survey { margin: 2.5rem 0; }
+.curriculum-review .curriculum-samples ol { display: grid; gap: .55rem; padding-left: 1.4rem; }
+.curriculum-lesson-nav { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0; }
+.curriculum-lesson-nav a { border: 1px solid currentColor; border-radius: .5rem; padding: .5rem .75rem; }
+.curriculum-lesson-nav a[aria-current] { font-weight: 700; }
+.curriculum-review {
+  --lp-text:#202c28;
+  --lp-muted:#475951;
+  --lp-line:#d4dcd5;
+  --lp-gold:#9a772b;
+}

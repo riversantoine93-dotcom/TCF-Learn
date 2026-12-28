@@ -6,9 +6,9 @@ import { facilitatorCourseHTML } from '../lib/facilitator-export';
 import lessons from '../scripts/learning-lessons.json';
 
 describe('facilitator guides',()=>{
-  it('covers every required lesson in all 30 courses with the current teaching and assessment',()=>{
+  it('covers every required lesson in all 40 courses with the current teaching and assessment',()=>{
     const courses=getFacilitatorCourses();
-    expect(courses).toHaveLength(30);
+    expect(courses).toHaveLength(40);
     let total=0;
     for(const course of courses){
       const guides=getFacilitatorGuides(course.slug);
@@ -34,7 +34,7 @@ describe('facilitator guides',()=>{
       }
       total+=guides.length;
     }
-    expect(total).toBe(474);
+    expect(total).toBe(534);
     expect(getFacilitatorGuides('thought-to-freedom')).toHaveLength(30);
     expect(getFacilitatorGuides('not-a-course')).toEqual([]);
   });

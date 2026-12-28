@@ -5,6 +5,8 @@ export const COURSE_SURVEY_KEY = 'tcf_course_interests';
 type Interest =
   | 'tools' | 'build' | 'wood' | 'finish' | 'metal' | 'wiring' | 'water' | 'climate' | 'repair' | 'driving'
   | 'computers' | 'support' | 'network' | 'security' | 'web' | 'code' | 'data' | 'documents' | 'ai'
+  | 'first-job' | 'first-pay' | 'speak-up' | 'digital-work' | 'path-fit' | 'peer-pressure'
+  | 'teen-boundaries' | 'bullying' | 'ask-for-help' | 'fair-treatment'
   | 'write' | 'people' | 'plan' | 'job' | 'business' | 'money' | 'housing' | 'habits' | 'choices' | 'service';
 
 type Choice = {
@@ -19,6 +21,19 @@ type Question = {
   weight: number;
   choices: readonly Choice[];
 };
+
+export const youngAdultInterests = [
+  {id:'first-job', label:'Apply and get ready for my first job', interests:['first-job']},
+  {id:'first-pay', label:'Read a paycheck and plan what to do with it', interests:['first-pay']},
+  {id:'speak-up', label:'Speak up and solve problems at work', interests:['speak-up']},
+  {id:'digital-work', label:'Use email, files, and forms for school or work', interests:['digital-work']},
+  {id:'path-fit', label:'Compare options after high school', interests:['path-fit']},
+  {id:'peer-pressure', label:'Make my own choices when friends push me', interests:['peer-pressure']},
+  {id:'teen-boundaries', label:'Set and respect limits in friendships and dating', interests:['teen-boundaries']},
+  {id:'bullying', label:'Respond to bullying and harmful group chats', interests:['bullying']},
+  {id:'ask-for-help', label:'Handle stress and ask for support', interests:['ask-for-help']},
+  {id:'fair-treatment', label:'Speak up about unfair treatment', interests:['fair-treatment']},
+] as const satisfies readonly Choice[];
 
 const unsure: Choice = { id:'unsure', label:'I’m still exploring', interests:[] };
 
@@ -52,6 +67,7 @@ export const courseSurveyQuestions: readonly Question[] = [
       {id:'career', label:'How to find work or start a business', interests:['job','business']},
       {id:'life', label:'How to plan for bills, housing, or a fresh start', interests:['money','housing','plan']},
       {id:'growth', label:'How to handle stress, make choices, or lead', interests:['habits','choices','service']},
+      ...youngAdultInterests,
       unsure,
     ],
   },
@@ -119,6 +135,17 @@ type CourseFit = {
 };
 
 const courseFit: Readonly<Record<string, CourseFit>> = {
+  'first-job': {strengths:['first-job'], related:['path-fit','speak-up','digital-work'], description:'Read a job ad, practice an interview, and plan your first shift.'},
+  'first-paycheck': {strengths:['first-pay'], related:['first-job','path-fit'], description:'Read a pay stub and make a budget for a real week.'},
+  'speak-up-at-work': {strengths:['speak-up'], related:['first-job','fair-treatment'], description:'Ask for clear steps and tell a lead when a plan changes.'},
+  'digital-school-work': {strengths:['digital-work'], related:['first-job','bullying'], description:'Send a clear email, share a file, and check a job message.'},
+  'career-path-fit': {strengths:['path-fit'], related:['first-job','first-pay'], description:'Compare jobs, trade training, apprenticeships, and college.'},
+  'peer-pressure-choices': {strengths:['peer-pressure'], related:['teen-boundaries','ask-for-help'], description:'Set a limit and make a plan to leave or get support.'},
+  'teen-healthy-relationships': {strengths:['teen-boundaries'], related:['peer-pressure','ask-for-help'], description:'Practice asking, listening, and respecting boundaries.'},
+  'teen-bullying-group-chats': {strengths:['bullying'], related:['fair-treatment','teen-boundaries'], description:'Support someone targeted by a chat and make a safe report.'},
+  'teen-stress-and-help': {strengths:['ask-for-help'], related:['peer-pressure','bullying'], description:'Spot signs of stress and make a plan to ask for help.'},
+  'teen-belonging-and-bias': {strengths:['fair-treatment'], related:['bullying','speak-up'], description:'Spot when people are left out and choose a way to speak up.'},
+
   'construction-readiness': { strengths:['build','tools'], related:['plan','repair','job'], description:'Learn to read job plans, spot risks, and work with a crew.' },
   'carpentry-fundamentals': { strengths:['wood','build'], related:['tools','finish'], description:'Practice how to measure, mark, and plan work with wood.' },
   'electrical-foundations': { strengths:['wiring'], related:['tools','repair','build'], description:'Start with circuit drawings, basic terms, and safe work rules.' },
@@ -168,6 +195,7 @@ export type SuggestedCourse = {
 };
 
 export function suggestCourses(answers: SurveyAnswers, courses: readonly LearningCourse[]): SuggestedCourse[] {
+  const wantsYouth = youngAdultInterests.some(choice => choice.id === answers.interest);
   const picks = courseSurveyQuestions.flatMap(question => {
     const choice = question.choices.find(option => option.id === answers[question.id]);
     return choice?.interests.length ? [{ choice, weight:question.weight }] : [];
@@ -175,7 +203,7 @@ export function suggestCourses(answers: SurveyAnswers, courses: readonly Learnin
   const seen = new Set<string>();
   const ranked = courses.flatMap(course => {
     const fit = courseFit[course.slug];
-    if (!fit || seen.has(course.slug)) return [];
+    if (!fit || seen.has(course.slug) || (wantsYouth && course.accessible === false)) return [];
     seen.add(course.slug);
 
     const matches = picks.map(({choice,weight}) => ({ label:choice.label, points:weight * choiceFit(choice, fit) }));

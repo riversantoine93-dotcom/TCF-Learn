@@ -1,3 +1,4 @@
+import youthSources from './learning/young-adult-sources.json';
 import type { KnowledgeSource } from './lesson-knowledge';
 import depthSources from './lesson-depth-sources.json';
 import pdfSources from './learning/pdf-sources.json';
@@ -37,4 +38,8 @@ for (const [id,title,url,kind] of depthSources) {
 for (const source of pdfSources) {
  if (knowledgeSources[source.id]) throw new Error(`Duplicate knowledge source: ${source.id}`);
  knowledgeSources[source.id]={...source,title:`${source.title} — ${source.author}`,kind:source.kind as KnowledgeSource['kind']};
+}
+
+for (const [id, source] of Object.entries(youthSources)) {
+  knowledgeSources[id] = {id, ...source, kind:'Guidance', checked:'2026-12-28'};
 }
