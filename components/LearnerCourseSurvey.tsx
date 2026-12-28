@@ -11,13 +11,19 @@ import {
   readCourseSurvey,
   suggestCourses,
 } from '@/lib/learning/course-interest-survey';
-import type { SurveyAnswers } from '@/lib/learning/course-interest-survey';
+import type { SavedCourseSurvey, SurveyAnswers } from '@/lib/learning/course-interest-survey';
 import { CATEGORY_LABELS } from '@/lib/learning/types';
 import type { LearningCourse } from '@/lib/learning/types';
 import './learner-course-survey.css';
 
-export default function LearnerCourseSurvey({user, courses}: {user:User; courses:LearningCourse[]}) {
-  const saved = readCourseSurvey(user.user_metadata[COURSE_SURVEY_KEY]);
+type SurveyProps = {courses:LearningCourse[]} & (
+  { user:User; previewCourseHref?:never } |
+  { user?:never; previewCourseHref:string }
+);
+
+export default function LearnerCourseSurvey({user, courses, previewCourseHref}: SurveyProps) {
+  const [demoSurvey, setDemoSurvey] = useState<SavedCourseSurvey|null>(null);
+  const saved = user ? readCourseSurvey(user.user_metadata[COURSE_SURVEY_KEY]) : demoSurvey;
   const [answers, setAnswers] = useState<SurveyAnswers>({});
   const [step, setStep] = useState<number|null>(null);
   const [saving, setSaving] = useState(false);
@@ -29,6 +35,8 @@ export default function LearnerCourseSurvey({user, courses}: {user:User; courses
   const question = step === null ? null : courseSurveyQuestions[step];
   const lastQuestion = step === courseSurveyQuestions.length - 1;
   const suggestions = saved ? suggestCourses(saved.answers, courses) : [];
+  const smallerPreview = Boolean(previewCourseHref) && courses.length < 3;
+  const suggestionLabel = courses.length === 1 ? 'one course' : 'two courses';
 
   useEffect(() => {
     if (step !== null) questionHeading.current?.focus();
@@ -60,6 +68,11 @@ export default function LearnerCourseSurvey({user, courses}: {user:User; courses
 
     const survey = readCourseSurvey({ version:1, answers });
     if (!survey) return;
+    if (!user) {
+      setDemoSurvey(survey);
+      close();
+      return;
+    }
     if (!supabase) {
       setMessage('We couldn’t save your answers. Sign in again and try once more.');
       return;
@@ -87,8 +100,8 @@ export default function LearnerCourseSurvey({user, courses}: {user:User; courses
             {question ? 'Course interest survey' : saved ? 'Suggested courses for you' : 'Find courses that fit you'}
           </h2>
           {!question && <p>{saved
-            ? 'Explore three courses based on the interests and goals you shared.'
-            : 'Answer five quick questions to find three courses to try. There are no right or wrong answers.'
+            ? smallerPreview ? 'Explore the courses available in this organization.' : 'Explore three courses based on the interests and goals you shared.'
+            : smallerPreview ? `Answer five quick questions to find ${suggestionLabel} to try.` : 'Answer five quick questions to find three courses to try. There are no right or wrong answers.'
           }</p>}
         </div>
         {!question && <button className={saved ? 'learn-button secondary' : 'learn-button'} type="button" onClick={start}>
@@ -121,7 +134,7 @@ export default function LearnerCourseSurvey({user, courses}: {user:User; courses
           <div className="learn-survey-actions">
             {step! > 0 && <button type="button" className="learn-button secondary" disabled={saving} onClick={() => setStep(step!-1)}>Back</button>}
             <button type="submit" className="learn-button" disabled={saving || !answers[question.id]}>
-              {saving ? 'Saving…' : lastQuestion ? 'See my three courses' : 'Next question'}
+              {saving ? 'Saving…' : lastQuestion ? smallerPreview ? 'See my courses' : 'See my three courses' : 'Next question'}
             </button>
             <button type="button" className="learn-survey-cancel" disabled={saving} onClick={close}>Cancel</button>
           </div>
@@ -137,7 +150,7 @@ export default function LearnerCourseSurvey({user, courses}: {user:User; courses
               <p>{description}</p>
               <p className="learn-survey-reason">{reason}</p>
               <Link
-                href={course.accessible ? `/learn/${course.slug}/${course.nextLesson || 1}` : `/learn/${course.slug}`}
+                href={previewCourseHref ? `${previewCourseHref}?course=${course.slug}` : course.accessible ? `/learn/${course.slug}/${course.nextLesson || 1}` : `/learn/${course.slug}`}
                 className="learn-survey-link"
                 aria-label={`${course.accessible ? 'Open' : 'Explore'} ${course.title}`}
               >

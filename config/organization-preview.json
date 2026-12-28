@@ -1,0 +1,11 @@
+{
+  "name": "Second Chance Works",
+  "slug": "second-chance-works",
+  "primary": "#172e4b",
+  "accent": "#e4bb65",
+  "logo": null,
+  "courses": [
+    "turning-forward",
+    "employment-readiness"
+  ]
+}

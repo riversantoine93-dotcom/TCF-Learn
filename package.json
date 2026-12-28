@@ -8,7 +8,8 @@
     "start": "next start",
     "test": "node scripts/build-learning-curriculum.mjs && vitest run tests/*.test.ts",
     "test:watch": "vitest tests/*.test.ts",
-    "test:survey-browser": "playwright test"
+    "test:survey-browser": "playwright test",
+    "preview:organization": "node scripts/configure-organization-preview.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.57.4",
