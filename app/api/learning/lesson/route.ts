@@ -1,3 +1,4 @@
+import {isCurriculumPreview} from '@/lib/learning/curriculum-preview';
 import {CURRENT_ASSESSMENT_VERSION} from '@/lib/learning/assessment';
 import {NextRequest,NextResponse} from 'next/server';
 import {selfPacedContent} from '../../../../scripts/build-self-paced-lessons.mjs';
@@ -31,6 +32,7 @@ export async function GET(request:NextRequest){try{
  return NextResponse.json({lesson:{...ctx.lesson,content:{...content,questions:safeQuestions}},progress:saved.data?{...saved.data,answers:saved.data.assessment_version===CURRENT_ASSESSMENT_VERSION?saved.data.answers:[]}:null,previouslyCompleted:previous,legacyNotes},{headers:{'Cache-Control':'private, no-store'}});
 }catch{return NextResponse.json({error:'Unable to load this lesson. Try again.'},{status:503})}}
 export async function POST(request:NextRequest){try{
+ if(isCurriculumPreview() && process.env.VERCEL_ENV==='preview')return NextResponse.json({error:'Practice in the curriculum preview. To save progress, open the live TCF Learn site.'},{status:403});
  const ctx=await context(request);if(ctx.response)return ctx.response;const body=await request.json();const content=ctx.lesson!.content as LearningContent;
  if(body.assessmentRevision!==CURRENT_ASSESSMENT_VERSION)return NextResponse.json({error:'This lesson has a revised knowledge check. Reload the lesson before submitting answers.'},{status:409});
  const grade=gradeKnowledgeCheck(body.answers,content.questions||[]);const message=validateLessonCompletion(body,content.questions||[]);

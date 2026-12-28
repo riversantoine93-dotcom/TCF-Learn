@@ -1,3 +1,4 @@
+import {isCurriculumPreview} from '@/lib/learning/curriculum-preview';
 import {NextRequest,NextResponse} from 'next/server';
 import {requireAuthenticatedUser} from '@/lib/server-auth';
 import {hasLearningAccess} from '@/lib/learning/server';
@@ -14,6 +15,7 @@ async function context(request:NextRequest){
 }
 export async function GET(request:NextRequest){try{const ctx=await context(request);if(ctx.response)return ctx.response;return NextResponse.json({eligible:ctx.completion!.eligible,completed:ctx.completion!.completed.length,total:ctx.completion!.required.length},{headers:{'Cache-Control':'private, no-store'}})}catch{return NextResponse.json({error:'Unable to verify completion.'},{status:503})}}
 export async function POST(request:NextRequest){try{
+ if(isCurriculumPreview() && process.env.VERCEL_ENV==='preview')return NextResponse.json({error:'Open the live TCF Learn site to issue a certificate.'},{status:403});
  const ctx=await context(request);if(ctx.response)return ctx.response;
  if(!ctx.completion!.eligible)return NextResponse.json({error:'Complete every lesson in this course before generating a certificate.',completed:ctx.completion!.completed.length,total:ctx.completion!.required.length},{status:409});
  const db=getSupabaseAdmin(),user=ctx.user!;
