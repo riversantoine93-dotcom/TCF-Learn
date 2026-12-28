@@ -25,3 +25,9 @@ Use `--logo ./logo.png` for a supplied PNG, JPEG, or WebP file up to 2 MB, and `
 The route responds only in Vercel Preview or local development. The preview reads the catalog, sample lesson text, and the count of facilitator guides from the existing app. Survey picks stay in browser memory and staff views use fictional activity. Preview pages do not connect to learner records, invite accounts, grant enrollments, or issue credentials.
 
 A decision to publish requires a separate production rollout. Bind the approved brand and course list to a verified organization, scope lesson access, progress, reports and certificate issuance to its membership, and verify that scope before assigning a domain or enabling access. The current preview does not enable a production organization portal.
+
+## Private owner builder
+
+On the private builder’s Vercel preview, open `/super-admin/white-label` and sign in with the verified TCF Learn owner account. The builder reuses the TCF platform super-admin allowlist by authenticated user ID and additionally requires the owner’s verified email. It checks access before reading the published course list or preparing a preview. The route and API are available only on preview deployments or in local development.
+
+Use **Create preview** to generate the approval screens in the builder’s current session. Use **Edit setup** to revise them. The browser keeps that preview in memory while the page is open. This preview build has no publishing endpoint and does not add an organization or learner records.

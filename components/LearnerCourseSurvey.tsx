@@ -150,7 +150,7 @@ export default function LearnerCourseSurvey({user, courses, previewCourseHref}: 
               <p>{description}</p>
               <p className="learn-survey-reason">{reason}</p>
               <Link
-                href={previewCourseHref ? `${previewCourseHref}?course=${course.slug}` : course.accessible ? `/learn/${course.slug}/${course.nextLesson || 1}` : `/learn/${course.slug}`}
+                href={previewCourseHref ? (previewCourseHref.startsWith('#') ? previewCourseHref+course.slug : `${previewCourseHref}?course=${course.slug}`) : course.accessible ? `/learn/${course.slug}/${course.nextLesson || 1}` : `/learn/${course.slug}`}
                 className="learn-survey-link"
                 aria-label={`${course.accessible ? 'Open' : 'Explore'} ${course.title}`}
               >

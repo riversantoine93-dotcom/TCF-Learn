@@ -24,7 +24,8 @@ export default function SuperAdminLogin(){
       setBusy(false);
       return;
     }
-    window.location.href="/super-admin";
+    window.location.href=new URLSearchParams(window.location.search).get("next")==="white-label"
+      ? "/super-admin/white-label" : "/super-admin";
   }
 
   return <main><Header/><section className="auth-shell"><form className="auth-card" onSubmit={submit}>
