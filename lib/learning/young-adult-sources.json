@@ -1,0 +1,14 @@
+{
+  "first-job-guide": {"title":"CareerOneStop: Job search","url":"https://www.careeronestop.org/JobSearch/job-search.aspx"},
+  "paycheck-guide": {"title":"CFPB: Calculating the numbers in your paycheck","url":"https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/calculating-numbers-your-paycheck/"},
+  "work-skills-guide": {"title":"U.S. Department of Labor: Soft skills at work","url":"https://www.dol.gov/agencies/odep/publications/fact-sheets/soft-skills-the-competitive-edge"},
+  "digital-skills-guide": {"title":"FTC: Avoid job scams and identity theft","url":"https://consumer.ftc.gov/consumer-alerts/2023/11/searching-job-work-remotely-avoid-scams-identity-theft"},
+  "training-paths": {"title":"U.S. Department of Labor: Registered apprenticeship","url":"https://www.apprenticeship.gov/career-seekers"},
+  "peer-help": {"title":"StopBullying.gov: Get help now","url":"https://www.stopbullying.gov/resources/get-help-now"},
+  "healthy-boundaries": {"title":"love is respect: How consent works","url":"https://www.loveisrespect.org/resources/how-consent-works/"},
+  "relationship-support": {"title":"love is respect: Get relationship support","url":"https://www.loveisrespect.org/get-relationship-help-24-7-365/"},
+  "report-cyberbullying": {"title":"StopBullying.gov: Report cyberbullying","url":"https://www.stopbullying.gov/cyberbullying/how-to-report"},
+  "mental-health-help": {"title":"NIMH: When to seek help for young people","url":"https://www.nimh.nih.gov/health/publications/children-and-mental-health"},
+  "crisis-support": {"title":"988 Lifeline: Get help","url":"https://988lifeline.org/get-help/"},
+  "school-civil-rights": {"title":"U.S. Department of Education: How to file a discrimination complaint","url":"https://www.ed.gov/laws-and-policy/civil-rights-laws/file-complaint/how-file-discrimination-complaint-ocr"}
+}

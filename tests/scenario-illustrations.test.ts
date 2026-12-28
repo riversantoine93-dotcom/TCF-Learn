@@ -11,7 +11,7 @@ import {getFacilitatorCourses,getFacilitatorGuides} from '../lib/facilitator-gui
 import {facilitatorCourseHTML} from '../lib/facilitator-export';
 describe('Original CC0 scenario illustrations',()=>{
  it('maps all 474 lessons to existing relevant artwork with descriptive alternatives and license information',()=>{
-  let count=0;for(const course of catalog)for(const lesson of course.outline){const visual=scenarioVisual(course.slug,lesson.number)!;count++;
+  let count=0;for(const course of catalog.filter(course=>course.category!=='youth'))for(const lesson of course.outline){const visual=scenarioVisual(course.slug,lesson.number)!;count++;
    expect(visual).toBeTruthy();expect(visual.alt.length).toBeGreaterThan(70);expect(visual.caption.length).toBeGreaterThan(50);expect(visual.license).toBe('CC0-1.0');expect(visual.licenseUrl).toBe('https://creativecommons.org/publicdomain/zero/1.0/');
    expect(readFileSync('public'+visual.src,'utf8')).toBe(scenarioSVG(visual.kind)+'\n');
   }expect(count).toBe(474);expect(Object.keys(artwork)).toHaveLength(50);
@@ -27,8 +27,8 @@ describe('Original CC0 scenario illustrations',()=>{
  it('provides accessible lazy-loaded figures with captions and an optional full-size view',()=>{
   const html=renderToStaticMarkup(createElement(ScenarioIllustration,{slug:'cdl-preparation',number:4}));expect(html).toContain('<figure');expect(html).toContain('<figcaption');expect(html).toContain('loading="lazy"');expect(html).toContain('width="960"');expect(html).toContain('alt="Two inspection observations');expect(html).toContain('View full-size illustration');expect(html).toContain('/illustrations/LICENSE.txt');
  });
- it('embeds an offline illustration for every facilitator lesson without fetching remote images',()=>{
-  for(const course of getFacilitatorCourses()){const guides=getFacilitatorGuides(course.slug),html=facilitatorCourseHTML(course,guides);expect(html.match(/<figure>/g)).toHaveLength(course.lessonCount);expect(html.match(/<svg /g)).toHaveLength(course.lessonCount);expect(html).not.toContain('<img ');expect(html).toContain('Original illustration:');for(const guide of guides)expect(guide.visual?.kind).toBe(scenarioVisual(course.slug,guide.globalLessonNumber)?.kind)}
+ it('embeds an offline illustration for each of the illustrated facilitator lessons without fetching remote images',()=>{
+  for(const course of getFacilitatorCourses().filter(course=>course.category!=='youth')){const guides=getFacilitatorGuides(course.slug),html=facilitatorCourseHTML(course,guides);expect(html.match(/<figure>/g)).toHaveLength(course.lessonCount);expect(html.match(/<svg /g)).toHaveLength(course.lessonCount);expect(html).not.toContain('<img ');expect(html).toContain('Original illustration:');for(const guide of guides)expect(guide.visual?.kind).toBe(scenarioVisual(course.slug,guide.globalLessonNumber)?.kind)}
  });
  it('limits the public-domain dedication to the original artwork',()=>{
   const license=readFileSync('public/illustrations/LICENSE.txt','utf8');expect(license).toContain('CC0 1.0');expect(license).toContain('It does not apply to TCF logos');expect(license).toContain('No third-party stock images');

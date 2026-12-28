@@ -13,7 +13,7 @@ import MicroLesson from '../components/MicroLesson';
 
 describe('Microlearning across the complete catalog',()=>{
  it('provides seven short chunks, three recall guides and a lesson-specific transfer plan in every course',()=>{
-  expect(catalog).toHaveLength(30);expect(lessons).toHaveLength(474);
+  expect(catalog).toHaveLength(40);expect(lessons).toHaveLength(534);
   for(const course of catalog){
    const rows=lessons.filter(l=>l.course_slug===course.slug);expect(rows).toHaveLength(course.lesson_count);
    for(const row of rows){const m=row.content.microlearning;
@@ -38,7 +38,7 @@ describe('Microlearning across the complete catalog',()=>{
   }
   expect(certificateEligible([1,2,3],[3])).toBe(false);
  });
- it('aligns all 30 printable facilitator packs with the short steps and recall practice',()=>{
+ it('aligns all 40 printable facilitator packs with the short steps and recall practice',()=>{
   for(const course of getFacilitatorCourses()){
    const guides=getFacilitatorGuides(course.slug),html=facilitatorCourseHTML(course,guides);
    expect(html.match(/<article class="lesson">/g)).toHaveLength(course.lessonCount);

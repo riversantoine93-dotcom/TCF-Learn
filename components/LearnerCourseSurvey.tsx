@@ -10,14 +10,19 @@ import {
   courseSurveyQuestions,
   readCourseSurvey,
   suggestCourses,
+  youngAdultInterests,
 } from '@/lib/learning/course-interest-survey';
 import type { SurveyAnswers } from '@/lib/learning/course-interest-survey';
 import { CATEGORY_LABELS } from '@/lib/learning/types';
 import type { LearningCourse } from '@/lib/learning/types';
 import './learner-course-survey.css';
 
-export default function LearnerCourseSurvey({user, courses}: {user:User; courses:LearningCourse[]}) {
-  const saved = readCourseSurvey(user.user_metadata[COURSE_SURVEY_KEY]);
+export default function LearnerCourseSurvey({user, courses}: {user?:User; courses:LearningCourse[]}) {
+  const preview = !user;
+  const [previewAnswers,setPreviewAnswers] = useState<SurveyAnswers|null>(null);
+  const saved = preview
+    ? previewAnswers && {version:1, answers:previewAnswers}
+    : readCourseSurvey(user.user_metadata[COURSE_SURVEY_KEY]);
   const [answers, setAnswers] = useState<SurveyAnswers>({});
   const [step, setStep] = useState<number|null>(null);
   const [saving, setSaving] = useState(false);
@@ -28,6 +33,9 @@ export default function LearnerCourseSurvey({user, courses}: {user:User; courses
 
   const question = step === null ? null : courseSurveyQuestions[step];
   const lastQuestion = step === courseSurveyQuestions.length - 1;
+  const hasYouthCourses = courses.some(course => course.category === 'youth');
+  const choices = question?.choices.filter(choice =>
+    hasYouthCourses || !youngAdultInterests.some(interest => interest.id === choice.id));
   const suggestions = saved ? suggestCourses(saved.answers, courses) : [];
 
   useEffect(() => {
@@ -60,6 +68,11 @@ export default function LearnerCourseSurvey({user, courses}: {user:User; courses
 
     const survey = readCourseSurvey({ version:1, answers });
     if (!survey) return;
+    if (!user) {
+      setPreviewAnswers(survey.answers);
+      close();
+      return;
+    }
     if (!supabase) {
       setMessage('We couldn’t save your answers. Sign in again and try once more.');
       return;
@@ -102,7 +115,7 @@ export default function LearnerCourseSurvey({user, courses}: {user:User; courses
           <fieldset key={question.id} aria-describedby="learn-survey-position" disabled={saving}>
             <legend tabIndex={-1} ref={questionHeading}>{question.title}</legend>
             <div className="learn-survey-options">
-              {question.choices.map(choice => (
+              {choices?.map(choice => (
                 <label key={choice.id}>
                   <input
                     type="radio"
@@ -137,7 +150,9 @@ export default function LearnerCourseSurvey({user, courses}: {user:User; courses
               <p>{description}</p>
               <p className="learn-survey-reason">{reason}</p>
               <Link
-                href={course.accessible ? `/learn/${course.slug}/${course.nextLesson || 1}` : `/learn/${course.slug}`}
+                href={preview
+                  ? course.category === 'youth' ? `/curriculum-preview/${course.slug}/1` : '#course-outlines'
+                  : course.accessible ? `/learn/${course.slug}/${course.nextLesson || 1}` : `/learn/${course.slug}`}
                 className="learn-survey-link"
                 aria-label={`${course.accessible ? 'Open' : 'Explore'} ${course.title}`}
               >

@@ -12,7 +12,7 @@ import type {LearningCourse,LearningLesson} from '../lib/learning/types';
 describe('Specific source-grounded lesson teaching',()=>{
  it('expands every required lesson in all thirty courses with distinct explanation, application and checks',()=>{
   expect(Object.keys(depth)).toHaveLength(30);let count=0;const unique=new Set<string>();
-  for(const course of catalog){const rows=depth[course.slug as keyof typeof depth];expect(rows).toHaveLength(course.lesson_count);
+  for(const course of catalog.filter(course=>course.category!=='youth')){const rows=depth[course.slug as keyof typeof depth];expect(rows).toHaveLength(course.lesson_count);
    for(const row of rows){count++;expect(row.title).toBe(course.outline[row.number-1].title);unique.add(row.explanation);
     expect([row.explanation,row.application,row.check].join(' ').split(/\s+/).length).toBeGreaterThanOrEqual(45);
     const lesson=lessons.find(l=>l.course_slug===course.slug&&l.number===row.number)!;
@@ -33,7 +33,7 @@ describe('Specific source-grounded lesson teaching',()=>{
    expect(row.content.assessmentRevision).toBe(CURRENT_ASSESSMENT_VERSION);
    for(const q of row.content.questions){expect(prompts.has(q.prompt)).toBe(false);prompts.add(q.prompt);expect(q.options.join(' ')).not.toContain('One apparently successful result proves');}
   }
-  expect(prompts.size).toBe(2370);
+  expect(prompts.size).toBe(2670);
  });
  it('is repeatable without duplicating sources or losing original regulatory notes',()=>{
   for(const lesson of lessons){const course=catalog.find(c=>c.slug===lesson.course_slug)!;const again=selfPacedContent(lesson as LearningLesson,course as LearningCourse);
@@ -44,7 +44,7 @@ describe('Specific source-grounded lesson teaching',()=>{
   expect(electrical.content.knowledge.references.find(r=>r.sourceId==='osha-electrical')!.note).toContain('29 CFR 1910.333');
  });
  it('carries identical expanded teaching into every facilitator guide',()=>{
-  for(const course of catalog){const guides=getFacilitatorGuides(course.slug);for(const guide of guides){const row=depth[course.slug as keyof typeof depth][guide.globalLessonNumber-1];expect(guide.teaching[0].explanation).toContain(row.explanation);expect(guide.teaching[1].explanation).toContain('Worked application: '+row.application);expect(guide.sources.some(s=>s.id===row.sourceId)).toBe(true)}}
+  for(const course of catalog.filter(course=>course.category!=='youth')){const guides=getFacilitatorGuides(course.slug);for(const guide of guides){const row=depth[course.slug as keyof typeof depth][guide.globalLessonNumber-1];expect(guide.teaching[0].explanation).toContain(row.explanation);expect(guide.teaching[1].explanation).toContain('Worked application: '+row.application);expect(guide.sources.some(s=>s.id===row.sourceId)).toBe(true)}}
  });
  it('contains practical specific examples with clear limits rather than invented statistics',()=>{
   expect(depth['electrical-foundations'][2].application).toContain('12-volt');expect(depth['electrical-foundations'][2].application).toContain('two amperes');
