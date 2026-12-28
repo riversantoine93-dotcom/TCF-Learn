@@ -8,7 +8,7 @@ export function isBuilderOwner(user: { email?: string; email_confirmed_at?: stri
   return Boolean(user.email_confirmed_at && user.email?.trim().toLowerCase() === BUILDER_OWNER_EMAIL);
 }
 
-export type BuilderCourse = Pick<LearningCourse, 'slug'|'title'|'description'|'category'|'lesson_count'|'outline'>;
+export type BuilderCourse = Pick<LearningCourse, 'slug'|'title'|'description'|'category'|'lesson_count'|'outline'|'duration_minutes'|'legacy_url'>;
 export type BuilderSample = {
   title: string;
   number: number;
