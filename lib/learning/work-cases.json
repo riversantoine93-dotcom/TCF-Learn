@@ -1,0 +1,2906 @@
+{
+  "turning-forward": [
+    [
+      "You Are Not Starting Over",
+      "A job form asks about a skill you use today.",
+      "Stock notes that show you can track tools.",
+      "Show what you bring to a new job."
+    ],
+    [
+      "Fear Is Information, Not Instruction",
+      "You sent a job form last week. You fear a short note will hurt your chance.",
+      "A two-line note with a day to send it.",
+      "Take a small step while you still feel fear."
+    ],
+    [
+      "The First Discipline: Structure",
+      "You plan to study after work, but each day gets away from you.",
+      "A study time set for six on work days.",
+      "Give the task a place in your day."
+    ],
+    [
+      "Name the Real Threat",
+      "You heard a bus may be late for your first shift.",
+      "A note with the bus time and the guess kept apart.",
+      "Find out what you can check now."
+    ],
+    [
+      "The Avoidance Tax",
+      "A bill is due on Friday. You put off the call you could make today.",
+      "Two costs, one for acting now and one for a late call.",
+      "See what the wait could cost."
+    ],
+    [
+      "Build a Courage Ladder",
+      "You want to ask about a job but a full call feels too hard.",
+      "Three steps, from a draft to a short call.",
+      "Start with a safe step you can try."
+    ],
+    [
+      "Motivation Is a Visitor",
+      "You want to walk after work, but some days you feel worn out.",
+      "A set time for a five-minute walk if it is safe.",
+      "Give the plan a start time even on a hard day."
+    ],
+    [
+      "Design Your Minimum Standard",
+      "Your full study plan is too long for the week you have.",
+      "One page to read on a day with no spare hour.",
+      "Keep a small part of your plan going."
+    ],
+    [
+      "Build Your Weekly Operating System",
+      "Your work shift may run long on the day you need to shop.",
+      "A week plan with a free block for a late task.",
+      "Leave room when a plan has to change."
+    ],
+    [
+      "Not Everyone Can Follow You Forward",
+      "A friend wants you to stay out late before your work shift.",
+      "A short note that says when you need to leave.",
+      "Keep your plan while giving your friend a choice."
+    ],
+    [
+      "Stop Over-Explaining",
+      "A person asks why you cannot take on one more shift.",
+      "One clear reason and the shift you can cover.",
+      "Give the facts the other person needs."
+    ],
+    [
+      "Trust Is Built in Layers",
+      "A teammate is not sure you will bring the gear you said you would.",
+      "A note of when you said you would bring it and when you did.",
+      "Build trust through a small act they can see."
+    ],
+    [
+      "Face the Numbers",
+      "Rent and a phone bill are due before your next pay date.",
+      "A list of cash on hand, two bills, and pay that may come later.",
+      "See what you can pay with cash you have now."
+    ],
+    [
+      "Stability Before Appearance",
+      "You want new shoes and still need a bus pass for work.",
+      "A list with the bus pass and food above new shoes.",
+      "Cover needs before spending on wants."
+    ],
+    [
+      "Create a Rebuild Sequence",
+      "You need an ID before you can finish a work form.",
+      "A plan that puts the ID step first with both dates.",
+      "Do the step that makes the next one work."
+    ],
+    [
+      "Pain Is Material, Not the Mission",
+      "A group asks you to tell a story from a hard time.",
+      "A skill you gained and a note on parts you will keep private.",
+      "Share a useful lesson on your own terms."
+    ],
+    [
+      "Purpose Requires Usefulness",
+      "You want to help at a food pantry but do not know what they need.",
+      "A note that links a task they asked for to a skill you have.",
+      "Choose help that fits a need."
+    ],
+    [
+      "Serve Without Self-Abandonment",
+      "You can help with a ride, but you need rest before work.",
+      "A ride plan with a set time and a clear end.",
+      "Help in a way you can keep up."
+    ],
+    [
+      "Survival Is Not the Same as Leadership",
+      "Your crew needs a plan when one person calls out sick.",
+      "A short plan with a task and a time for each person.",
+      "Make room for input and show who does what."
+    ],
+    [
+      "Accountability Without Shame",
+      "You said you would call back and forgot. It left a friend waiting.",
+      "A note that owns the missed call and asks how to make it right.",
+      "Fix the harm without making excuses."
+    ],
+    [
+      "Create Your Leadership Code",
+      "A team talk gets tense when a job runs late.",
+      "A rule to ask one calm question before giving a reply.",
+      "Know how you want to act under stress."
+    ],
+    [
+      "Measure Evidence, Not Emotion",
+      "You feel stuck even though you have sent job forms each week.",
+      "A log with the same count of forms each Friday.",
+      "See change in what you did over time."
+    ],
+    [
+      "Build a 90-Day Forward Plan",
+      "You want a job with a set shift by the end of three months.",
+      "A plan with the first call, a date, and a point to check.",
+      "Give a long goal a step you can track."
+    ],
+    [
+      "Create a Return Plan",
+      "You miss a day of a new study plan.",
+      "A note to read one page the next day you are free.",
+      "Restart without waiting for a new week."
+    ]
+  ],
+  "thought-to-freedom": [
+    [
+      "The Closed Channel: Recognize It",
+      "A lead points out a missed step and Lee says no before hearing it.",
+      "A note that names the fact Lee cut off.",
+      "Spot when a fact gets shut out too soon."
+    ],
+    [
+      "The Closed Channel: Catch It in Real Life",
+      "A peer says the sign-in sheet is wrong. Lee thinks the peer is mad.",
+      "Three lines for what was said, thought, and done.",
+      "Keep what you heard apart from a guess."
+    ],
+    [
+      "The Closed Channel: Correct the Thought",
+      "A lead says your count is off and gives no example yet.",
+      "A calm request to see one count and check it.",
+      "Hear a concern and ask for proof."
+    ],
+    [
+      "Viewing Self as a Good Person: Recognize It",
+      "A crew member says they meant well after leaving a door open.",
+      "A note that names what the act did to the crew.",
+      "See harm even if the goal was good."
+    ],
+    [
+      "Viewing Self as a Good Person: Catch It in Real Life",
+      "You miss a team task and think one mistake makes you bad at the job.",
+      "A fact about the missed task with no name-calling.",
+      "Name an act you can fix."
+    ],
+    [
+      "Viewing Self as a Good Person: Correct the Thought",
+      "A late handoff leaves the next team without a tool.",
+      "A plain apology and a plan to get the tool there.",
+      "Offer a fair way to repair harm."
+    ],
+    [
+      "Victimstance: Recognize It",
+      "A class rule leaves out a person who cannot get a ride on time.",
+      "Two lines for the unfair rule and one choice that is left.",
+      "See a real barrier and a step you can still take."
+    ],
+    [
+      "Victimstance: Catch It in Real Life",
+      "The bus broke down and you missed a work test.",
+      "A note with the issue, what it blocked, and one request.",
+      "Find the part where help could make a change."
+    ],
+    [
+      "Victimstance: Correct the Thought",
+      "A site form has no way to list the ID you use.",
+      "A saved copy and a request to use that ID.",
+      "Ask for a fair fix without losing the facts."
+    ],
+    [
+      "Lack of Effort: Recognize It",
+      "You keep missing one step in a form that has new terms.",
+      "A note that names the part you need help with.",
+      "Tell a missing skill from a lack of effort."
+    ],
+    [
+      "Lack of Effort: Catch It in Real Life",
+      "You put off a call and feel better for an hour. The due day stays the same.",
+      "A note of what you put off and when it is due.",
+      "See what is left after the relief fades."
+    ],
+    [
+      "Lack of Effort: Correct the Thought",
+      "A long form feels too big to start in ten spare minutes.",
+      "One part of the form filled in now.",
+      "Take one small step that moves the work."
+    ],
+    [
+      "Lack of Interest in Responsible Performance: Recognize It",
+      "You agreed to close the room but were not shown the last check.",
+      "A question to the lead about what a safe close looks like.",
+      "Find the work rule before you try it."
+    ],
+    [
+      "Lack of Interest in Responsible Performance: Catch It in Real Life",
+      "A supply count has been left blank on two shifts.",
+      "Two dates and spots where the count was missed.",
+      "Find a pattern you can see and check."
+    ],
+    [
+      "Lack of Interest in Responsible Performance: Correct the Thought",
+      "You miss a new step each time the team hands off a shift.",
+      "A check card to use at the next handoff.",
+      "Change how you work and see if it helps."
+    ],
+    [
+      "Ownership Attitude: Recognize It",
+      "Your friend left a tool in your room. You need it for a job.",
+      "A text that asks if you can use the tool.",
+      "Get a clear yes before using what is theirs."
+    ],
+    [
+      "Ownership Attitude: Catch It in Real Life",
+      "You ask for a ride, then feel hurt when the person says no.",
+      "A request that gives the person a real choice.",
+      "Keep a request from turning into a demand."
+    ],
+    [
+      "Ownership Attitude: Correct the Thought",
+      "A friend says you cannot borrow their car for class.",
+      "A plan to take a bus or find another ride.",
+      "Respect their answer and pick an option you control."
+    ],
+    [
+      "Fear of Fear: Recognize It",
+      "Your heart beats fast before a call. You think you cannot stand the wait.",
+      "One line for the feeling and one for the thought.",
+      "See the gap between a feeling and a claim."
+    ],
+    [
+      "Fear of Fear: Catch It in Real Life",
+      "A hard talk scares you, so the rent question still needs an answer.",
+      "A note on the fear and the task that is still open.",
+      "See what needs to happen even when you feel fear."
+    ],
+    [
+      "Fear of Fear: Correct the Thought",
+      "The first call to a new school feels like too much today.",
+      "A draft of the first line and a time to ask for help.",
+      "Make a hard start small enough to try."
+    ],
+    [
+      "Lack of Time Perspective: Recognize It",
+      "A ride today would use the last of your fuel money for work.",
+      "One gain today and one cost for the next day.",
+      "See what a choice may cost later."
+    ],
+    [
+      "Lack of Time Perspective: Catch It in Real Life",
+      "A form is due next week, but one paper takes days to get.",
+      "A date to ask for the paper and time to get it.",
+      "Find the steps you must do before the due date."
+    ],
+    [
+      "Lack of Time Perspective: Correct the Thought",
+      "A new badge will take time, and your start date cannot move.",
+      "A first call today and a date to check on it.",
+      "Give your plan a start and time for a delay."
+    ],
+    [
+      "Power Thrust: Recognize It",
+      "You want a shift change and feel like you must make the lead say yes.",
+      "A firm request that gives the lead room to reply.",
+      "Ask for a change without using pressure."
+    ],
+    [
+      "Power Thrust: Catch It in Real Life",
+      "A peer starts to speak and you cut them off each time.",
+      "A note of what you did and how the talk changed.",
+      "Catch moves that make a hard talk worse."
+    ],
+    [
+      "Power Thrust: Correct the Thought",
+      "A crew member keeps missing a task and you want to raise it.",
+      "A calm concern and a plan to ask the lead if needed.",
+      "Use the right way to raise a work issue."
+    ],
+    [
+      "Uniqueness: Recognize It",
+      "You think a site rule should not apply because your task is short.",
+      "A note asking who has the right to change the rule.",
+      "Find out what applies before you act."
+    ],
+    [
+      "Uniqueness: Catch It in Real Life",
+      "You asked to take a different shift but have not heard back.",
+      "Separate notes for the rule, the ask, and the reply.",
+      "See the gap between a request and a yes."
+    ],
+    [
+      "Uniqueness: Correct the Thought",
+      "A bus route makes it hard to meet the start time.",
+      "A clear request for a fair change and a note of the reply.",
+      "Work on a real barrier through the right person."
+    ]
+  ],
+  "construction-readiness": [
+    [
+      "Site roles",
+      "Two crews give you different start times for the same room.",
+      "A crew map with the lead who can clear up the clash.",
+      "Get the right word before the job changes."
+    ],
+    [
+      "Hazard recognition",
+      "A cord runs across the path where workers push carts.",
+      "A note on the trip risk and who walks there.",
+      "Keep people clear of a risk they may miss."
+    ],
+    [
+      "Protective equipment",
+      "A face shield has a crack before the crew starts.",
+      "A list of gear, fit, and damage to report.",
+      "Catch a gear problem before work starts."
+    ],
+    [
+      "Stop-work communication",
+      "A new gap in the floor has no guard or sign.",
+      "A short stop-work note with the spot and risk.",
+      "Give the lead facts they can act on right away."
+    ],
+    [
+      "Hand-tool inspection",
+      "The handle on a shop tool moves when you test its grip.",
+      "A tool check note with the loose handle marked.",
+      "Keep a bad tool from reaching the next worker."
+    ],
+    [
+      "Measuring accurately",
+      "Two crew notes give a different width for one opening.",
+      "A second tape reading with the start mark and unit.",
+      "Catch a bad read before a cut is made."
+    ],
+    [
+      "Drawing scales",
+      "The plan was shrunk to fit on a new sheet.",
+      "The wall size read from the written plan.",
+      "Avoid a bad size from a changed print."
+    ],
+    [
+      "Material identification",
+      "A box label does not match the part on the job list.",
+      "The two names side by side and a question for the lead.",
+      "Catch a wrong part before it is put in."
+    ],
+    [
+      "Safe material storage",
+      "Pallets got dropped where a door needs to swing.",
+      "A new spot on the map with the door path clear.",
+      "Keep people and gear free to move."
+    ],
+    [
+      "Work sequencing",
+      "A wall is about to be closed before a lead has seen it.",
+      "An order of work with the sign-off before the close.",
+      "Keep a needed check from being covered up."
+    ],
+    [
+      "Quality checkpoints",
+      "A piece looks level, but the plan calls for a set gap.",
+      "A mark where you checked the gap and its result.",
+      "Check work by the plan rather than by sight."
+    ],
+    [
+      "Jobsite housekeeping",
+      "Scraps and sharp points are mixed in a bag by the walkway.",
+      "A list of where sharp and loose waste should go.",
+      "Keep clean paths and safe waste bins."
+    ],
+    [
+      "Reporting problems",
+      "A new batch of boards was left in the wrong zone at noon.",
+      "A note with the place, time, and work that may be held up.",
+      "Report what you saw without a guess."
+    ],
+    [
+      "Entry-level career paths",
+      "You want a shop job and see ads for a helper and a trainee.",
+      "A list of entry rules for the two jobs.",
+      "Find an entry path that fits what you can do now."
+    ],
+    [
+      "Readiness plan",
+      "Your first shift starts an hour before the usual bus runs.",
+      "A start time, a spare ride, and a lead to call.",
+      "Plan how to get to work on time."
+    ]
+  ],
+  "carpentry-fundamentals": [
+    [
+      "Wood properties",
+      "Two boards were the same width before one sat in a damp room.",
+      "A note with both widths and what the grain looks like.",
+      "See if a change in the board may affect fit."
+    ],
+    [
+      "Lumber dimensions",
+      "A board sold as a two-by-four needs to fit a tight slot.",
+      "A sheet with the board name and true width.",
+      "Plan the fit with the size you measured."
+    ],
+    [
+      "Reading fractions",
+      "A cut list gives a half inch and a mark just before it.",
+      "A tape sketch that shows which mark is farther from zero.",
+      "Read small parts of an inch in the right order."
+    ],
+    [
+      "Square and level",
+      "One wall tips and a shelf leans to one side.",
+      "A sketch that marks the plumb and level checks.",
+      "Pick the right check for the way the part sits."
+    ],
+    [
+      "Layout marks",
+      "Two cuts need the same size, but one line has no waste mark.",
+      "A cut sketch with the waste side marked X.",
+      "Keep the part you need at the right size."
+    ],
+    [
+      "Fastener selection",
+      "The screw box looks right but has a new type on the label.",
+      "A note with the two part labels for the trainer.",
+      "Avoid a swap the job plan has not cleared."
+    ],
+    [
+      "Joinery concepts",
+      "One sketch shows boards that cross. One shows ends that touch.",
+      "Two joint sketches with the contact points named.",
+      "Tell joint types apart by how the parts meet."
+    ],
+    [
+      "Framing vocabulary",
+      "A plan shows a new gap where a wall part may hold weight.",
+      "A labeled drawing with a note to ask for trained review.",
+      "Find what may hold weight before a real change."
+    ],
+    [
+      "Sheet materials",
+      "Two sheets look the same but show different marks.",
+      "A note with the grade, width, and maker use for each sheet.",
+      "Match the sheet to what the job calls for."
+    ],
+    [
+      "Cut planning",
+      "A box needs three short parts and two long parts.",
+      "A cut list with each part named, counted, and sized.",
+      "Plan the cuts without mixing the parts."
+    ],
+    [
+      "Sanding concepts",
+      "A board has deep marks, and the shop plan lists two grits.",
+      "The grit order and the dust check from the plan.",
+      "Know which paper takes off more wood and which leaves a smoother face."
+    ],
+    [
+      "Surface finishing",
+      "Two cans have different dry times and air needs.",
+      "A short table with prep, dry time, and air needs.",
+      "Use the label to plan how the finish should go on."
+    ],
+    [
+      "Troubleshooting fit",
+      "One end of a shelf fits well and the other side binds.",
+      "A sketch showing where the shelf sticks and the gap size.",
+      "Find where fit changed before you trim a part."
+    ],
+    [
+      "Estimating materials",
+      "Three parts must come from a short stack of lumber.",
+      "A count of parts by stock length with space for waste.",
+      "Use the list to see how much wood the job needs."
+    ],
+    [
+      "Carpentry portfolio",
+      "A crew lead wants to see how you planned a shelf in class.",
+      "A drawing, cut list, and fit check from the shelf job.",
+      "Show how you made and checked a work choice."
+    ]
+  ],
+  "electrical-foundations": [
+    [
+      "Electrical safety boundaries",
+      "A wall switch is off. A crew is asked to work near the wire.",
+      "A note asking the trained lead to check if it is safe.",
+      "Know why an off switch alone cannot show safety."
+    ],
+    [
+      "Voltage current resistance",
+      "A class sheet shows a battery, wire, and lamp.",
+      "A paper path with volts, amps, and ohms labeled.",
+      "Tell the push, flow, and drag apart."
+    ],
+    [
+      "Ohm's law",
+      "A paper circuit lists volts and amps but leaves ohms blank.",
+      "A solved line with the two given values and the right unit.",
+      "Use the link between the three values on paper."
+    ],
+    [
+      "Series and parallel",
+      "Two lamp plans show one path and two paths.",
+      "Marked paths that show which lamp can still have a path.",
+      "See what changes when one path opens."
+    ],
+    [
+      "Circuit diagrams",
+      "A circuit plan uses a mark you have not seen.",
+      "A copy of the mark and its name from the key.",
+      "Read what a diagram shows before you act."
+    ],
+    [
+      "Grounding and bonding",
+      "A training plan shows metal parts joined and a path to ground.",
+      "A sketch with the two kinds of links marked.",
+      "Explain which links are shown in the plan."
+    ],
+    [
+      "Overcurrent protection",
+      "A breaker keeps opening in a paper shop case.",
+      "A note to the lead with what was seen and when.",
+      "Send a repeat issue to someone trained to check it."
+    ],
+    [
+      "Conductor identification",
+      "A wire on paper has an odd color and no clear tag.",
+      "A note with the tag or plan mark that needs review.",
+      "Use a label or plan when color is not clear."
+    ],
+    [
+      "Meters and measurement",
+      "Your class asks which meter setting fits a sample value.",
+      "A match of the meter setting and value on paper.",
+      "Pick a tool that fits the kind of value in the task."
+    ],
+    [
+      "Loads and power",
+      "Two sample loads show a different number of watts.",
+      "A note with each watt rating and its unit.",
+      "Compare load values using the same unit."
+    ],
+    [
+      "Switching concepts",
+      "A diagram has a switch and two ways a light might get power.",
+      "A traced path for each switch state on paper.",
+      "See where the path stays open or closed."
+    ],
+    [
+      "Lighting terminology",
+      "Two lamp boxes show watts and lumens.",
+      "A short table with each label and its light output.",
+      "Use the right number to compare light."
+    ],
+    [
+      "Fault recognition",
+      "A hot smell is noted near a panel in a training photo.",
+      "A report of the smell and where it was found.",
+      "Share the signs while the trained lead checks the cause."
+    ],
+    [
+      "Codes and permits",
+      "A paper job lists a panel change but no permit notes.",
+      "A question for the right office about required checks.",
+      "Find what the job must clear before it starts."
+    ],
+    [
+      "Apprenticeship readiness",
+      "You find two paid training ads with different entry rules.",
+      "The dates and entry papers for both programs.",
+      "Choose a real route to learn with a qualified lead."
+    ]
+  ],
+  "plumbing-foundations": [
+    [
+      "System boundaries",
+      "A plan shows a tap and a waste line in the same room.",
+      "A paper plan with clean water and waste lines named.",
+      "Tell a water supply from a line that takes waste away."
+    ],
+    [
+      "Pressure and flow",
+      "Water comes out slowly in a sample case with two readings.",
+      "A note that keeps the push and the flow readings apart.",
+      "See why a push reading and flow reading tell different things."
+    ],
+    [
+      "Pipe materials",
+      "Two pipe labels list different uses for the same size.",
+      "A match from the stated use to the pipe on the plan.",
+      "Avoid picking a pipe from size alone."
+    ],
+    [
+      "Pipe sizing",
+      "A sink plan lists pipe sizes on both sides of a room.",
+      "A list of sizes for the parts the plan calls for.",
+      "Give the crew the part size the plan shows."
+    ],
+    [
+      "Fitting vocabulary",
+      "A paper run needs a turn and an end.",
+      "A sketch with the elbow and the cap in the right spots.",
+      "Name each fitting by the job it does."
+    ],
+    [
+      "Reading layouts",
+      "A crew wants to know where a line on the plan ends.",
+      "A route traced from its start to the room it serves.",
+      "Use the plan key to trace a line before the crew acts."
+    ],
+    [
+      "Valves and isolation",
+      "A map has two valves by a sink and a hall.",
+      "A note for the lead that names the valve and its listed area.",
+      "Find which part a valve may serve before a real job."
+    ],
+    [
+      "Drainage concepts",
+      "A drain plan shows a long run with an arrow and slope notes.",
+      "A mark for the flow arrow and the listed slope.",
+      "Read which way the drain is meant to move water."
+    ],
+    [
+      "Venting concepts",
+      "A drawing shows two lines near a sink. One carries air.",
+      "Two traced lines labeled vent and drain.",
+      "Tell the air path from the waste path."
+    ],
+    [
+      "Trap seals",
+      "A diagram shows a bend with water under a sink.",
+      "A mark at the water seal in the trap.",
+      "See where the seal helps block gas from the drain."
+    ],
+    [
+      "Leak documentation",
+      "Water shows up near a sink after the room opens.",
+      "A leak note with the time, room, and wet spot.",
+      "Give the next worker a fact they can find."
+    ],
+    [
+      "Cross-connection awareness",
+      "A plan shows a hose that could reach a tank of dirty water.",
+      "A marked risk spot for a trained worker to check.",
+      "Help keep a clean line away from dirty water."
+    ],
+    [
+      "Fixture specifications",
+      "A sink on an order form may not fit the space on the plan.",
+      "A note with the listed space and hook-up size.",
+      "Check the match before buying a part."
+    ],
+    [
+      "Estimating and inventory",
+      "A crew lead asks how many tees the sample layout calls for.",
+      "A parts list with pipe lengths and fitting counts.",
+      "Count from the plan rather than from memory."
+    ],
+    [
+      "Plumbing career pathway",
+      "You want a plumbing job and see two routes near you.",
+      "The next step and contact for each route.",
+      "Know where to check the rules for training."
+    ]
+  ],
+  "hvac-foundations": [
+    [
+      "Service safety boundaries",
+      "A tenant says the thermostat is off and asks you to open the unit.",
+      "A note to the lead that lists the off setting and the need for a safety check.",
+      "Get a trained safety check before going near the unit."
+    ],
+    [
+      "Heat transfer",
+      "A room feels cold near a pane of glass on a winter day.",
+      "A sketch that marks the warm and cool sides.",
+      "Use a heat path to explain what may be going on."
+    ],
+    [
+      "Refrigeration cycle",
+      "A training plan shows a cool room and a fan outside.",
+      "Arrows for where heat goes in and where it comes out.",
+      "Trace heat as it moves through the plan."
+    ],
+    [
+      "Heating systems",
+      "Two sample units have labels that list a different heat source.",
+      "A short note with the fuel or power source for each.",
+      "Use a label to tell the two heat types apart."
+    ],
+    [
+      "Airflow basics",
+      "A chair blocks a grille on the plan for a room.",
+      "A note for the lead with the blocked spot marked.",
+      "Report what may block the air before you guess the cause."
+    ],
+    [
+      "Filtration",
+      "A new filter looks like the old one but carries a different size.",
+      "A check card with the label size and the maker list.",
+      "Catch a filter that does not fit the unit plan."
+    ],
+    [
+      "Thermostat concepts",
+      "The room reads 77, and a sample set point shows 72.",
+      "A note with both readings and the mode on the screen.",
+      "Read the mode and set point before you explain a call for air."
+    ],
+    [
+      "Ductwork vocabulary",
+      "A shop plan labels one path to a room and one back from it.",
+      "A sketch with supply and return air marked.",
+      "Tell where the air goes and how it gets back."
+    ],
+    [
+      "Insulation and air sealing",
+      "A room sketch shows a thin wall spot and a gap by a door.",
+      "Two marks naming the thin spot and the air leak.",
+      "Tell a heat loss spot from a gap where air can pass."
+    ],
+    [
+      "Humidity and condensation",
+      "A cold pipe is wet near a warm room with damp air.",
+      "A note with the cold spot and when the drops form.",
+      "Tie the sign to what you saw before you report it."
+    ],
+    [
+      "Refrigerant responsibility",
+      "A mock unit has a label for the fluid in its cooling loop.",
+      "A copy of the fluid name for the trained lead.",
+      "Give the lead the label facts without handling the fluid."
+    ],
+    [
+      "Reading service labels",
+      "A work order needs the unit model, but two labels look alike.",
+      "A note with the exact model and serial from the right label.",
+      "Give the tech the facts needed to find the right unit."
+    ],
+    [
+      "Preventive maintenance records",
+      "A shift log has a filter check with no date.",
+      "An entry that names what was done, when, and what is due.",
+      "Give the next shift a record it can use."
+    ],
+    [
+      "Customer communication",
+      "A tenant asks when help will come after the crew finds a delay.",
+      "A short note with what is known and when you will call back.",
+      "Set a time for an update the crew can keep."
+    ],
+    [
+      "HVAC career preparation",
+      "You want to learn air and heat work and find two programs.",
+      "A list of class time, job time, and a local contact.",
+      "Pick a route you can check with a real trainer."
+    ]
+  ],
+  "painting-drywall": [
+    [
+      "Surface assessment",
+      "A brown wall mark is back a week after it was painted.",
+      "A note with the stain and a request to check for water.",
+      "Find the cause before you cover the mark again."
+    ],
+    [
+      "Product labels",
+      "Two cans give different rules for fresh air and dry time.",
+      "A label note with the prep, wait, and cleanup for one can.",
+      "Use the rules for the exact product you have."
+    ],
+    [
+      "Containment and protection",
+      "A dust sheet covers part of a door path on a room plan.",
+      "A sketch that protects the floor and leaves the door clear.",
+      "Keep dust and drops out of places that need to stay clear."
+    ],
+    [
+      "Drywall components",
+      "A sample wall photo shows a panel edge and a screw head.",
+      "A drawing with the seam, screw, and panel named.",
+      "Tell the wall parts apart before you plan the finish."
+    ],
+    [
+      "Measuring surfaces",
+      "One of two walls has a gap for a door.",
+      "A wall sketch with height, width, and the door marked.",
+      "Get the size you need for a good estimate."
+    ],
+    [
+      "Joint finishing stages",
+      "A wall joint has tape and needs more work after it dries.",
+      "A paper list of coats and dry checks in order.",
+      "See what must happen before the next coat goes on."
+    ],
+    [
+      "Surface preparation",
+      "Old paint peels around a small hole on a sample wall.",
+      "A list of loose paint, dust, and spots that need a fix.",
+      "Plan a clean and sound base for the coat."
+    ],
+    [
+      "Primer purpose",
+      "Two primer labels list a bare wall and a stained wall.",
+      "A note matching the label to the wall on the job sheet.",
+      "Pick prep that fits the wall and top coat."
+    ],
+    [
+      "Application tools",
+      "One task is a wide wall. The other is a thin trim edge.",
+      "A tool note with a roller for one task and a brush for the other.",
+      "Choose a tool for the shape and finish you need."
+    ],
+    [
+      "Coverage estimates",
+      "A job needs two coats and the can lists space for one coat.",
+      "A count that shows the wall size and both coats.",
+      "Plan enough product for the full job."
+    ],
+    [
+      "Drying versus curing",
+      "A coat feels dry when the wall is due to get heavy use.",
+      "A note with the touch-dry and full cure times from the label.",
+      "Check how long to wait before the finish takes wear."
+    ],
+    [
+      "Recognizing finish defects",
+      "A ridge shows under a new finish near one wall seam.",
+      "A photo note with the spot, shape, and time it showed up.",
+      "Describe the flaw before you name the cause."
+    ],
+    [
+      "Moisture warning signs",
+      "A wet mark near the floor got wider after rain.",
+      "A report with the edge of the mark and the date it grew.",
+      "Flag water that may still be getting in."
+    ],
+    [
+      "Cleanup planning",
+      "A project leaves a partly used can and dusty sheets.",
+      "A cleanup list with the label rules for waste.",
+      "Plan the right way to handle what's left."
+    ],
+    [
+      "Finishing portfolio",
+      "You want to show a hiring lead the work you did in class.",
+      "Prep photos, the finish name, and one final check.",
+      "Show how you checked the result."
+    ]
+  ],
+  "masonry-fundamentals": [
+    [
+      "Masonry materials",
+      "A wall drawing shows blocks, joints, and a space to fill.",
+      "A sketch with the mortar, grout, and wall parts named.",
+      "Match each mix to the job it does."
+    ],
+    [
+      "Site preparation concepts",
+      "Water can reach the low end of a sample base plan.",
+      "A map with the low spot and the point to ask the lead about.",
+      "See where the base may need a check before work."
+    ],
+    [
+      "Measurement and layout",
+      "A corner mark is too far from the line on a paper plan.",
+      "A layout sketch with the corner and wall line checked.",
+      "Catch a shift before the wall line gets set."
+    ],
+    [
+      "Mortar vocabulary",
+      "Two mortar bags have a different type on the label.",
+      "A note of the type the job plan calls for.",
+      "Use the mix listed for that job."
+    ],
+    [
+      "Bond patterns",
+      "The first row of blocks has joints that line up with the next row.",
+      "A row sketch with joints offset as shown on the plan.",
+      "See if the rows match the bond shape in the plan."
+    ],
+    [
+      "Level and plumb",
+      "A training wall looks flat on top but tips at the side.",
+      "Two marks for the level and plumb checks.",
+      "Check the wall in both ways."
+    ],
+    [
+      "Tool identification",
+      "A crew asks what helps it keep a long row straight.",
+      "A tool card that links the line to the row check.",
+      "Match a tool to the task it can do."
+    ],
+    [
+      "Joint profiles",
+      "Two drawings show a round joint and one set back from the face.",
+      "A sketch that names the shape shown on the work plan.",
+      "Check that the joint shape fits the sample."
+    ],
+    [
+      "Concrete basics",
+      "A mix bag lists cement and bits of stone.",
+      "A label note that separates the mix parts from their use.",
+      "Know what is in the mix before you ask to change it."
+    ],
+    [
+      "Curing concepts",
+      "A class plan calls for new work to be covered for a set time.",
+      "A cure note with the cover and the length of time.",
+      "Check what the new mix needs as it gains strength."
+    ],
+    [
+      "Moisture and movement",
+      "A thin crack shows near a joint after the weather changes.",
+      "A record of the crack and its place by the joint.",
+      "Let the lead find the cause from facts."
+    ],
+    [
+      "Quantity estimates",
+      "A short row on the plan has space for a cut block.",
+      "A count of blocks, gaps, cuts, and waste.",
+      "Plan the number of units from the real row size."
+    ],
+    [
+      "Material handling",
+      "A heavy load must move past a door that opens into the route.",
+      "A sketch with a clear path and a place to set it down.",
+      "Give the crew a safe route to check."
+    ],
+    [
+      "Quality documentation",
+      "A lead wants to see where a wall check did not pass.",
+      "A dated note with the spot and the size that was read.",
+      "Make the check easy for the next worker to find."
+    ],
+    [
+      "Masonry career pathway",
+      "A helper job asks for training you have not taken yet.",
+      "Two programs and the first step to apply to each.",
+      "Find a way to start learning with a crew."
+    ]
+  ],
+  "welding-foundations": [
+    [
+      "Training boundaries",
+      "A class sheet shows a job that could bring heat, sparks, and fumes.",
+      "A paper list of risks and the trained lead to ask.",
+      "Find who can clear the work before real gear is set up."
+    ],
+    [
+      "Process vocabulary",
+      "Two practice sheets show different ways to join metal.",
+      "A match of each process name to its sheet.",
+      "Use the approved process name for the job."
+    ],
+    [
+      "Base metals",
+      "A sample bar has no label for the type of metal.",
+      "A note asking the trainer to check the bar type.",
+      "Keep a guess about the metal out of the job plan."
+    ],
+    [
+      "Joint types",
+      "Two parts meet at the edge on one sketch and cross on the other.",
+      "Two joint names with the way each pair meets.",
+      "Tell joint types apart before a weld is planned."
+    ],
+    [
+      "Weld symbols",
+      "A weld mark points to one side of a joint on a plan.",
+      "A copy of the arrow and the side the key shows.",
+      "Read the weld mark with the key and full note."
+    ],
+    [
+      "Protective equipment",
+      "A shop photo shows a cracked shield next to gloves.",
+      "A gear list that flags the broken shield.",
+      "Keep damaged gear out of use."
+    ],
+    [
+      "Ventilation awareness",
+      "A sample work area has walls on three sides and poor air flow.",
+      "A report to the lead about the spot where fumes may build.",
+      "Flag an air concern before a real task starts."
+    ],
+    [
+      "Fire prevention",
+      "A paper job shows sparks near cardboard and loose rags.",
+      "A mark at the things that could burn and a question for the lead.",
+      "Find what might catch fire near the job."
+    ],
+    [
+      "Electrical awareness",
+      "A photo shows a damaged lead beside weld gear.",
+      "A note to keep the gear out of use and tell the lead.",
+      "Keep a shock risk from reaching a worker."
+    ],
+    [
+      "Preparation concepts",
+      "Two practice parts show dirt and a wide gap at the joint.",
+      "A prep note that flags the fit and dirt for a check.",
+      "Get the work ready before a trained weld starts."
+    ],
+    [
+      "Parameters and procedures",
+      "A job sheet gives a range of settings for a certain weld.",
+      "A copy of the allowed range and job sheet name.",
+      "Use a checked plan instead of a guess at the settings."
+    ],
+    [
+      "Defect recognition",
+      "A paper image shows a hole on one edge of a weld.",
+      "A marked spot and a short note for the inspector.",
+      "Record a sign without calling the weld good or bad."
+    ],
+    [
+      "Inspection records",
+      "A check sheet gives the result but no joint number.",
+      "A dated record with the joint ID and what needs a check.",
+      "Let the next person find the same weld."
+    ],
+    [
+      "Certification pathways",
+      "A job ad names a test for one weld type and position.",
+      "Two test names and the work each one covers.",
+      "Check which test fits the job you want."
+    ],
+    [
+      "Career portfolio",
+      "A trainer asks what you can show from a class project.",
+      "A plan, a record of what you tried, and one check.",
+      "Show what you can do with a trainer and what comes next."
+    ]
+  ],
+  "cdl-preparation": [
+    [
+      "CDL classes and career routes",
+      "A job ad lists a tractor, trailer, and a kind of load.",
+      "A note with the vehicle type and a question for the state guide.",
+      "Match the license to the truck and the work."
+    ],
+    [
+      "Commercial learner permit preparation",
+      "You plan to ask for a permit on your day off.",
+      "A list of papers and tests from the current manual.",
+      "Know what to bring before you go."
+    ],
+    [
+      "Entry-level driver training",
+      "You find two driving schools but only one shows its training status.",
+      "A note of the listed provider and the skill you need.",
+      "Check what training counts before you pay."
+    ],
+    [
+      "Vehicle inspection awareness",
+      "The illustration shows a damaged tire and an unsecured item.",
+      "A note with both findings to give the person in charge.",
+      "Report what needs review before anyone calls the truck ready."
+    ],
+    [
+      "Controls and backing concepts",
+      "A paper lot has a tight turn behind two parked cars.",
+      "A sketch with room to turn and where a trainer may help.",
+      "Plan for blind spots in a safe class task."
+    ],
+    [
+      "Seeing and communicating",
+      "A mirror view in a drawing hides one side of a lane.",
+      "A note of what the driver can see and where help is needed.",
+      "Know when you do not have a clear view."
+    ],
+    [
+      "Speed and space management",
+      "Two trucks in a rain case leave different gaps.",
+      "A marked gap with more time to react on the slick road.",
+      "See why more room can give more time."
+    ],
+    [
+      "Road weather and terrain",
+      "A sample route has a steep hill and a forecast for ice.",
+      "A note on the two road risks to ask a trainer about.",
+      "Plan for road changes before setting out."
+    ],
+    [
+      "Air brake fundamentals",
+      "A training diagram shows an air gauge and a warning light.",
+      "A labeled copy of the gauge and warning sign.",
+      "Find which signs to read with the current manual."
+    ],
+    [
+      "Combination vehicle fundamentals",
+      "A drawing shows a tractor and a link to its trailer.",
+      "A paper label for the points a trainer will show you.",
+      "Know what the parts are before real practice."
+    ],
+    [
+      "Cargo and securement awareness",
+      "A box can move from side to side in a cargo drawing.",
+      "A report of the loose box and where it sits.",
+      "Catch a load issue before the trip starts."
+    ],
+    [
+      "Hazards and emergency planning",
+      "A truck in a paper trip plan cannot move from the planned stop.",
+      "A call plan with a safe stop and the right contact.",
+      "Know who can help if the truck or road is unsafe."
+    ],
+    [
+      "Fatigue and driver readiness",
+      "A sample driver feels tired and keeps missing signs.",
+      "A safe stop and a note on who the driver needs to call.",
+      "Act before fatigue makes the route less safe."
+    ],
+    [
+      "Hours of service and records",
+      "A sample log has time blocks for driving and other work.",
+      "A marked log with the two kinds of on-duty time.",
+      "Check which hours count for the rules of the job."
+    ],
+    [
+      "Skills training and career action plan",
+      "You have a permit goal but have not set dates for class.",
+      "A plan with the school, next date, and what it costs.",
+      "Tie the next training step to the job you want."
+    ]
+  ],
+  "facilities-maintenance": [
+    [
+      "Maintenance roles",
+      "A floor needs a sweep and a panel is making a sound.",
+      "A list that sends the panel to a trained worker.",
+      "Send each job to a person who can do it safely."
+    ],
+    [
+      "Inspection versus diagnosis",
+      "A wet spot shows up by a room door after lunch.",
+      "A work note with the first place and time you saw it.",
+      "Give the lead facts before naming a cause."
+    ],
+    [
+      "Work-order intake",
+      "A call about a leak gives no room number or contact.",
+      "A work order with room, issue, and a name to call.",
+      "Help the crew find the place and ask about it."
+    ],
+    [
+      "Prioritizing requests",
+      "One call is for a light smell near a panel. One asks for paint.",
+      "A list with the safety issue first and a call for the lead.",
+      "Give urgent work to the right person first."
+    ],
+    [
+      "Tool accountability",
+      "A cart goes back to the tool room with one tool gone.",
+      "A log with the tool number and who checked it out.",
+      "Let the lead trace a lost or broken item."
+    ],
+    [
+      "Routine observations",
+      "A hall light stays dark on two walks this week.",
+      "A record of the same place and time on both walks.",
+      "Spot a change the next worker can check."
+    ],
+    [
+      "Preventive schedules",
+      "A filter check was due last week but has no mark in the log.",
+      "A date to flag and a list of other tasks due soon.",
+      "Help the team find checks before they are missed."
+    ],
+    [
+      "Energy awareness",
+      "Lights stay on after close in two empty rooms.",
+      "A note of the rooms and hours when the lights were on.",
+      "Give the team facts to check when power use rises."
+    ],
+    [
+      "Water conservation",
+      "A faucet drips each time you walk past the room.",
+      "A short report with the room and when drips were seen.",
+      "Help the lead find and check a leak."
+    ],
+    [
+      "Cleaning compatibility",
+      "A new product label does not list the floor the crew plans to clean.",
+      "A note asking about the floor type and allowed product.",
+      "Keep a cleaner from being used on the wrong surface."
+    ],
+    [
+      "Access and emergency routes",
+      "A cart blocks the way out on a building plan.",
+      "A marked exit and a report to the lead.",
+      "Help keep an exit easy to reach."
+    ],
+    [
+      "Contractor coordination",
+      "A contractor arrives for one room but asks to work in two.",
+      "A check-in note with the approved room and lead to ask.",
+      "Know who can clear extra work before it starts."
+    ],
+    [
+      "Repair documentation",
+      "A room got a new door piece, and its latch still sticks.",
+      "A repair note with the work done and the open issue.",
+      "Give the next worker a result they can check."
+    ],
+    [
+      "Occupant communication",
+      "A work crew needs to close a hall at lunch time.",
+      "A short notice with the place, time, and who can help.",
+      "Tell people how work will affect their space."
+    ],
+    [
+      "Career readiness",
+      "A job asks for a sample of work you can do as a new hire.",
+      "A sample work order and one risk note with the training still needed.",
+      "Show your skill and know when to ask a trained worker."
+    ]
+  ],
+  "digital-literacy": [
+    [
+      "Device vocabulary",
+      "A new hire opens a desk phone guide on a shared laptop.",
+      "A note naming the device, the app, and the guide file.",
+      "Tell which part holds the work you need."
+    ],
+    [
+      "Operating systems",
+      "A work app asks for a certain version of the system.",
+      "A note of the device system and the app's listed needs.",
+      "Check that an app fits the device before you add it."
+    ],
+    [
+      "Keyboard and touch skills",
+      "You need the same line of text in two work notes.",
+      "A sample line shown in both places after a copy.",
+      "Keep the source line when you use it again."
+    ],
+    [
+      "Files and folders",
+      "You need to find a pay note among a stack of work files.",
+      "Two folders with clear names and the right file in each.",
+      "Find a file again without hunting for it."
+    ],
+    [
+      "Saving and backups",
+      "You want a spare copy of a work form before you change it.",
+      "A second copy that opens from its own safe spot.",
+      "Get the work back if the first file is lost."
+    ],
+    [
+      "Browser basics",
+      "A text tells you to sign in at a site you do not know.",
+      "A browser check that starts from the site name you trust.",
+      "Check where you are before you add private data."
+    ],
+    [
+      "Downloads and uploads",
+      "A job form asks you to send a file from your device.",
+      "A note with the file name and the place it will go.",
+      "Know which way a file moves before you share it."
+    ],
+    [
+      "Account recovery",
+      "You forgot the sign-in for your own work practice account.",
+      "A list of help steps from the service's own site.",
+      "Find a safe way back to your own account."
+    ],
+    [
+      "Password management",
+      "You use the same pass code on several sample accounts.",
+      "A plan for unique codes and a safe place to keep them.",
+      "Limit how far a leak can spread."
+    ],
+    [
+      "Accessibility tools",
+      "The small text makes a phone guide hard to read.",
+      "A view with larger text and the next button still easy to find.",
+      "Make a device easier to use for that task."
+    ],
+    [
+      "Storage awareness",
+      "A device says there is no room to save a slide deck.",
+      "A short list of which files take up the most room.",
+      "Know what takes up space before clearing a file."
+    ],
+    [
+      "Updates and restarts",
+      "An update request comes up while a draft is open.",
+      "A saved draft and a note on the update status after restart.",
+      "Keep your work safe when a device needs a restart."
+    ],
+    [
+      "Troubleshooting basics",
+      "A headset goes quiet while other work sounds play.",
+      "A note of one safe test and what changed.",
+      "Use one test to learn where a problem may start."
+    ],
+    [
+      "Digital service forms",
+      "A sample job site form asks for dates and a way to reach you.",
+      "A checked sample form and its receipt with made-up details.",
+      "Catch a form error before you send it."
+    ],
+    [
+      "Digital confidence plan",
+      "You want to be able to find and share a work file by next week.",
+      "A short practice plan with one file task and a date.",
+      "Build skill with a task you can try again."
+    ]
+  ],
+  "email-communication": [
+    [
+      "Email anatomy",
+      "A work note needs a team lead to act and a peer to stay in the loop.",
+      "An address list that puts the lead in To and the peer in Cc.",
+      "Send the request to those who need to act."
+    ],
+    [
+      "Clear subject lines",
+      "A trainer needs your reply about a class date by Friday.",
+      "A subject line with the class and the date to reply.",
+      "Help the reader spot what the note needs."
+    ],
+    [
+      "Purpose-first writing",
+      "A desk phone is down and you need the help desk to call you.",
+      "A short email with the request in the first line.",
+      "Help the reader find the main ask fast."
+    ],
+    [
+      "Tone and respect",
+      "A work reply sounds sharp after a shift change.",
+      "A calm line that asks for the new shift time.",
+      "Make it easier to hear what you need."
+    ],
+    [
+      "Attachment checks",
+      "You need to send the new desk phone guide to a class.",
+      "A draft with the right guide file checked by name.",
+      "Give the class a copy they can open."
+    ],
+    [
+      "Links and phishing",
+      "An email asks you to reset a pass code through a short link.",
+      "A plan to check the request from a site you know.",
+      "Keep sign-in data away from a fake page."
+    ],
+    [
+      "Calendar invitations",
+      "A remote class has staff in two time zones.",
+      "A meeting invite with time zone, goal, and join link.",
+      "Give the whole group the same start time."
+    ],
+    [
+      "Reply and reply-all",
+      "A team note asks you alone to check a date.",
+      "A reply with only the person who needs the answer on it.",
+      "Keep the answer from going to more people than needed."
+    ],
+    [
+      "Follow-up messages",
+      "You sent a job email and have not heard back.",
+      "A brief follow-up that names when you last wrote.",
+      "Ask for an update in a calm way."
+    ],
+    [
+      "Message organization",
+      "A work inbox has three notes that still need action.",
+      "A folder or tag and one note found with it.",
+      "Keep open work easy to find."
+    ],
+    [
+      "Response commitments",
+      "A peer asks when you can send a new class note.",
+      "A reply with a date you can meet and a way to update them.",
+      "Set a time for a reply that you can keep."
+    ],
+    [
+      "Video meeting readiness",
+      "Your team will join a web call from new desks.",
+      "A short mic, sound, and link test with a back-up plan.",
+      "Catch a meeting problem before the call."
+    ],
+    [
+      "Communicating a problem",
+      "A caller hears a busy tone each time they dial one desk.",
+      "A report with the number used, time, effect, and the help needed.",
+      "Give support enough facts to start a check."
+    ],
+    [
+      "Professional signatures",
+      "A new worker needs a way for peers to reach them by email.",
+      "A sign-off with name, role, and work contact.",
+      "Share just the details a reader needs."
+    ],
+    [
+      "Communication portfolio",
+      "A hiring team asks for examples of work notes you can write.",
+      "A sample request, invite, and follow-up with made-up names.",
+      "Show how you write while keeping private details safe."
+    ]
+  ],
+  "office-documents": [
+    [
+      "Choosing a format",
+      "A team needs a short desk phone guide and a list of phone lines.",
+      "A document for the guide and a sheet for the line list.",
+      "Pick a file type that fits what the reader needs to do."
+    ],
+    [
+      "Document structure",
+      "A class guide has six long parts with no headings.",
+      "A guide with a title and clear headings in order.",
+      "Help a reader find a step on the page."
+    ],
+    [
+      "Formatting consistency",
+      "One class guide has six headings of different sizes at the same level.",
+      "A page with one shared style at that level.",
+      "Keep the page easy to scan."
+    ],
+    [
+      "Tables for information",
+      "A team wants to compare dates for three class sites.",
+      "A short table with goals, sites, and dates under clear labels.",
+      "Make side-by-side facts easy to read."
+    ],
+    [
+      "Reviewing documents",
+      "Two peers send back edits and notes on a training guide.",
+      "A shared copy checked for open notes and edits.",
+      "Know what the reader will see in the copy."
+    ],
+    [
+      "Spreadsheet cells",
+      "A signup sheet needs a date to go in B3.",
+      "A marked cell at column B and row three.",
+      "Put a fact in the right box."
+    ],
+    [
+      "Basic formulas",
+      "A work sheet needs to add the cost of three items.",
+      "A sum formula checked against a small hand count.",
+      "See if the formula used the right cells."
+    ],
+    [
+      "Sorting and filters",
+      "A shift sheet needs to show just open requests in date order.",
+      "A sorted and filtered sheet with each row still whole.",
+      "See the rows you need without mixing up their facts."
+    ],
+    [
+      "Readable charts",
+      "The class lead wants to compare the number of people at three sites.",
+      "A bar chart with a title, labels, and units.",
+      "Help the reader see the size of each group."
+    ],
+    [
+      "Presentation outlines",
+      "You have five minutes to show how to put a call on hold.",
+      "A talk plan with a start, the demo, and a chance to try it.",
+      "Give a short talk steps the learner can follow."
+    ],
+    [
+      "Slide readability",
+      "A slide for new staff is full of small text.",
+      "A slide with one main point in large text.",
+      "Help the room read while you talk."
+    ],
+    [
+      "Speaker notes",
+      "A slide has too many step notes for the person who will talk.",
+      "A short slide with more detail in speaker notes.",
+      "Keep the talk cues where the speaker can find them."
+    ],
+    [
+      "Exporting and sharing",
+      "A PDF of a class form is ready to share.",
+      "A PDF that was opened and checked for page order and links.",
+      "Catch a problem in the copy others will see."
+    ],
+    [
+      "Version control habits",
+      "Two guides are called Final, but one was cleared last week.",
+      "A file name with a date and the agreed status.",
+      "Help the team find the right version."
+    ],
+    [
+      "Workplace project",
+      "A new work team needs a guide they can use on day one.",
+      "A short aid and a note from a test with a reader.",
+      "Show that the file helps a person do a task."
+    ]
+  ],
+  "it-support": [
+    [
+      "Support roles",
+      "A user asks you to change a phone setting you cannot edit.",
+      "A ticket sent to the person with the right access.",
+      "Move the request to someone who can act."
+    ],
+    [
+      "Ticket quality",
+      "Calls to a front desk phone fail after lunch, but other desks work.",
+      "A ticket with the time, device, caller steps, and scope.",
+      "Give the next person enough facts to keep working."
+    ],
+    [
+      "Reproducing issues",
+      "A report says a phone loses sound when a call is moved.",
+      "A safe test log that shows when the sound drops.",
+      "See if the same steps lead to the same issue."
+    ],
+    [
+      "Change one variable",
+      "A test phone has both a sound setting and a loose headset plug in play.",
+      "A log of one change, its result, and what was put back.",
+      "See which change had an effect."
+    ],
+    [
+      "Hardware basics",
+      "A user says a dock is bad and wants a new one.",
+      "A note that names the cable, port, and device model.",
+      "Check what piece is in use before you ask for a new one."
+    ],
+    [
+      "Software installation",
+      "A caller asks you to install a tool from a link in a chat.",
+      "A check of the approved app, source, and device.",
+      "Keep unapproved apps off a work device."
+    ],
+    [
+      "User accounts",
+      "A person asks for a role that can edit more settings.",
+      "A request with the user, role, and person who can approve it.",
+      "Give the right person the facts to decide on access."
+    ],
+    [
+      "Network symptoms",
+      "One desk phone cannot reach the service, but others can.",
+      "A note with who is down and what still works.",
+      "Find the size of the issue before you pick a test."
+    ],
+    [
+      "Printer troubleshooting",
+      "A print job went to the wrong floor on the work site.",
+      "A note with the selected printer and the test page result.",
+      "Check where the job went before changing the printer."
+    ],
+    [
+      "Remote support consent",
+      "A user asks for help while a private form is on screen.",
+      "A brief request to share only what is needed for the task.",
+      "Get permission and keep private facts out of view."
+    ],
+    [
+      "Data handling",
+      "A support ticket draft includes a client's name and private file.",
+      "A clean ticket with the key issue and only approved details.",
+      "Give support the facts it needs while guarding private data."
+    ],
+    [
+      "Escalation decisions",
+      "A fault is beyond the rights that come with your support role.",
+      "A handoff with the tests tried and what help is needed.",
+      "Let the next team start where your work ended."
+    ],
+    [
+      "Knowledge articles",
+      "New staff ask how to find the call list on a desk phone.",
+      "A short guide with steps tried by a second person.",
+      "Help a new user follow the same steps on their own."
+    ],
+    [
+      "Service confirmation",
+      "A phone call was fixed but the user still needs to try the transfer.",
+      "A close note after the user tries the same task again.",
+      "See if the real work task now runs as planned."
+    ],
+    [
+      "Support portfolio",
+      "A hiring lead wants to see how you test and log a fix.",
+      "A clean practice ticket with a test, result, and handoff.",
+      "Show the steps you took and why."
+    ]
+  ],
+  "networking-fundamentals": [
+    [
+      "Network purpose",
+      "A desk phone needs to reach a shared call service.",
+      "A map from the phone to the service with links marked.",
+      "See how a device sends data to a service."
+    ],
+    [
+      "Switches and routers",
+      "A small office uses one box for local desks and one to reach outside.",
+      "A map with the switch and router named by their roles.",
+      "Tell a local link from a link between networks."
+    ],
+    [
+      "IP addresses",
+      "A test device list has an address with one wrong digit.",
+      "A map note with the whole device address checked.",
+      "Make sure data is meant to go to the right place."
+    ],
+    [
+      "Private and public addresses",
+      "A work map shows one inside address and a router to the web.",
+      "A mark on the address meant for use inside the site.",
+      "Tell an inside address from public access."
+    ],
+    [
+      "DHCP concepts",
+      "A desk phone joins a test network and is given an address.",
+      "A paper track of the address request and the service that gave it.",
+      "See how a device can get its settings."
+    ],
+    [
+      "DNS concepts",
+      "A practice site name fails but the listed address still works.",
+      "A note of the name check and the address check.",
+      "Tell a name problem from a problem reaching the service."
+    ],
+    [
+      "Ports and services",
+      "A test device runs two kinds of services.",
+      "A sample list matching each service to its allowed port.",
+      "Read which service a rule or test refers to."
+    ],
+    [
+      "Wi-Fi conditions",
+      "A call works near the door but drops behind a thick wall.",
+      "Two signal notes for the two spots, with one change tested.",
+      "See where signal strength may affect a call."
+    ],
+    [
+      "Cables and links",
+      "One map link has a loose cord and no light.",
+      "A note of the cable, port, and which light changed.",
+      "Start with the link you can see."
+    ],
+    [
+      "Latency and bandwidth",
+      "A voice call has long gaps. A file takes a long time to copy.",
+      "A chart that names the wait and the data rate.",
+      "Tell a wait apart from how much data can move."
+    ],
+    [
+      "Firewall purpose",
+      "A sample rule allows one work task but blocks another.",
+      "A note on who sends data, which way, and to which service.",
+      "Explain what traffic the rule covers."
+    ],
+    [
+      "Network segmentation",
+      "Guests can reach the web but should not reach staff files.",
+      "A map with guest and staff groups and allowed paths.",
+      "See which groups can talk and which paths should stay closed."
+    ],
+    [
+      "Troubleshooting sequence",
+      "Phones fail in one room while other rooms can still make calls.",
+      "A test log of the first link that failed and the time.",
+      "Find one part of the path to check first."
+    ],
+    [
+      "Network documentation",
+      "A map has the old name of a switch that was just changed.",
+      "An updated practice map with date and no private codes.",
+      "Keep the next worker on the approved map."
+    ],
+    [
+      "Career learning plan",
+      "You want to show a new network skill in a job talk.",
+      "One safe lab task, its test result, and a coach to ask.",
+      "Show a real skill you can check on practice gear."
+    ]
+  ],
+  "cybersecurity-basics": [
+    [
+      "Security goals",
+      "Someone sees a work file meant for a small team.",
+      "A note matching the event to keeping data private.",
+      "Name the goal a security issue hurts."
+    ],
+    [
+      "Threats and vulnerabilities",
+      "A work tablet can be left open near the front desk.",
+      "A paper risk note with one safe way to block access.",
+      "Tell what could go wrong and what makes it easy."
+    ],
+    [
+      "Unique passwords",
+      "A practice user reuses the same code on three sites.",
+      "A plan to keep a unique code for each site.",
+      "Keep one leak from putting all accounts at risk."
+    ],
+    [
+      "Multi-factor authentication",
+      "A sign-in prompt shows up when you did not try to log in.",
+      "A plan to turn down the prompt and tell the right team.",
+      "Spot a sign-in request you did not start."
+    ],
+    [
+      "Phishing clues",
+      "A note says your pay will stop unless you click now.",
+      "A check with payroll through a known contact.",
+      "Slow down when a note tries to rush you."
+    ],
+    [
+      "Software updates",
+      "A shared work device shows an update from the maker.",
+      "An approved update plan and a note of the install result.",
+      "Check that a known fix made it onto the device."
+    ],
+    [
+      "Device locks",
+      "A front desk worker steps away while a file is open.",
+      "A practice test that shows a sign-in is needed on return.",
+      "Keep a shared workspace screen safe when you leave."
+    ],
+    [
+      "Least privilege",
+      "A peer asks to edit a file but only needs to read it.",
+      "A share setting that gives view access to that person.",
+      "Give each person the access their task needs."
+    ],
+    [
+      "Safe sharing",
+      "A link made for one team can be opened by anyone with it.",
+      "A new share list with the right names and rights.",
+      "Know who can open or change the file."
+    ],
+    [
+      "Backups and recovery",
+      "A sample work file was lost and there is a spare copy.",
+      "A practice restore that proves the copy opens.",
+      "Check you can get the file back when you need it."
+    ],
+    [
+      "Scam payments",
+      "A message asks staff to send money to a new account today.",
+      "A note of a check made through a known phone number.",
+      "Catch a false change before money is sent."
+    ],
+    [
+      "Public networks",
+      "A public site shows two guest networks with close names.",
+      "A check with staff and a plan for private work tasks.",
+      "Join the intended network and guard private tasks."
+    ],
+    [
+      "Incident reporting",
+      "A device shows a sign that work data may have been shared.",
+      "A short report with time, device, and visible signs.",
+      "Help the right team act without spreading private facts."
+    ],
+    [
+      "Social engineering",
+      "A caller claims to be a lead and asks you to skip the ID check.",
+      "A reply that follows the usual check and notes the pressure.",
+      "Use the same check when someone tries to rush it."
+    ],
+    [
+      "Security habits plan",
+      "A worker wants one useful check to add to the weekly plan.",
+      "A dated plan to check shared links each Friday.",
+      "Turn safe choices into a habit you can review."
+    ]
+  ],
+  "web-design": [
+    [
+      "Audience and purpose",
+      "A home page has five buttons but the reader needs to find class times.",
+      "One goal and one main link placed near the top.",
+      "Help the reader find the task they came for."
+    ],
+    [
+      "Page structure",
+      "A site plan has a link list but no clear main heading.",
+      "A page sketch with the title, sections, and links in order.",
+      "Make the page easy to scan and follow."
+    ],
+    [
+      "Links and navigation",
+      "A page asks users to click “here” with no hint of where it goes.",
+      "A link label that names the signup page it opens.",
+      "Help readers know where the link will take them."
+    ],
+    [
+      "Images and alternatives",
+      "A photo shows a store door used to meet a class group.",
+      "Short alt text that names the door and why it matters.",
+      "Pass on the image's main point to more readers."
+    ],
+    [
+      "CSS selectors",
+      "One style rule turns all the links dark when only one should change.",
+      "A style check that marks the right class name.",
+      "Change the right page part without changing the rest."
+    ],
+    [
+      "Spacing and hierarchy",
+      "A signup form puts the next label too far from its box.",
+      "A sketch that groups a label with the field it names.",
+      "Make it clear which items go together."
+    ],
+    [
+      "Responsive layouts",
+      "A button fits on a wide screen but runs off the side on a phone.",
+      "A test at two widths with the button moved into view.",
+      "Keep the main task in reach on more screens."
+    ],
+    [
+      "Color and contrast",
+      "A light gray label blends into the page background.",
+      "Two color pairs with text contrast checked.",
+      "Help people read text and see buttons."
+    ],
+    [
+      "Forms and labels",
+      "A form says an entry is wrong but gives no clue where.",
+      "A label and error note that point to the right box.",
+      "Help the user fix a form mistake."
+    ],
+    [
+      "Keyboard navigation",
+      "A button can be clicked but does not show focus when you press Tab.",
+      "A key test showing a visible path to and from that button.",
+      "Give keyboard users a clear way through the page."
+    ],
+    [
+      "Content clarity",
+      "A help page repeats the same words across three sections.",
+      "A short draft that puts the next step first.",
+      "Help people act with less reading."
+    ],
+    [
+      "Performance basics",
+      "A large photo makes a page take longer to open on a phone.",
+      "A smaller photo copy and a check of page load time.",
+      "Keep the image clear while the page loads faster."
+    ],
+    [
+      "Publishing concepts",
+      "A test site shows the right class date but the public page is old.",
+      "A publish check that shows the right build at the public link.",
+      "See that visitors get the update you meant to ship."
+    ],
+    [
+      "Page testing",
+      "A form works on your desk but a reader gets stuck on a phone.",
+      "A short test plan with the stuck step and a retest after a fix.",
+      "Find a problem by trying a real page task."
+    ],
+    [
+      "Portfolio project",
+      "A hiring lead wants to see a page you built for class.",
+      "A link with a note on the reader's goal and one test.",
+      "Show who the page helped and what you checked."
+    ]
+  ],
+  "javascript-foundations": [
+    [
+      "Programs and instructions",
+      "A practice script prints two lines in a set order.",
+      "A trace of the two lines in the order they run.",
+      "See how the order of steps changes what you get."
+    ],
+    [
+      "Variables and values",
+      "A new line sets a count to zero after two items are added.",
+      "A note of the count after each line.",
+      "Find the last value the name holds."
+    ],
+    [
+      "Data types",
+      "A sample form sends “5” as text but the task needs a number.",
+      "A type check for text, number, and true or false values.",
+      "Know what kind of value the code has before using it."
+    ],
+    [
+      "Operators",
+      "A short sum gives a result that a classmate did not expect.",
+      "A paper trace with brackets showing which math comes first.",
+      "See which part of the math runs first."
+    ],
+    [
+      "Conditions",
+      "A wait-list form has a rule for seats left.",
+      "Three input cases showing which path runs at each value.",
+      "Check what happens at the edge of a rule."
+    ],
+    [
+      "Arrays",
+      "A list keeps three desk phone names in order.",
+      "A note naming the item at index zero and its next item.",
+      "Find the right spot before reading or changing a list."
+    ],
+    [
+      "Loops",
+      "A script repeats a label once for each test item.",
+      "A trace with a count and the rule that stops the loop.",
+      "See how many times the steps run."
+    ],
+    [
+      "Functions",
+      "A small tool runs the same cost check in two places.",
+      "A trace from the input to the result the function sends back.",
+      "Know what a call needs and what it returns."
+    ],
+    [
+      "Objects",
+      "A sample record holds an item name and its price.",
+      "A note with the key for the price and the value it holds.",
+      "Find a value by the right name in a record."
+    ],
+    [
+      "Input validation",
+      "A practice form lets a blank name through.",
+      "A small test with a blank and a valid name.",
+      "Catch bad or missing input before code uses it."
+    ],
+    [
+      "DOM concepts",
+      "A browser page has two headings and code needs only one.",
+      "A test that finds the heading by its own ID.",
+      "Check that the code picked the right page part."
+    ],
+    [
+      "Events",
+      "A “next” button should move to the next practice step once.",
+      "A click test that notes which step changed and how many times.",
+      "Match a page event to the right action."
+    ],
+    [
+      "Debugging",
+      "A small code sample gives a wrong total after one line runs.",
+      "A test note that finds where the value first goes wrong.",
+      "Find where a bug starts before you change the code."
+    ],
+    [
+      "Testing cases",
+      "A practice check gives the right result for a common input.",
+      "Three cases for a normal, edge, and wrong input with expected results.",
+      "See where a good result may hide a problem."
+    ],
+    [
+      "Coding project",
+      "You want to build a tool that counts seats for a class.",
+      "A short goal and one test of the seat count.",
+      "Show that a key part of the tool works."
+    ]
+  ],
+  "data-spreadsheets": [
+    [
+      "Data questions",
+      "A manager asks how many people came to class last week.",
+      "A question with the group, date range, and list to count.",
+      "Define what counts before working with the rows."
+    ],
+    [
+      "Rows and columns",
+      "One row holds two work orders in one sheet.",
+      "A sample with one order on each row and like facts in each column.",
+      "Keep one record in each row."
+    ],
+    [
+      "Field definitions",
+      "Two sheets use a column called “time” with different units.",
+      "A note with what time means and which unit the sheet uses.",
+      "Help people enter the same kind of fact."
+    ],
+    [
+      "Data entry checks",
+      "A due date column has a word where a date goes.",
+      "A rule tested with one valid date and one word.",
+      "Find a bad entry before it harms the result."
+    ],
+    [
+      "Cleaning duplicates",
+      "Two orders have the same name but different order numbers.",
+      "A check of the IDs and facts before either row is removed.",
+      "Keep two real events from being joined as one."
+    ],
+    [
+      "Missing values",
+      "One work log is blank. Another entry shows zero hours.",
+      "A note of why the blank is open, where known.",
+      "Keep a missing number from counting as a real zero."
+    ],
+    [
+      "Useful formulas",
+      "A team needs the total for two short rows in a sample sheet.",
+      "A tested sum with its range and a hand count.",
+      "Check that a formula uses just the right cells."
+    ],
+    [
+      "Conditional logic",
+      "An order is marked late at the same time it is due.",
+      "A test at the due time and on either side of it.",
+      "See what a rule does at the point it changes."
+    ],
+    [
+      "Lookup concepts",
+      "An item list gives a price for each stock ID.",
+      "A match from one ID to its price with no extra matches.",
+      "Use a key that points to the right row."
+    ],
+    [
+      "Pivot summaries",
+      "A list holds tickets for three work teams.",
+      "A group count checked against the full list.",
+      "See if a group summary still adds to the source."
+    ],
+    [
+      "Charts and scales",
+      "Two charts show the same data but one makes the jump look huge.",
+      "A note about the units and scale on both charts.",
+      "Help readers see the true size of a change."
+    ],
+    [
+      "Percentages",
+      "One group gets 10 of 20 and another gets 10 of 50.",
+      "Two rates with a clear total under each count.",
+      "See how a rate can change with the whole group size."
+    ],
+    [
+      "Privacy and minimization",
+      "A work report needs group totals, and the source has real names.",
+      "A share copy with group totals and no names.",
+      "Keep private facts out of the copy when you do not need them."
+    ],
+    [
+      "Findings and limits",
+      "A report has one week of data but the writer makes a claim about the year.",
+      "A one-week finding with its time limit.",
+      "Keep a claim within the facts you have."
+    ],
+    [
+      "Data project",
+      "You need a small report on who took a class this month.",
+      "A sample summary with the source rows and count rule shown.",
+      "Make a result that another person can check."
+    ]
+  ],
+  "responsible-ai": [
+    [
+      "What AI generates",
+      "An AI draft sounds clear but adds a fact you did not give it.",
+      "A marked draft with one claim set aside to check.",
+      "Catch a claim that may be wrong before you share it."
+    ],
+    [
+      "Task suitability",
+      "A team needs a list of ideas and a final choice on a work plan.",
+      "A note showing the draft task and who makes the last choice.",
+      "Use AI to help without handing off the final call."
+    ],
+    [
+      "Clear prompts",
+      "A prompt says “fix this” but gives the tool no goal.",
+      "A test prompt with a reader, a task, and a size limit.",
+      "Tell the tool what you want it to do."
+    ],
+    [
+      "Source verification",
+      "An AI reply gives a source name but no working link.",
+      "A claim checked with the source and its date.",
+      "Know if a real source backs the claim."
+    ],
+    [
+      "Privacy boundaries",
+      "A worker wants to put client names in a practice prompt.",
+      "A prompt with made-up names and the same work goal.",
+      "Keep private facts out of a task that does not need them."
+    ],
+    [
+      "Editing drafts",
+      "A draft gets the time and tone wrong for a class note.",
+      "A human edit checked against the facts and the task.",
+      "Turn a draft into work you can stand behind."
+    ],
+    [
+      "Learning with AI",
+      "A learner asks AI to do the whole practice task for them.",
+      "A clue and a result the learner can explain on their own.",
+      "Use help to learn how to do a task."
+    ],
+    [
+      "Bias and assumptions",
+      "A draft makes a broad claim about a group with no proof.",
+      "A note that marks the guess and changes the claim.",
+      "Catch a bias before it reaches readers."
+    ],
+    [
+      "Job-search support",
+      "An AI resume draft adds a skill the person has never used.",
+      "A revised line that names a skill the person can show.",
+      "Keep a job claim true to the work you did."
+    ],
+    [
+      "Spreadsheet assistance",
+      "A tool gives you a formula for a sample order list.",
+      "A small test sheet with a total you know by hand.",
+      "Check the formula before using it on more rows."
+    ],
+    [
+      "Creative rights",
+      "A tool gives you a picture to use in a paid flyer.",
+      "A note of use rights and a question to ask if they are unclear.",
+      "Find what use is allowed before you share the work."
+    ],
+    [
+      "Automation boundaries",
+      "A tool can send many draft replies without a person there.",
+      "A work plan with review before send and a way to stop it.",
+      "Keep people in charge if the same task runs many times."
+    ],
+    [
+      "Recognizing uncertainty",
+      "A reply sounds sure about a date that was never given.",
+      "A note with the date marked for a source check.",
+      "Tell what you know from what still needs proof."
+    ],
+    [
+      "Output evaluation",
+      "A draft fits the tone but leaves out the main work task.",
+      "A review note that lists the gap and what can be kept.",
+      "Check that a nice-looking reply still does the job."
+    ],
+    [
+      "Responsible workflow",
+      "A team wants to try AI on a short help guide for staff.",
+      "A plan with sample inputs, review, and one person to sign off.",
+      "Use a clear process for work that will reach other people."
+    ]
+  ],
+  "reentry-planning": [
+    [
+      "A realistic first week",
+      "You need a place to sleep and have a set time to check in on day one.",
+      "A first-day plan with a safe place, a ride, and a check-in time.",
+      "Put needs and fixed dates first."
+    ],
+    [
+      "Documents and identity",
+      "A job form needs an ID you have not been able to get yet.",
+      "A list of what you have and what the issuing office asks for.",
+      "Know which paper to get and where to ask for it."
+    ],
+    [
+      "Appointment planning",
+      "A work visit is set for a place you have not been before.",
+      "A note with the time, street, ride, and papers to bring.",
+      "Get to the right spot with what you need."
+    ],
+    [
+      "Transportation options",
+      "Your first bus may miss the time you need to be at a site.",
+      "A backup route with the fare and start time.",
+      "Have a way to get there if the first ride fails."
+    ],
+    [
+      "A reachable contact method",
+      "A job calls back while you use a shared phone.",
+      "A safe way to get a reply and a set time to check.",
+      "Make it easy for the right person to reach you."
+    ],
+    [
+      "Daily structure",
+      "You have a set check-in and need time to look for work.",
+      "A day plan with meals, the check-in, and a job task.",
+      "Give fixed duties and goals a place in your day."
+    ],
+    [
+      "Service navigation",
+      "A school offers help but lists who can apply and when.",
+      "A call note with rules, hours, and the next step.",
+      "Find out if you can use the help before you go."
+    ],
+    [
+      "Tracking applications",
+      "You sent forms to two sites and forgot when you wrote to one.",
+      "A log with the site, date sent, and a date to follow up.",
+      "Keep track of which asks are still open."
+    ],
+    [
+      "Supervision communication",
+      "A shift change may affect a set check-in time.",
+      "An early message with the change and a clear question.",
+      "Ask in time to learn what you should do."
+    ],
+    [
+      "Unexpected barriers",
+      "The place you planned to go for papers is shut today.",
+      "A back-up place that can help and a way to reach it.",
+      "Keep one next step open when a plan is blocked."
+    ],
+    [
+      "Resource mapping",
+      "An online list has a food site but gives no current hours.",
+      "A short resource list with a number and confirmed hours.",
+      "Know when and where help can be reached."
+    ],
+    [
+      "Choosing priorities",
+      "You need an ID, a ride, and a work form by next week.",
+      "A list that puts first the task the other tasks need.",
+      "Do the steps in an order that lets each one work."
+    ],
+    [
+      "Asking for help",
+      "You need a ride but do not know what part a friend can help with.",
+      "A request with the time, place, and a back-up route.",
+      "Ask for help in a way that is easy to answer."
+    ],
+    [
+      "Weekly review",
+      "Some tasks from last week were done and one fell through.",
+      "A week note with one missed task moved to a new time.",
+      "Use what happened to make the next plan better."
+    ],
+    [
+      "A 30-day plan",
+      "You want to have a work form done by the end of the month.",
+      "A 30-day goal with a first step and a time to check.",
+      "Turn a month goal into work you can start now."
+    ]
+  ],
+  "employment-readiness": [
+    [
+      "Work goals",
+      "One job fits your skills but ends after the last bus.",
+      "A note comparing the job tasks, shift, and ride time.",
+      "Choose work that fits what you need day to day."
+    ],
+    [
+      "Transferable skills",
+      "You kept a stock list at home and want a store job.",
+      "A work story that links the stock list to a task in the ad.",
+      "Show a skill you can use in a new role."
+    ],
+    [
+      "Reading job descriptions",
+      "A post asks for one must-have and lists another skill as a plus.",
+      "A marked post with the must-have and a fact that shows your skill.",
+      "Tell what you need from what the job would like."
+    ],
+    [
+      "Resume structure",
+      "A hiring lead scans three resumes in a short time.",
+      "A resume with clear parts for skills, work, and training.",
+      "Help the reader find the facts that fit the job."
+    ],
+    [
+      "Application accuracy",
+      "Two dates on a sample work form do not match your notes.",
+      "A checked form with changed dates and a copy of what you sent.",
+      "Send details that match your records."
+    ],
+    [
+      "Explaining employment gaps",
+      "An interviewer asks why there is a gap in your work dates.",
+      "A short answer about the gap and what you can do now.",
+      "Keep the answer honest and tied to the job."
+    ],
+    [
+      "Record-related questions",
+      "A form asks about a record within a set time span.",
+      "A note on the time span and facts the form asks for.",
+      "Read what the exact question covers before you answer."
+    ],
+    [
+      "Interview examples",
+      "A manager asks for a time when you solved a stock problem.",
+      "A short story with what happened, what you did, and the result.",
+      "Give a work example that shows your own part."
+    ],
+    [
+      "Interview practice",
+      "A practice answer runs long and leaves out the result.",
+      "A spoken answer with the result made clear.",
+      "Practice a reply a hiring team can follow."
+    ],
+    [
+      "Employer research",
+      "A company page names the work it does in your town.",
+      "One fact you checked and one question for the hiring team.",
+      "Ask a question tied to the work they do."
+    ],
+    [
+      "References",
+      "You want to give an old lead's name as a reference.",
+      "A note with their yes, current number, and the job name.",
+      "Check that the person can speak about the work."
+    ],
+    [
+      "Workplace reliability",
+      "A bus is late and your shift starts soon.",
+      "A plan with who to call and the time you expect to get there.",
+      "Tell the team early if you may be late."
+    ],
+    [
+      "Handling rejection",
+      "You get a note that the job went to someone else.",
+      "A search log with one next step and no guess about why.",
+      "Learn what you can and move to the next fit."
+    ],
+    [
+      "Offer evaluation",
+      "One offer pays more but takes two buses to reach.",
+      "A list of pay, hours, ride cost, and start dates for both offers.",
+      "See the full work fit before you choose."
+    ],
+    [
+      "Job-search operating plan",
+      "You want to send good forms and follow up each week.",
+      "A short calendar for finding, sending, and checking forms.",
+      "Keep a job search plan you can review each week."
+    ]
+  ],
+  "personal-finance": [
+    [
+      "Money inventory",
+      "You have $80 now and think more pay may come Friday.",
+      "A money list with cash, bills, and possible pay on their own lines.",
+      "Know what you can use today."
+    ],
+    [
+      "Needs and priorities",
+      "You want new shoes, but food and a bus pass are due first.",
+      "A list putting food and the bus pass above the shoes.",
+      "Cover needs before you pay for wants."
+    ],
+    [
+      "Cash flow timing",
+      "A $60 bill is due one day before your pay comes in.",
+      "A calendar with the pay date and bill date marked.",
+      "Catch a bill that falls before you have the money."
+    ],
+    [
+      "Budget categories",
+      "You have sample costs for rent, food, rides, and savings.",
+      "A budget that puts each cost in a group and adds the total.",
+      "See if your plan fits the money you have."
+    ],
+    [
+      "Payment tracking",
+      "Two bills were paid last month, but one receipt is hard to find.",
+      "A bill log with each amount, date, and where the receipt went.",
+      "Know which bill has been paid and when."
+    ],
+    [
+      "Bank account questions",
+      "A bank ad says there is no fee if you meet a rule.",
+      "A fee list with the rule to avoid the charge.",
+      "Check the terms before you open an account."
+    ],
+    [
+      "Emergency buffers",
+      "A spare ride costs more than you planned this week.",
+      "A small cash buffer kept for an unplanned need.",
+      "Have a way to cover a cost you did not expect."
+    ],
+    [
+      "Debt inventory",
+      "Two lenders send bills with different dates and rates.",
+      "A list with the lender, due date, rate, and what you owe.",
+      "See your debts in one place before you plan payments."
+    ],
+    [
+      "Credit reports",
+      "A practice credit report shows an account you do not know.",
+      "A mark on the account and a note of the official check to use.",
+      "Find a possible error without guessing who made it."
+    ],
+    [
+      "Interest concepts",
+      "Two loan offers are for the same cash and time but have different costs.",
+      "A table with the rates, fees, and full cost of each.",
+      "See how much it costs to pay a loan back."
+    ],
+    [
+      "Predatory offers",
+      "A notice offers fast cash and has the fees in small print.",
+      "A short list of the rate, fees, and payment terms.",
+      "Know the cost before you agree under pressure."
+    ],
+    [
+      "Income records",
+      "You have pay notes from two jobs with different dates.",
+      "An income log that splits cash received from cash still due.",
+      "Show when money came in and from whom."
+    ],
+    [
+      "Spending triggers",
+      "A quick sale pops up when you are tired and short on cash.",
+      "A plan to pause and wait before you buy.",
+      "Notice what makes you want to buy too fast."
+    ],
+    [
+      "Financial conversations",
+      "You need to ask to move a payment due day.",
+      "A short request with the amount, date, and reply in writing.",
+      "Make the request clear and keep a record."
+    ],
+    [
+      "A 90-day money plan",
+      "You want to save a small sum over the next three months.",
+      "A plan with one task this week and a date to check it.",
+      "Give a money goal a first step you can track."
+    ]
+  ],
+  "relationships-boundaries": [
+    [
+      "Relationship inventory",
+      "A friend checks in on your goal but asks for more time than you have.",
+      "A list of help you saw and a time when you need space.",
+      "See what a person does and where you need a limit."
+    ],
+    [
+      "Listening before reacting",
+      "A peer says you missed a call, and you are not sure what they mean.",
+      "A reply that checks what the peer said before you react.",
+      "Make sure you heard the point before you answer."
+    ],
+    [
+      "Naming needs",
+      "A shared room stays loud when you need to sleep.",
+      "A clear request for quiet at a time you both can discuss.",
+      "Name the need and leave room for a reply."
+    ],
+    [
+      "Boundaries and control",
+      "A friend asks for a ride when you have a fixed work shift.",
+      "A line about what you can offer and when you cannot drive.",
+      "Set a limit you can act on."
+    ],
+    [
+      "Concise boundary scripts",
+      "A person presses you after you say you cannot help on Saturday.",
+      "A brief no and one time you can help if you choose.",
+      "Keep a limit clear without giving your whole story."
+    ],
+    [
+      "Conflict pause",
+      "A talk about a bill gets loud and both people cut in.",
+      "A request to pause with a time to start the talk again.",
+      "Give both people time to cool down."
+    ],
+    [
+      "Accountability language",
+      "You forgot a shared task and the other person did it for you.",
+      "An apology that names what you missed and a way to repair it.",
+      "Take care of your part without shifting blame."
+    ],
+    [
+      "Repairing trust",
+      "A friend is not sure you will keep a new promise.",
+      "One clear promise, a date, and a check after you do it.",
+      "Build trust with work the other person can see."
+    ],
+    [
+      "Forgiveness and access",
+      "A person you forgive asks you to meet when you need space.",
+      "A plan for safe contact or space that you choose.",
+      "Keep a limit even when you forgive a person."
+    ],
+    [
+      "Family expectations",
+      "A family member thinks you can help with a bill each month.",
+      "A short note of what help is asked for and what fits your budget.",
+      "Agree on help you can live with."
+    ],
+    [
+      "Supportive friendships",
+      "A friend supports your job search but gets upset if you say no.",
+      "A record of how the friend acts after you set a limit.",
+      "Check how a friend treats your right to choose."
+    ],
+    [
+      "Communication channels",
+      "A hard topic can wait, but your text may be read in a shared room.",
+      "A choice of call or talk with a safe time and place.",
+      "Pick a way to talk that suits the need."
+    ],
+    [
+      "Recognizing unsafe dynamics",
+      "Someone makes threats each time a request is turned down.",
+      "A safe way to reach a trusted person or trained service.",
+      "Get support when pressure makes a talk unsafe."
+    ],
+    [
+      "Keeping agreements",
+      "Two people agree to pay a bill but no one sets a date.",
+      "A note with who pays, the date, and how to share a change.",
+      "Make a shared task clear to both people."
+    ],
+    [
+      "Relationship practice plan",
+      "You want to listen better during a safe talk this week.",
+      "A plan to check what you heard and note what helped.",
+      "Try one skill and use what you learn next time."
+    ]
+  ],
+  "entrepreneurship": [
+    [
+      "A customer problem",
+      "A shop owner says cleaning is a problem near closing time.",
+      "A note with who has the problem and when it gets in the way.",
+      "Know what work a buyer needs help with."
+    ],
+    [
+      "Customer conversations",
+      "A new customer asks what you sell before you know their issue.",
+      "A short question about the last time the issue came up.",
+      "Hear how a person deals with the job now."
+    ],
+    [
+      "Value proposition",
+      "You offer to clean a small office after it closes.",
+      "One line that says who you help and what they get.",
+      "Help a buyer tell if the offer fits their need."
+    ],
+    [
+      "Skills and capacity",
+      "Two jobs come in for the same night, and you have one crew.",
+      "A list of jobs you can do and jobs that need more help.",
+      "Take on work that fits your time and tools."
+    ],
+    [
+      "Competitor research",
+      "Two local teams offer to clean the same kind of office.",
+      "A side-by-side list of the offers and one gap you can check.",
+      "See how buyers get help before you plan a new offer."
+    ],
+    [
+      "Startup costs",
+      "You might buy tools once and pay for supplies each month.",
+      "Two lists that split start costs and repeat costs.",
+      "Know how much cash the first job may need."
+    ],
+    [
+      "Pricing concepts",
+      "A customer wants a price for one small office each week.",
+      "A cost sheet with time, supplies, price, and money left.",
+      "See if the price covers the work."
+    ],
+    [
+      "Small tests",
+      "You want to sell a new service but do not know who wants it.",
+      "A small test offer with a count of people who act.",
+      "Learn from what buyers do before you spend more."
+    ],
+    [
+      "Business structure questions",
+      "You want to start a firm and have questions about forms and costs.",
+      "A list of questions to check with the right office or adviser.",
+      "Know which rules you need to check before you file."
+    ],
+    [
+      "Customer agreements",
+      "A client says “clean the space” and two rooms may be out of scope.",
+      "A short order that names rooms, cost, date, and changes.",
+      "Help both sides know what the job includes."
+    ],
+    [
+      "Money separation",
+      "A home cost and a work cost are paid on the same day.",
+      "Two logs with the right cost in each and a record check.",
+      "Keep work money easy to track."
+    ],
+    [
+      "Marketing clarity",
+      "A flyer says your service is best but gives no way to ask for help.",
+      "A short ad with a clear service and a way to ask for a quote.",
+      "Make it easy to see who the offer helps."
+    ],
+    [
+      "Service delivery",
+      "A client wants the same clear result on each visit.",
+      "A job checklist with the last check before you leave.",
+      "Give the crew a way to do good work each time."
+    ],
+    [
+      "Feedback and improvement",
+      "A buyer says a cleaned room still looks dusty by the door.",
+      "A feedback note and one change to try on the next job.",
+      "Turn a comment into a work change you can check."
+    ],
+    [
+      "Launch plan",
+      "You want to start with one small work site next month.",
+      "A launch card with one buyer, offer, cost, and check date.",
+      "Give the first offer a time and a test."
+    ]
+  ],
+  "housing-stability": [
+    [
+      "Housing needs",
+      "Two homes cost the same, but one is too far from the last bus.",
+      "A list of needs that gives travel its own check.",
+      "Find a home that fits daily life."
+    ],
+    [
+      "A housing budget",
+      "One rent ad leaves out the cost of lights and water.",
+      "A monthly total with rent, lights, water, and rides.",
+      "Compare what you will pay each month."
+    ],
+    [
+      "Document preparation",
+      "A sample housing form asks for an ID and proof of pay.",
+      "A list of needed papers and a safe way to send them.",
+      "Get the right papers ready for the form."
+    ],
+    [
+      "Search sources",
+      "You found an ad shared by a person you do not know.",
+      "A way to check the listing through the agent or housing office.",
+      "Know who can show the home before you send data."
+    ],
+    [
+      "Listing scams",
+      "An ad wants a fee today but will not let you see the unit.",
+      "A check of the agent or owner through a known source.",
+      "Spot a fee request you should pause to check."
+    ],
+    [
+      "Application questions",
+      "A form asks about one time span in your past.",
+      "A note of the exact dates and facts it asks for.",
+      "Keep your reply within what the form asks."
+    ],
+    [
+      "Comparing options",
+      "Three rental ads have different travel times and fees.",
+      "A chart comparing the costs, trips, and needs the homes meet.",
+      "See which home fits before making a choice."
+    ],
+    [
+      "Lease vocabulary",
+      "A sample lease lists rent, a pet rule, and a due day.",
+      "A brief list of the terms plus one question for the owner.",
+      "Find what you need to know before you agree."
+    ],
+    [
+      "Move-in records",
+      "A door has a dent when you first get the keys.",
+      "A dated note or photo of the dent saved as allowed.",
+      "Keep a record of the condition when you moved in."
+    ],
+    [
+      "Communicating maintenance",
+      "A sink leak starts after the home office closes.",
+      "A clear repair note with the room, issue, and callback number.",
+      "Give the person enough facts to send the right help."
+    ],
+    [
+      "Shared housing agreements",
+      "Two housemates need to split a bill and plan for a guest.",
+      "A short note with the share of the bill and the guest time.",
+      "Make sure each person knows the plan."
+    ],
+    [
+      "Neighborhood resources",
+      "You are looking at a new home that seems close to work.",
+      "A list of bus times, food, work, and help near the home.",
+      "Check travel at the times you will use it."
+    ],
+    [
+      "Emergency alternatives",
+      "A place you planned to stay falls through on short notice.",
+      "Two safe places or services with hours and a way to get there.",
+      "Have another place to turn if the first plan fails."
+    ],
+    [
+      "Keeping records",
+      "A rent payment is hard to find in a stack of old notes.",
+      "A record of the paid day with a receipt stored by month.",
+      "Make proof easy to find when a question comes up."
+    ],
+    [
+      "Housing stability plan",
+      "You have a home goal that needs a budget and a next call.",
+      "A dated plan with the home step, cost, and back-up.",
+      "Keep track of what changed as you plan where to live."
+    ]
+  ],
+  "stress-resilience": [
+    [
+      "Stress signals",
+      "You sleep less and lose focus after a late shift.",
+      "A note of the change and what was going on then.",
+      "Spot a clue without jumping to a cause."
+    ],
+    [
+      "Triggers and context",
+      "A noise at the same time each day seems to leave you tense.",
+      "A short log with the time, place, and sound.",
+      "See if a cue shows up more than once."
+    ],
+    [
+      "Pause and notice",
+      "A line gets long and you feel rushed to answer.",
+      "A safe pause and one thing you can see or hear.",
+      "Give yourself time to pick a next step."
+    ],
+    [
+      "Grounding attention",
+      "A waiting room is loud and hard to sit in.",
+      "One object you can look at if it helps you focus.",
+      "Bring your focus back to the present if it helps."
+    ],
+    [
+      "Managing overload",
+      "Four tasks are due, and one must get done today.",
+      "A short list with one task to do now and one to get help with.",
+      "Make it easier to choose a step when work piles up."
+    ],
+    [
+      "Sleep-supporting routines",
+      "Your shifts change and bedtime has no set start.",
+      "One quiet step you can try before a time you plan to rest.",
+      "Find a rest habit that fits the day you have."
+    ],
+    [
+      "Movement and breaks",
+      "You feel stiff after sitting at one task for an hour.",
+      "A safe break plan with a time to return to the task.",
+      "Give yourself a chance to rest and start fresh."
+    ],
+    [
+      "Thoughts versus facts",
+      "A hiring reply is late and you think it means a no.",
+      "One fact you know and one guess you still need to check.",
+      "Pick a step based on what you can check."
+    ],
+    [
+      "Small wins",
+      "A long job search feels stuck after a slow week.",
+      "A note of one small job task you did today.",
+      "See a real step forward even in a slow week."
+    ],
+    [
+      "Support requests",
+      "You have trouble keeping track of calls as work piles up.",
+      "A request for help with one time or one task.",
+      "Let a person know how they can help."
+    ],
+    [
+      "Setback review",
+      "A plan to call at lunch did not work after your shift changed.",
+      "A new call time with the reason it may fit better.",
+      "Learn from what got in the way."
+    ],
+    [
+      "Boundaries around stress",
+      "A person keeps calling while you are trying to sleep before work.",
+      "A clear limit and a time you can reply.",
+      "Protect a small part of the day you can control."
+    ],
+    [
+      "Recognizing when to seek help",
+      "Stress makes it hard to sleep or finish daily tasks for a while.",
+      "A trusted support contact and a way to reach them.",
+      "Know a safe way to ask for help."
+    ],
+    [
+      "A sustainable rhythm",
+      "You have a busy week and no time marked for rest.",
+      "A plan with one task, one break, and a time to review.",
+      "Make a routine you can use without wearing out."
+    ],
+    [
+      "Personal resilience plan",
+      "You want a simple plan for the next time a week gets hard.",
+      "A small card with a sign, a step, and a safe support contact.",
+      "Keep useful help in reach during a hard moment."
+    ]
+  ],
+  "purpose-leadership": [
+    [
+      "Values in action",
+      "A work team wants to show that new staff are welcome.",
+      "One act a new worker could see the team do.",
+      "Show a value through what you do."
+    ],
+    [
+      "Responsibility without shame",
+      "You miss a team date and feel like you ruined the whole job.",
+      "A note of the act, its effect, and what you will do to help.",
+      "Own your part while you keep a fair view of yourself."
+    ],
+    [
+      "Lived experience and service",
+      "A youth group asks for help but has not said what kind it wants.",
+      "A question for the group and a note of what they say.",
+      "Share skills that fit a need the group names."
+    ],
+    [
+      "A personal mission",
+      "You want to help new job seekers with one skill you know.",
+      "A one-line goal that links the people, need, and work.",
+      "Use your mission to guide what you take on."
+    ],
+    [
+      "Goals and evidence",
+      "A crew plans to help ten people with a class form.",
+      "A date and a clear count the team agrees to check.",
+      "Know what will show that the goal moved forward."
+    ],
+    [
+      "Accountability partners",
+      "A peer offers to help you keep up with a weekly goal.",
+      "A plan with a check-in time and what help is welcome.",
+      "Set clear terms for how you will work together."
+    ],
+    [
+      "Honest self-review",
+      "You think you did well on a group task but need an example.",
+      "One act that helped and one act you can change.",
+      "Use your own work as the basis for a fair review."
+    ],
+    [
+      "Repair and follow-through",
+      "A missed call left a helper waiting and caused a delay.",
+      "One offer to make it right and a plan to follow through.",
+      "Back up what you say with a step that helps."
+    ],
+    [
+      "Community listening",
+      "A group has ideas about what a neighborhood needs.",
+      "A note of what people said, read back to check it.",
+      "Hear what people need before picking a plan."
+    ],
+    [
+      "Volunteer reliability",
+      "You can cover a volunteer shift, but only part of it.",
+      "A shift note with a time you can keep and who to call if it changes.",
+      "Be clear so the team can count on your time."
+    ],
+    [
+      "Leading by example",
+      "A new team has not seen how work gets checked before handoff.",
+      "A check you show the group while doing the task.",
+      "Give others a work habit they can see and try."
+    ],
+    [
+      "Facilitating discussion",
+      "Two people answer every question while others stay quiet.",
+      "A question with time to think and a chance for others to speak.",
+      "Help more people have a choice to take part."
+    ],
+    [
+      "Giving useful feedback",
+      "A teammate asks how their handoff could be more clear.",
+      "A note with what you saw and one next step they can try.",
+      "Give a person feedback they can use on the task."
+    ],
+    [
+      "Measuring contribution",
+      "A group ran four sessions but wants to know what helped.",
+      "A count of sessions and a sign of what changed for learners.",
+      "Tell how much you did apart from the result it had."
+    ],
+    [
+      "A 90-day contribution plan",
+      "A group needs help with job forms over the next three months.",
+      "A plan with the first class task, a date, and a way to check need.",
+      "Turn a group need into work you can start and review."
+    ]
+  ]
+}

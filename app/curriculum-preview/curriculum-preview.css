@@ -1,0 +1,19 @@
+.curriculum-review { background:#f5f4ef; color:#202c28; min-height:100vh; padding:clamp(18px,4vw,46px) max(18px,calc((100% - 1100px)/2)); font:16px/1.55 system-ui,sans-serif; }
+.curriculum-banner { background:#19433b; color:#fff; padding:clamp(20px,4vw,42px); border-radius:10px; }
+.curriculum-banner p { max-width:65ch; }
+.curriculum-banner p:first-child,.curriculum-label { font-size:.78rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; }
+.curriculum-banner h1 { font:600 clamp(2.1rem,5vw,4rem)/1.04 Georgia,serif; margin:.25em 0; }
+.curriculum-totals { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr)); gap:12px; margin:18px 0 26px; }
+.curriculum-totals div,.curriculum-sample,.curriculum-catalog { padding:16px; border:1px solid #d4dcd5; border-radius:8px; background:#fff; }
+.curriculum-totals strong { display:block; font:700 1.6rem/1.2 system-ui,sans-serif; color:#19433b; }
+.curriculum-samples { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr)); gap:15px; }
+.curriculum-label { color:#4a685e; margin:0 0 10px; }
+.curriculum-sample h3 { font-size:1.2rem; line-height:1.25; margin:0 0 .7em; }
+.curriculum-sample dt { font-weight:700; }
+.curriculum-sample dd { margin:0 0 .65em; }
+.curriculum-review summary { cursor:pointer; font-weight:700; }
+.curriculum-sample details { border-top:1px solid #d4dcd5; padding:8px 0; }
+.curriculum-review a { color:#195647; text-decoration:underline; }
+.curriculum-review a:focus-visible,.curriculum-review summary:focus-visible { outline:2px solid #195647; outline-offset:3px; }
+.curriculum-sample a { display:inline-block; margin-top:8px; }
+.curriculum-catalog { margin-top:18px; }

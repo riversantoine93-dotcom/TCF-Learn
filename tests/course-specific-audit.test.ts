@@ -37,6 +37,21 @@ describe('Course-specific curriculum and progression audit',()=>{
   }
   expect(concepts.size).toBe(474);expect(cases.size).toBe(474);expect(checks.size).toBe(474);expect(prompts.size).toBe(2370);
  });
+ it('connects each case to a distinct work sample and a reusable job aid',()=>{
+  const cases=new Set<string>(),models=new Set<string>();
+  for(const {content} of lessons){
+   const {changedCase,coach,jobAid,model}=content.application;
+   cases.add(content.scenario.text);
+   models.add(model);
+   expect(changedCase).toBeTruthy();
+   expect(coach).toBeTruthy();
+   expect(jobAid).toHaveLength(2);
+   expect(content.topics[1].paragraphs.join(' ')).toContain(model);
+   expect(content.topics[2].paragraphs).toContain(jobAid[1]);
+  }
+  expect(cases.size).toBe(474);
+  expect(models.size).toBe(474);
+ });
  it('gives all 30 courses independent practical routes with official links and visible credential limits',()=>{
   const fullRoutes=new Set<string>(),focuses=new Set<string>();
   for(const course of catalog){
@@ -59,6 +74,7 @@ describe('Course-specific curriculum and progression audit',()=>{
   expect(pathways['housing-stability'].steps[2]).toContain('work');
  });
  it('keeps earned completion valid while isolating old answer positions from the revised bank',()=>{
+  expect(ACCEPTED_COMPLETION_VERSIONS).toContain('plain-language-v4');
   expect(ACCEPTED_COMPLETION_VERSIONS).toContain('self-paced-v2');expect(ACCEPTED_COMPLETION_VERSIONS).toContain('course-specific-v3');expect(ACCEPTED_COMPLETION_VERSIONS).toContain(CURRENT_ASSESSMENT_VERSION);
   const route=readFileSync('app/api/learning/lesson/route.ts','utf8');
   expect(route).toContain('body.assessmentRevision!==CURRENT_ASSESSMENT_VERSION');expect(route).toContain('status:409');
