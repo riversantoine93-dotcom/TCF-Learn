@@ -199,10 +199,9 @@ export default function Login() {
         <section className="login-seat-section" aria-labelledby="seat-options-title">
           <div className="login-seat-heading">
             <span className="eyebrow">ORGANIZATION SEAT PACKAGES</span>
-            <h2 id="seat-options-title">Both courses. One organization license.</h2>
+            <h2 id="seat-options-title">All 40 courses. One organization license.</h2>
             <p>
-              Every learner seat includes Turning Forward and Thought to Freedom:
-              Correcting Criminal Thinking Errors.
+              Every learner seat includes all 40 courses across Reentry &amp; Growth, Trade Skills, Technology, and Teen &amp; Young Adult learning.
             </p>
           </div>
 
@@ -212,7 +211,7 @@ export default function Login() {
               return (
                 <article className="login-seat-card" key={key}>
                   <span>{plan.badge}</span>
-                  <h3>{plan.displayPrice}</h3>
+                  <h3>Contact for pricing</h3>
                   <strong>{plan.label}</strong>
                   <p>{plan.description}</p>
                   <div className="seat-card-detail">
@@ -220,8 +219,8 @@ export default function Login() {
                     <small>Admin login does not consume a learner license.</small>
                   </div>
                   <div className="seat-card-detail">
-                    <b>Both courses included</b>
-                    <small>{plan.perSeatLabel}</small>
+                    <b>All 40 courses included</b>
+                    <small>Custom organization pricing</small>
                   </div>
                   {plan.coAdminLimit > 0 && (
                     <div className="seat-card-detail">
@@ -230,7 +229,7 @@ export default function Login() {
                     </div>
                   )}
                   <Link className="button full" href="/organizations">
-                    {plan.salesMode === "contact" ? "Contact for Pricing" : "Choose " + plan.seats + " Seats"}
+                    Contact for {plan.seats}-seat pricing
                   </Link>
                 </article>
               );
