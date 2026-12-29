@@ -30,7 +30,7 @@ export default function OrganizationRegister(){
     finally{setBusy(false);}
   }
 
-  if(!sessionId) return <main><Header/><section className="auth-shell"><div className="auth-card"><h1>Organization purchase required</h1><p>Complete an organization checkout before creating the administrator account.</p><Link className="button full" href="/organizations">View organization plans</Link></div></section></main>;
+  if(!sessionId) return <main><Header/><section className="auth-shell"><div className="auth-card"><h1>Organization access required</h1><p>Contact us for organization pricing and setup. If you already have an administrator account, sign in below. Existing paid checkout sessions can still use their registration link.</p><Link className="button full" href="/organizations">Request organization pricing</Link><small><Link href="/login?mode=admin">Admin Login</Link></small></div></section></main>;
   return <main><Header/><section className="auth-shell"><form className="auth-card" onSubmit={submit}>
     <span className="eyebrow">ORGANIZATION ADMIN</span><h1>Create the purchaser account</h1><p>The purchaser becomes the primary administrator. This admin account does not use one of the learner seats.</p>
     {message&&<div className="notice" role="status">{message}</div>}
